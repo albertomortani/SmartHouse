@@ -13,7 +13,9 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.L
 
         public InMemoryLampRepository()
         {
-
+            new Lamp(Name.CreateNew("Pascal Lamp"));
+            new Lamp(Name.CreateNew("Blaise Lamp"));
+            new Lamp(Name.CreateNew("Pulga Lamp")); 
         }
 
         public List<Lamp> GetAll()

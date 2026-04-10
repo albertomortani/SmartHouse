@@ -1,5 +1,6 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination;
+using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices;
 using System;
@@ -23,6 +24,11 @@ namespace BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Commands
         public void Execute(string lampName)
         {
             _repository.Add(new Lamp(Name.CreateNew(lampName)));
+        }
+
+        public void Execute(string lampName, int brightness)
+        {
+            _repository.Add(new Lamp(Brightness.CreateNewNormal(brightness), Name.CreateNew(lampName)));
         }
     }
 }

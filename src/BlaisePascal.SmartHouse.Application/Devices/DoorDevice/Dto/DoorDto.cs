@@ -15,11 +15,5 @@ namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Dto
         public string Password { get; set; }
         public DateTime CreationHour { get; set; }
         public DateTime LastModified { get; set; }
-
-        public override string ToString()
-        {
-            return 
-        }
-
     }
 }
