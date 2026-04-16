@@ -23,7 +23,7 @@ class Program
             case "2":
                 IDoorRepository doorRepository = new InMemoryDoorRepository();
                 DoorController doorController = new DoorController(doorRepository);
-                doorController.ShowMenu();
+                
                 break;
         }
     }

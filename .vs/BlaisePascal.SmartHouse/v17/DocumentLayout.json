@@ -1,25 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\",
+  "WorkspaceRootPath": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\davide.cesaretti\\desktop\\tris\\smarthouse-cesaretti_zennaro\\src\\blaisepascal.smarthouse.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\davide.cesaretti\\desktop\\tris\\smarthouse-cesaretti_zennaro\\src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\davide.cesaretti\\desktop\\tris\\smarthouse-cesaretti_zennaro\\src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\davide.cesaretti\\desktop\\tris\\smarthouse-cesaretti_zennaro\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\addlampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\malbe\\onedrive\\desktop\\repos c#\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\addlampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\addlampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\davide.cesaretti\\desktop\\tris\\smarthouse-cesaretti_zennaro\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\queries\\getalllampsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\malbe\\onedrive\\desktop\\repos c#\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\malbe\\onedrive\\desktop\\repos c#\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\malbe\\onedrive\\desktop\\repos c#\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\queries\\getalllampsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\queries\\getalllampsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -30,28 +26,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 280,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs*",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-10T07:14:54.738Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "AddLampCommand.cs",
-              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\AddLampCommand.cs",
+              "DocumentMoniker": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\AddLampCommand.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\AddLampCommand.cs",
-              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\AddLampCommand.cs",
+              "ToolTip": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\AddLampCommand.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\AddLampCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -60,41 +47,38 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "GetAllLampsQuery.cs",
-              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLampsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLampsQuery.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLampsQuery.cs",
-              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLampsQuery.cs",
+              "ToolTip": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLampsQuery.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLampsQuery.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-10T06:56:56.551Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-10T06:56:56.551Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
               "ViewState": "AgIAAB0AAAAAAAAAAAAIwDEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-10T06:34:23.073Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-10T06:34:23.073Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\Tris\\smarthouse-cesaretti_zennaro\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\malbe\\OneDrive\\Desktop\\Repos C#\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-10T06:34:19.864Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-10T06:34:19.864Z"
             }
           ]
         }

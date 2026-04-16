@@ -45,9 +45,9 @@ public class DoorController
         List<DoorDto> doors = new List<DoorDto>();
         for (int i = 0; i < doors.Count; i++)
         {
-            Console.WriteLine($"{i + 1}")
+            Console.WriteLine($"{i + 1}");
         }
-
+    }
 
 }
 
