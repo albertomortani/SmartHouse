@@ -65,8 +65,7 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.LuminuosDe
         {
             var dtos = _lamps.Select(LampMapper.ToDto).ToList();
 
-            var json = JsonSerializer.Serialize(dtos,
-                new JsonSerializerOptions { WriteIndented = true });
+            var json = JsonSerializer.Serialize(dtos, new JsonSerializerOptions { WriteIndented = true });
 
             File.WriteAllText(_filePath, json);
         }
