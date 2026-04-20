@@ -3,6 +3,7 @@ using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Dto;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
+using BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices;
 using BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.LuminousDevices;
 using System.Windows;
 using System.Windows.Controls;
@@ -31,6 +32,7 @@ namespace BlaisePascal.SmartHouse.Wpf
             dimmerButton.IsEnabled = true;
             setBrightnessButton.IsEnabled = true;
             setNewBrightnessTextBox.IsReadOnly = false;
+            removeLampButton.IsEnabled = true;
         }
 
         private void HideControls()
@@ -39,9 +41,10 @@ namespace BlaisePascal.SmartHouse.Wpf
             dimmerButton.IsEnabled = false;
             setBrightnessButton.IsEnabled = false;
             setNewBrightnessTextBox.IsReadOnly = true;
+            removeLampButton.IsEnabled = false;
         }
 
-
+        
         private void inputNameTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
             if (!string.IsNullOrEmpty(inputNameTextBox.Text))
@@ -209,6 +212,15 @@ namespace BlaisePascal.SmartHouse.Wpf
                     RefreshLampsList();
                 }
             }
+        }
+
+        private void removeLampButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (SelectedLamp != null)
+                removeLampButton.IsEnabled = true;
+
+            new RemoveLampCommand(lampRepository).Execute(SelectedLamp.Id);
+            RefreshLampsList();
         }
     }
 }
