@@ -6,7 +6,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d"
         Title="MainWindow" Height="550" Width="800">
-    <Grid>
+    <Grid Background="#121212">
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="1.5*"/>
             <ColumnDefinition Width="3*"/>
@@ -14,7 +14,8 @@
 
         <materialDesign:Card
             Grid.Column="0"
-            Margin="10">
+            Margin="10"
+            Background="#1e1e1e">
 
             <Grid Margin="20">
                 <Grid.RowDefinitions>
@@ -37,7 +38,8 @@
                     FontWeight="SemiBold"
                     FontSize="20"
                     HorizontalAlignment="Center"
-                    Margin="0,0,0,10" />
+                    Margin="0,0,0,10" 
+                    Foreground="#ffffff"/>
 
                 <Image 
                     Grid.Row="1"
@@ -53,7 +55,8 @@
                     Padding="3"
                     Margin="0,0,0,15" 
                     GotFocus="inputNameTextBox_GotFocus" 
-                    TextChanged="inputNameTextBox_TextChanged"/>
+                    TextChanged="inputNameTextBox_TextChanged"
+                    Foreground="#ffffff"/>
 
                 <TextBox
                     Grid.Row="3"
@@ -63,7 +66,8 @@
                     Padding="3"
                     Margin="0,0,0,20" 
                     GotFocus="inputBrightnessTextBox_GotFocus" 
-                    TextChanged="inputBrightnessTextBox_TextChanged"/>
+                    TextChanged="inputBrightnessTextBox_TextChanged"
+                    Foreground="#ffffff"/>
 
                 <Grid
                     Grid.Row="4"
@@ -79,7 +83,8 @@
                         Name="dimmerButton"
                         Grid.Column="0"
                         Content="-"
-                        IsEnabled="False" Click="dimmerButton_Click">
+                        IsEnabled="False" Click="dimmerButton_Click"
+                        Background="#333333">
                     </Button>
 
                     <TextBox
@@ -92,20 +97,23 @@
                         VerticalAlignment="Center"
                         Margin="10,0,10,0"
                         TextChanged="setNewBrightnessTextBox_TextChanged"
-                        GotFocus="setNewBrightnessTextBox_GotFocus"/>
+                        GotFocus="setNewBrightnessTextBox_GotFocus"
+                        Foreground="#ffffff"/>
 
                     <Button
                         x:Name="brightenButton"
                         Grid.Column="2"
                         Content="+"
-                        IsEnabled="False" Click="brightenButton_Click"/>
+                        IsEnabled="False" Click="brightenButton_Click"
+                        Background="#333333"/>
                 </Grid>
 
                 <Button
                     Grid.Row="5"
                     x:Name="setBrightnessButton"
                     Content="Set new Brightness"
-                    IsEnabled="False" Click="setBrightnessButton_Click">
+                    IsEnabled="False" Click="setBrightnessButton_Click"
+                    Background="#333333">
                 </Button>
 
                 <Button
@@ -119,7 +127,7 @@
                 <Button
                     Grid.Row="9"
                     x:Name="addLampButton"
-                    Background="Green"
+                    Background="#00e5ff"
                     Content="Add new Lamp"
                     IsEnabled="False" Click="addLampButton_Click">
                 </Button>
@@ -129,7 +137,8 @@
 
         <materialDesign:Card
             Grid.Column="1"
-            Margin="10">
+            Margin="10"
+            Background="#121212">
 
             <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled"
                      x:Name="lampsList" SelectionChanged="lampsList_SelectionChanged"
@@ -145,7 +154,8 @@
                         <materialDesign:Card
                             Width="160"
                             Height="130"
-                            Margin="8">
+                            Margin="8"
+                            Background="#1e1e1e">
 
                             <StackPanel Orientation="Vertical" Margin="10">
 
@@ -174,7 +184,9 @@
                                     Text="{Binding Name}"
                                     FontWeight="Bold"
                                     FontSize="16"
-                                    TextTrimming="CharacterEllipsis">
+                                    TextTrimming="CharacterEllipsis"
+                                    Foreground="#ffffff">
+                                    
                                 </TextBlock>
 
                                 <StackPanel
