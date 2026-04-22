@@ -150,7 +150,7 @@ namespace BlaisePascal.SmartHouse.Wpf
             try
             {
                 var newBrightness = int.Parse(setNewBrightnessTextBox.Text);
-                new BrightenLampCommand(lampRepository).Execute(SelectedLamp.Id, newBrightness);
+                new BrightenLampCommand(lampRepository).Execute(SelectedLamp.Id, 5);
                 setNewBrightnessTextBox.Text = "";
                 RefreshLampsList();
             }
@@ -168,7 +168,7 @@ namespace BlaisePascal.SmartHouse.Wpf
             try
             {
                 var newBrightness = int.Parse(setNewBrightnessTextBox.Text);
-                new DimmerLampCommand(lampRepository).Execute(SelectedLamp.Id, newBrightness);
+                new DimmerLampCommand(lampRepository).Execute(SelectedLamp.Id, 5);
                 setNewBrightnessTextBox.Text = "";
                 RefreshLampsList();
             }
@@ -188,27 +188,19 @@ namespace BlaisePascal.SmartHouse.Wpf
 
             if (pressedButton != null)
             {
-                // 2. Prendiamo la lampada della card (il DataContext)
-                // Usa "LampDto" se necessario
                 var LampfromButton = pressedButton.DataContext as LampDto;
 
                 if (LampfromButton != null)
                 {
-                    // 3. Controlliamo il DATO (non la grafica!)
                     if (LampfromButton.DeviceStatus == "Off")
                     {
-                        // Era spenta -> La accendiamo
                         new SwitchOnLampCommand(lampRepository).Execute(LampfromButton.Id);
                     }
                     else
                     {
-                        // Era accesa -> La spegniamo
                         new SwitchOffLampCommand(lampRepository).Execute(LampfromButton.Id);
                     }
 
-                    // 4. Ricarichiamo la lista. 
-                    // In questo modo, lo XAML rileggerà il nuovo DeviceStatus e 
-                    // cambierà il colore del bottone automaticamente!
                     RefreshLampsList();
                 }
             }
