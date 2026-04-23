@@ -51,13 +51,24 @@ namespace BlaisePascal.SmartHouse.Wpf
         {
             renameTextBox.Visibility = Visibility.Visible;
             renameButton.Visibility = Visibility.Visible;
-            dimmerButton.Visibility = Visibility.Visible;
-            setNewBrightnessTextBox.Visibility = Visibility.Visible;
-            brightenButton.Visibility = Visibility.Visible;
+            dimmerBrightenGrid.Visibility = Visibility.Visible;
             setBrightnessButton.Visibility = Visibility.Visible;
             switchOnButton.Visibility = Visibility.Visible;
             switchOffButton.Visibility = Visibility.Visible;
             removeLampButton.Visibility = Visibility.Visible;
+        }
+
+        private void ShowCreation()
+        {
+            renameTextBox.Visibility = Visibility.Collapsed;
+            renameButton.Visibility = Visibility.Collapsed;
+            dimmerBrightenGrid.Visibility = Visibility.Collapsed;
+            setBrightnessButton.Visibility = Visibility.Collapsed;
+            switchOnButton.Visibility = Visibility.Collapsed;
+            switchOffButton.Visibility = Visibility.Collapsed;
+            removeLampButton.Visibility = Visibility.Collapsed;
+            creationButton.IsEnabled = false;
+            controllerButton.IsEnabled = true;
         }
 
 
@@ -191,7 +202,7 @@ namespace BlaisePascal.SmartHouse.Wpf
 
         private void creationButton_Click(object sender, RoutedEventArgs e)
         {
-
+            ShowCreation();
         }
 
         private void controllerButton_Click(object sender, RoutedEventArgs e)
