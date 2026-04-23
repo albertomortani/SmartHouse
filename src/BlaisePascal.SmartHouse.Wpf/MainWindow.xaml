@@ -8,176 +8,233 @@
         Title="MainWindow"
         Height="550"
         Width="800">
+    
     <Grid Background="#121212">
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="1.5*" />
             <ColumnDefinition Width="3*" />
         </Grid.ColumnDefinitions>
 
-        <materialDesign:Card Grid.Column="0"
-                             Margin="10"
-                             Background="#1e1e1e">
+        <materialDesign:Card 
+                        Grid.Column="0"
+                        Margin="10"
+                        Background="#1e1e1e">
             <Grid>
-
                 <Grid>
-</Grid>
-                <Grid
-                    x:Name="creationGrid"
-                    Visibility="Visible">
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
-                        <RowDefinition Height="1.7*" />
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="0.5*" />
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="0.5*" />
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
                     </Grid.RowDefinitions>
 
-                    <Grid Grid.Row="0"
-                      Name="ControllerCreationButtonGrid"
-                      Margin="10">
+                    <Grid
+                        Margin="15">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*" />
                             <ColumnDefinition Width="*" />
                         </Grid.ColumnDefinitions>
-
-                        <Button Grid.Column="0"
+                        <Button Grid.Row="0"
                             Name="creationButton"
                             Content="Creation"
                             Margin="0,0,10,0"
                             Background="#1e1e1e"
                             Height="32"
+                            IsEnabled="False"
                             VerticalAlignment="Top"
                             Click="creationButton_Click" />
-
                         <Button Grid.Column="1"
                             Name="controllerButton"
                             Content="Controller"
-                            IsEnabled="False"
+                            IsEnabled="true"
                             Margin="10,0,0,0"
                             Background="#1e1e1e"
                             Click="controllerButton_Click" />
                     </Grid>
 
-                    <TextBox Grid.Row="2"
-                         Name="renameTextBox"
-                         materialDesign:HintAssist.Hint="New name"
-                         Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                         Padding="3"
-                         Visibility="Collapsed"
-                         Margin="13,0,13,7"
-                         Foreground="#ffffff" />
+                    <Grid
+                        Grid.Row="1">
+                        <Grid x:Name="controllerGrid" Visibility="Collapsed">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="0.2*" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="0.2*" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
 
-                    <Button x:Name="renameButton"
-                        Visibility="Collapsed"
-                        IsEnabled="False"
-                        Grid.Row="3"
-                        Content="Rename lamp"
-                        Margin="13,0,13,7"
-                        Background="#1e1e1e" />
+                            <TextBox 
+                                Grid.Row="1"
+                                Name="renameTextBox"
+                                materialDesign:HintAssist.Hint="New name"
+                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                Padding="3"
+                                Margin="13,0,13,7"
+                                Foreground="#ffffff" />
 
-                    <Grid x:Name="dimmerBrightenGrid"
-                    Grid.Row="5"
-                      Margin="13,0,13,7"
-                      Visibility="Collapsed">
+                            <Button 
+                                x:Name="renameButton"
+                                Grid.Row="2"
+                                IsEnabled="False"
+                                Content="Rename lamp"
+                                Margin="13,0,13,7"
+                                Background="#1e1e1e" />
 
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="2*" />
-                            <ColumnDefinition Width="*" />
-                        </Grid.ColumnDefinitions>
+                            <Grid 
+                                x:Name="dimmerBrightenGrid"
+                                Grid.Row="4"
+                                Margin="13,0,13,7">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="2*" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
 
-                        <Button Grid.Column="0"
-                            Name="dimmerButton"
-                            Content="-"
-                            Background="#1e1e1e"
-                            IsEnabled="False"
-                            Click="dimmerButton_Click" />
+                                <Button 
+                                    Grid.Column="0"
+                                    Name="dimmerButton"
+                                    Content="-"
+                                    Background="#1e1e1e"
+                                    IsEnabled="False"
+                                    Click="dimmerButton_Click" />
 
-                        <TextBox Grid.Column="1"
-                             Name="setNewBrightnessTextBox"
-                             materialDesign:HintAssist.Hint="Brightness"
-                             VerticalAlignment="Center"
-                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                             Padding="3"
-                             Margin="10,0,10,0"
-                             Foreground="#ffffff"
-                             IsReadOnly="True"
-                             TextChanged="setNewBrightnessTextBox_TextChanged"
-                             GotFocus="setNewBrightnessTextBox_GotFocus" />
+                                <TextBox 
+                                    Grid.Column="1"
+                                    Name="setNewBrightnessTextBox"
+                                    materialDesign:HintAssist.Hint="Brightness"
+                                    VerticalAlignment="Center"
+                                    Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                    Padding="3"
+                                    Margin="10,0,10,0"
+                                    Foreground="#ffffff"
+                                    IsReadOnly="True"
+                                    TextChanged="setNewBrightnessTextBox_TextChanged"
+                                    GotFocus="setNewBrightnessTextBox_GotFocus" />
 
-                        <Button Grid.Column="2"
-                            Name="brightenButton"
-                            Content="+"
-                            Background="#1e1e1e"
-                            IsEnabled="False"
-                            Click="brightenButton_Click" />
+                                <Button 
+                                    Grid.Column="2"
+                                    Name="brightenButton"
+                                    Content="+"
+                                    Background="#1e1e1e"
+                                    IsEnabled="False"
+                                    Click="brightenButton_Click" />
+                            </Grid>
+
+                            <Button 
+                                Grid.Row="5"
+                                Name="setBrightnessButton"
+                                Content="Set new brightness"
+                                Margin="13,0,13,7"
+                                Background="#1e1e1e"
+                                IsEnabled="False"
+                                Click="setBrightnessButton_Click" />
+
+                            <Grid Grid.Row="7" Margin="13,0,13,7">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+
+                                <Button 
+                                    x:Name="switchOnButton"
+                                    Grid.Column="0"
+                                    Margin="0,0,10,0"
+                                    Background="#1e1e1e"
+                                    Content="Switch on" 
+                                    IsEnabled="False" Click="switchOnButton_Click"/>
+
+                                <Button 
+                                    x:Name="switchOffButton"
+                                    Grid.Column="1"
+                                    Margin="10,0,0,0"
+                                    IsEnabled="False"
+                                    Background="#1e1e1e"
+                                    Content="Switch off" Click="switchOffButton_Click" />
+                            </Grid>
+
+                            <Button 
+                                Grid.Row="8"
+                                Name="removeLampButton"
+                                Content="Remove lamp"
+                                Background="#1e1e1e"
+                                Margin="13,6,13,10"
+                                IsEnabled="False"
+                                Click="removeLampButton_Click" />
+                        </Grid>
                     </Grid>
 
-                    <Button Grid.Row="6"
-                        Visibility="Collapsed"
-                        Name="setBrightnessButton"
-                        Content="Set new brightness"
-                        Margin="13,0,13,7"
-                        Background="#1e1e1e"
-                        IsEnabled="False"
-                        Click="setBrightnessButton_Click" />
+                    <Grid
+                        Grid.Row="1"
+                        Visibility="Visible"
+                        Name="creationGrid">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="0.15*" />
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="0.04*"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="0.02*"/>
+                        </Grid.RowDefinitions>
+                        <TextBox
+                            Grid.Row="1"
+                            Name="inputNameTextBox"
+                            materialDesign:HintAssist.Hint="Name"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                            Padding="3"
+                            Margin="13,0,13,7"
+                            Foreground="#ffffff"
+                            TextChanged="inputNameTextBox_TextChanged"
+                            GotFocus="inputNameTextBox_GotFocus"/>
 
-                    <Grid Grid.Row="8"
-                      Margin="13,0,13,7">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="*" />
-                        </Grid.ColumnDefinitions>
+                        <TextBox
+                            Grid.Row="2"
+                            Name="inputBrigtnessTextBox"
+                            materialDesign:HintAssist.Hint="Brightness"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                            Padding="3"
+                            Margin="13,3,13,7"
+                            Foreground="#ffffff"
+                            TextChanged="inputBrightnessTextBox_TextChanged"
+                            GotFocus="inputBrightnessTextBox_GotFocus"/>
 
+                        <Button 
+                                Grid.Row="3"
+                                Name="addLampButton"
+                                Content="Add lamp"
+                                Margin="13,9,13,7"
+                                Background="#1e1e1e"
+                                IsEnabled="False"/>
 
-                        <Button x:Name="switchOnButton"
-                            Visibility="Collapsed"
-                            Grid.Column="0"
-                            Margin="0,0,10,0"
-                            Background="#1e1e1e"
-                            Content="Switch on" 
-                            IsEnabled="False"/>
+                        <TextBox
+                            Grid.Row="5"
+                            Name="inputDefaultNameTextBox"
+                            materialDesign:HintAssist.Hint="Name"
+                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                            Padding="3"
+                            Margin="13,3,13,7"
+                            Foreground="#ffffff" 
+                            TextChanged="inputDefaultNameTextBox_TextChanged"
+                            GotFocus="inputDefaultNameTextBox_GotFocus"/>
 
-                        <Button  x:Name="switchOffButton"
-                             Visibility="Collapsed"
-                            Grid.Column="1"
-                            Margin="10,0,0,0"
-                             IsEnabled="False"
-                            Background="#1e1e1e"
-                            Content="Switch off" />
+                        <Button 
+                                Grid.Row="6"
+                                Name="addDefaultLampButton"
+                                Content="Add default lamp"
+                                Margin="13,9,13,7"
+                                Background="#1e1e1e"
+                                IsEnabled="False" Click="addDefaultLampButton_Click"/>
                     </Grid>
-
-                    <Button Grid.Row="9"
-                        Name="removeLampButton"
-                        Visibility="Collapsed"
-                        Content="Remove lamp"
-                        Background="#1e1e1e"
-                        Margin="13,0,13,7"
-                        IsEnabled="False"
-                        Click="removeLampButton_Click" />
-
-                    <Grid>
-                        
-                    </Grid>
-
-
-                    <TextBox Grid.Row="1"
-                  Name="inputNameTextBox"
-                  materialDesign:HintAssist.Hint="New name"
-                  Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                  Padding="3"
-                  Visibility="Visible"
-                  Margin="13,0,13,7"
-                  Foreground="#ffffff" />
                 </Grid>
             </Grid>
-            
-            
+
+
+ 
+
+
         </materialDesign:Card>
 
 
@@ -252,6 +309,5 @@
                 </ListBox.ItemTemplate>
             </ListBox>
         </materialDesign:Card>
-
     </Grid>
 </Window>
