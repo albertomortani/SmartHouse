@@ -26,6 +26,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Images", "Images", "{6AE0BB
 		..\..\..\Downloads\lamp.png = ..\..\..\Downloads\lamp.png
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.SharedKernel", "BlaisePascal.SmartHouse.SharedKernel\BlaisePascal.SmartHouse.SharedKernel.csproj", "{0325414C-5AAC-40CD-AF85-D6CE42A80206}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -56,6 +58,10 @@ Global
 		{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0325414C-5AAC-40CD-AF85-D6CE42A80206}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0325414C-5AAC-40CD-AF85-D6CE42A80206}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0325414C-5AAC-40CD-AF85-D6CE42A80206}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0325414C-5AAC-40CD-AF85-D6CE42A80206}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -67,6 +73,7 @@ Global
 		{408C94AC-5756-45F9-A98F-F99720E7B3B0} = {6C83A596-D32D-B35F-00DD-F0C99B673980}
 		{66683504-8271-4305-B957-BE731868FB7B} = {6C83A596-D32D-B35F-00DD-F0C99B673980}
 		{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366} = {6C83A596-D32D-B35F-00DD-F0C99B673980}
+		{0325414C-5AAC-40CD-AF85-D6CE42A80206} = {6C83A596-D32D-B35F-00DD-F0C99B673980}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {3C2C43EA-3049-4D83-9634-E900036E5C50}

@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BlaisePascal.SmartHouse.SharedKernel
+{
+    public abstract class Entity
+    {
+        public Guid Id { get; set; }
+
+        private readonly List<IDomainEvent> _domainEvents = new();
+
+        protected Entity()
+        {
+            Id = Guid.NewGuid();
+        }
+
+        protected Entity(Guid id)
+        {
+            Id = id;
+        }
+    }
+}
