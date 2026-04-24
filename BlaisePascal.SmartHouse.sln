@@ -8,9 +8,6 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{8F526551-F0FF-44DC-A1A1-ED06A3148DAB}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.Domain", "src\BlaisePascal.SmartHouse.Domain\BlaisePascal.SmartHouse.Domain.csproj", "{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}"
-	ProjectSection(ProjectDependencies) = postProject
-		{0325414C-5AAC-40CD-AF85-D6CE42A80206} = {0325414C-5AAC-40CD-AF85-D6CE42A80206}
-	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.TestDomain", "test\BlaisePascal.SmartHouse.TestDomain\BlaisePascal.SmartHouse.TestDomain.csproj", "{BD3CE539-BB8C-42C5-BED9-B633FB38BCC7}"
 EndProject
@@ -25,10 +22,6 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.Wpf", "src\BlaisePascal.SmartHouse.Wpf\BlaisePascal.SmartHouse.Wpf.csproj", "{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Images", "Images", "{6AE0BB0E-AC7C-44BA-B7B4-28D54C338E3C}"
-	ProjectSection(SolutionItems) = preProject
-		..\..\..\Downloads\lamp.png = ..\..\..\Downloads\lamp.png
-		..\..\..\Downloads\onofff-removebg-preview.png = ..\..\..\Downloads\onofff-removebg-preview.png
-	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.SharedKernel", "BlaisePascal.SmartHouse.SharedKernel\BlaisePascal.SmartHouse.SharedKernel.csproj", "{0325414C-5AAC-40CD-AF85-D6CE42A80206}"
 EndProject

@@ -268,14 +268,5 @@ namespace BlaisePascal.SmartHouse.Wpf
             RefreshLampsList();
         }
 
-        private void showMoreButton_Click(object sender, RoutedEventArgs e)
-        {
-            var showMoreButton = sender as Button;
-            if(showMoreButton != null)
-            {
-                showMoreButton.Visibility = Visibility.Collapsed;
-
-            }
-        }
     }
 }
