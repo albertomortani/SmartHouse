@@ -21,5 +21,12 @@ namespace BlaisePascal.SmartHouse.SharedKernel
         {
             Id = id;
         }
+
+        protected void Raise(IDomainEvent domainEvent)
+        {
+            _domainEvents.Add(domainEvent);
+        }
+
+        public void ClearEvents() => _domainEvents.Clear();
     }
 }

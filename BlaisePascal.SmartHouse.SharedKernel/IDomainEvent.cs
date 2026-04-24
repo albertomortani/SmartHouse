@@ -6,7 +6,13 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.SharedKernel
 {
-    internal class IDomainEvent
+    public interface IDomainEvent
     {
+        DateTime OccurredOnUtc { get; }
+    }
+
+    public abstract class DomainEvent : IDomainEvent
+    {
+        public DateTime OccurredOnUtc { get; } = DateTime.UtcNow;
     }
 }

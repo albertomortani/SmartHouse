@@ -13,4 +13,12 @@
     <None Remove="Devices\LuminuosDevices\Nuova cartella1\**" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Devices\Abstraction\Errors\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\BlaisePascal.SmartHouse.SharedKernel\BlaisePascal.SmartHouse.SharedKernel.csproj" />
+  </ItemGroup>
+
 </Project>
