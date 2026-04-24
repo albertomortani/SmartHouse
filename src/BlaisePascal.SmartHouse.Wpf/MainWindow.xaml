@@ -193,7 +193,7 @@
 
                         <TextBox
                             Grid.Row="2"
-                            Name="inputBrigtnessTextBox"
+                            Name="inputBrightnessTextBox"
                             materialDesign:HintAssist.Hint="Brightness"
                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
                             Padding="3"
@@ -208,7 +208,8 @@
                                 Content="Add lamp"
                                 Margin="13,9,13,7"
                                 Background="#1e1e1e"
-                                IsEnabled="False"/>
+                                IsEnabled="False"
+                                Click="addLampButton_Click"/>
 
                         <TextBox
                             Grid.Row="5"
@@ -256,8 +257,8 @@
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <materialDesign:Card
-                            Width="160"
-                            Height="130"
+                            Width="Auto"
+                            Height="Auto"
                             Margin="8"
                             Background="#1e1e1e">
 
@@ -304,6 +305,73 @@
                                         FontSize="12"
                                         Foreground="Gray"/>
                                 </StackPanel>
+
+                                <Button
+                                     Name="showMoreButton"
+                                     Height="Auto"
+                                     Width="Auto"
+                                     Margin="0, 10, 0, 0"
+                                     Background="Gray"
+                                     Content="Show more"
+                                     FontSize="12"
+                                     Visibility="Visible"
+                                    Click="showMoreButton_Click">
+                                </Button>
+
+                                <StackPanel
+                                    x:Name="idStackPanel"
+                                    Orientation="Horizontal"
+                                    Margin="0, 2, 0, 2"
+                                    Visibility="Collapsed">
+                                    <TextBlock
+                                        Text="Id: "
+                                        VerticalAlignment="Center"
+                                        FontSize="12"
+                                        Foreground="Gray"/>
+                                    <TextBlock
+                                        Text="{Binding Id}"
+                                        Margin="3,0,0,0"
+                                        HorizontalAlignment="Center"
+                                        FontSize="12"
+                                        Foreground="Gray"/>
+                                </StackPanel>
+
+                                <StackPanel
+                                    Visibility="Collapsed"
+                                    Orientation="Horizontal"
+                                    Margin="0, 2, 0, 2"
+                                    Name="creationHourStackPanel">
+                                    <TextBlock
+                                        Text="Creation hour: "
+                                        VerticalAlignment="Center"
+                                        FontSize="12"
+                                        Foreground="Gray"/>
+                                    <TextBlock
+                                        Text="{Binding CreationHour}"
+                                        Margin="3,0,0,0"
+                                        HorizontalAlignment="Center"
+                                        FontSize="12"
+                                        Foreground="Gray"/>
+                                </StackPanel>
+
+                                <StackPanel
+                                    Visibility="Collapsed"
+                                    Name="lastModifiedStackPanel"
+                                    Orientation="Horizontal"
+                                    Margin="0, 2, 0, 2">
+                                    <TextBlock
+                                        Text="Last modify: "
+                                        VerticalAlignment="Center"
+                                        FontSize="12"
+                                        Foreground="Gray"/>
+                                    <TextBlock
+                                        Text="{Binding LastModified}"
+                                        Margin="3,0,0,0"
+                                        HorizontalAlignment="Center"
+                                        FontSize="12"
+                                        Foreground="Gray"/>
+                                </StackPanel>
+
                             </StackPanel>
                         </materialDesign:Card>
                     </DataTemplate>
