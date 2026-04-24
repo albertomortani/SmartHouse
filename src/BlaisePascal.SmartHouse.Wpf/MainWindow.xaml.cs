@@ -1,5 +1,6 @@
 ﻿using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Dto;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
@@ -43,7 +44,7 @@ namespace BlaisePascal.SmartHouse.Wpf
             if (SelectedLamp != null)
             {
                 removeLampButton.IsEnabled = true;
-                setNewBrightnessTextBox.IsReadOnly = false;
+                setNewBrightnessTextBox.IsReadOnly = true;
 
                 if (SelectedLamp.DeviceStatus == "On")
                 {
@@ -66,7 +67,7 @@ namespace BlaisePascal.SmartHouse.Wpf
                 switchOnButton.IsEnabled = false;
                 switchOffButton.IsEnabled = false;
                 removeLampButton.IsEnabled = false;
-                setNewBrightnessTextBox.IsReadOnly = true;
+                setNewBrightnessTextBox.IsReadOnly = false;
 
             }
         }
@@ -88,24 +89,24 @@ namespace BlaisePascal.SmartHouse.Wpf
 
         private void inputNameTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (!string.IsNullOrEmpty(inputNameTextBox.Text))
+            if (!string.IsNullOrEmpty(inputNameTextBox.Text) && !string.IsNullOrEmpty(inputBrigtnessTextBox.Text))
             {
                 addLampButton.IsEnabled = true;
-            }
-
-            else
+            } else
+            {
                 addLampButton.IsEnabled = false;
+            }
         }
 
         private void inputBrightnessTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (!string.IsNullOrEmpty(inputBrigtnessTextBox.Text))
+            if (!string.IsNullOrEmpty(inputNameTextBox.Text) && !string.IsNullOrEmpty(inputBrigtnessTextBox.Text))
             {
                 addLampButton.IsEnabled = true;
-            }
-
-            else
+            } else
+            {
                 addLampButton.IsEnabled = false;
+            }
         }
         private void inputNameTextBox_GotFocus(object sender, RoutedEventArgs e)
         {
@@ -121,22 +122,11 @@ namespace BlaisePascal.SmartHouse.Wpf
         {
             try
             {
-                lampsList.SelectedItem = null;
-
-                if (string.IsNullOrEmpty(inputBrigtnessTextBox.Text))
-                {
-                    new AddLampCommand(lampRepository).Execute(inputNameTextBox.Text);
-
-                }
-                else
-                {
-                    int brightness = int.Parse(inputBrigtnessTextBox.Text);
-                    new AddLampCommand(lampRepository).Execute(inputNameTextBox.Text, brightness);
-                }
-
+                int brightness = int.Parse(inputBrigtnessTextBox.Text);
+                new AddLampCommand(lampRepository).Execute(inputNameTextBox.Text, brightness);
+                addLampButton.IsEnabled = false;
                 inputNameTextBox.Text = "";
                 inputBrigtnessTextBox.Text = "";
-                addLampButton.IsEnabled = false;
                 RefreshLampsList();
             }
 
@@ -172,28 +162,20 @@ namespace BlaisePascal.SmartHouse.Wpf
         }
 
 
-       
-
-
 
         private void setNewBrightnessTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(setNewBrightnessTextBox.Text))
-            {
-                setBrightnessButton.IsEnabled = false;
-                dimmerButton.IsEnabled = true;
-                brightenButton.IsEnabled = true;
-            } else
+            if (!string.IsNullOrWhiteSpace(setNewBrightnessTextBox.Text))
             {
                 setBrightnessButton.IsEnabled = true;
                 dimmerButton.IsEnabled = false;
                 brightenButton.IsEnabled = false;
+            } else
+            {
+                setBrightnessButton.IsEnabled = false;
+                dimmerButton.IsEnabled = true;
+                brightenButton.IsEnabled = true;
             }
-        }
-
-        private void setNewBrightnessTextBox_GotFocus(object sender, RoutedEventArgs e)
-        {
-            lampsList.SelectedItem = null;
         }
 
         private void setBrightnessButton_Click(object sender, RoutedEventArgs e)
@@ -236,11 +218,6 @@ namespace BlaisePascal.SmartHouse.Wpf
             RefreshLampsList();
         }
 
-       
-
-        
-    
-
         private void switchOnButton_Click(object sender, RoutedEventArgs e)
         {
             new SwitchOnLampCommand(lampRepository).Execute(SelectedLamp.Id);
@@ -250,6 +227,23 @@ namespace BlaisePascal.SmartHouse.Wpf
         {
             new SwitchOffLampCommand(lampRepository).Execute(SelectedLamp.Id);
             RefreshLampsList();
+        }
+
+        private void renameTextBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            if(!string.IsNullOrWhiteSpace(renameTextBox.Text))
+            {
+                renameButton.IsEnabled = false;
+            }
+            else
+            {
+                renameButton.IsEnabled = true;
+            }
+        }
+
+        private void renameButton_Click(object sender, RoutedEventArgs e)
+        {
+            new RenameLampCommand(lampRepository).Execute(renameTextBox.Text, SelectedLamp.Id);
         }
 
         
