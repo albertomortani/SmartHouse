@@ -72,7 +72,8 @@
                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
                                 Padding="3"
                                 Margin="13,0,13,7"
-                                Foreground="#ffffff" />
+                                Foreground="#ffffff" 
+                                TextChanged="renameTextBox_TextChanged"/>
 
                             <Button 
                                 x:Name="renameButton"
@@ -80,7 +81,8 @@
                                 IsEnabled="False"
                                 Content="Rename lamp"
                                 Margin="13,0,13,7"
-                                Background="#1e1e1e" />
+                                Background="#1e1e1e"
+                                Click="renameButton_Click"/>
 
                             <Grid 
                                 x:Name="dimmerBrightenGrid"
@@ -110,8 +112,7 @@
                                     Margin="10,0,10,0"
                                     Foreground="#ffffff"
                                     IsReadOnly="True"
-                                    TextChanged="setNewBrightnessTextBox_TextChanged"
-                                    GotFocus="setNewBrightnessTextBox_GotFocus" />
+                                    TextChanged="setNewBrightnessTextBox_TextChanged" />
 
                                 <Button 
                                     Grid.Column="2"
