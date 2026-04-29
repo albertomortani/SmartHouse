@@ -5,6 +5,7 @@ using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Commands
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Dto;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.LuminousDevices;
+using System.Drawing;
 using System.Windows;
 using System.Windows.Controls;
 
@@ -268,5 +269,23 @@ namespace BlaisePascal.SmartHouse.Wpf
             RefreshLampsList();
         }
 
+        private void onOffButton_Click(object sender, RoutedEventArgs e)
+        {
+            var selectedButton = sender as Button;
+            var selectedLamp = selectedButton.DataContext as LampDto;
+            if (selectedLamp != null)
+            {
+                if (selectedLamp.DeviceStatus == "On")
+                {
+                    new SwitchOffLampCommand(lampRepository).Execute(selectedLamp.Id);
+                }
+                else
+                {
+                    new SwitchOnLampCommand(lampRepository).Execute(selectedLamp.Id);
+                }
+
+                RefreshLampsList();
+            }
+        }
     }
 }

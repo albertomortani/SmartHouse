@@ -8,7 +8,7 @@
         Title="MainWindow"
         Height="550"
         Width="800">
-    
+
     <Grid Background="#121212">
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="1.5*" />
@@ -171,7 +171,7 @@
                         Visibility="Visible"
                         Name="creationGrid">
                         <Grid.RowDefinitions>
-                            <RowDefinition Height="0.15*" />
+                            <RowDefinition Height="Auto" />
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
@@ -180,6 +180,21 @@
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="0.02*"/>
                         </Grid.RowDefinitions>
+
+                        <Border Grid.Row="0"
+                                BorderBrush="Black"
+                                BorderThickness="4"
+                                HorizontalAlignment="Center"
+                                Margin="0,20,0,30">
+                            <Image 
+                                Source="C:\Users\davide.cesaretti\Downloads\lamp.png"
+                                Height="170"
+                                Width="190"
+                                Margin="10"
+                                Stretch="Uniform">
+                            </Image>
+                        </Border>
+
                         <TextBox
                             Grid.Row="1"
                             Name="inputNameTextBox"
@@ -234,20 +249,21 @@
             </Grid>
 
 
- 
+
 
 
         </materialDesign:Card>
 
 
         <materialDesign:Card
-            Grid.Column="1"
-            Margin="10"
-            Background="#121212">
+    Grid.Column="1"
+    Margin="10"
+    Background="#121212">
 
             <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-                     x:Name="lampsList" 
-                     Margin="10" SelectionChanged="lampsList_SelectionChanged">
+             x:Name="lampsList" 
+             Margin="10" 
+             SelectionChanged="lampsList_SelectionChanged">
                 <ListBox.ItemsPanel>
                     <ItemsPanelTemplate>
                         <WrapPanel />
@@ -257,118 +273,142 @@
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <materialDesign:Card
-                            Width="Auto"
-                            Height="Auto"
-                            Margin="8"
-                            Background="#1e1e1e">
+                    Width="Auto"
+                    Height="Auto"
+                    Margin="8"
+                    Background="#1e1e1e">
 
                             <StackPanel Orientation="Vertical" Margin="10">
 
-                                <StackPanel
-                                    Orientation="Horizontal">
+                                <Grid Margin="3">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
 
                                     <TextBlock
-                                        Margin="0, 5, 0, 0"
-                                        Text="{Binding Name}"
-                                        FontWeight="Bold"
-                                        FontSize="16"
-                                        TextTrimming="CharacterEllipsis"
-                                        Foreground="#ffffff">
-                                    </TextBlock>
+                                Grid.Column="0"
+                                Text="{Binding Name}"
+                                FontWeight="Bold"
+                                FontSize="16"
+                                TextTrimming="CharacterEllipsis"
+                                Foreground="#ffffff"
+                                VerticalAlignment="Center"
+                                Margin="0,0,7,0" />
 
-                                    <Button>
-                                        
+                                    <Button
+                                        x:Name="onOffButton"
+                                        Grid.Column="1"
+                                        Width="25" 
+                                        Height="25"
+                                        Margin="3"
+                                        VerticalAlignment="Center"
+                                        HorizontalAlignment="Right"
+                                        Click="onOffButton_Click">
+                                        <Button.Style>
+                                            <Style TargetType="Button" BasedOn="{StaticResource MaterialDesignFlatMidBgButton}">
+                                                <Setter Property="Background" Value="Gray" />
+                                                <Setter Property="BorderBrush" Value="Transparent"/>
+
+                                                <Setter Property="materialDesign:ButtonAssist.CornerRadius" Value="4" />
+
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding DeviceStatus}" Value="On">
+                                                        <Setter Property="Background" Value="Green" />
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding DeviceStatus}" Value="Off">
+                                                        <Setter Property="Background" Value="Red" />
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </Button.Style>
                                     </Button>
-                                </StackPanel>
-
-                                
-                                
-                                
+                                </Grid>
 
                                 <StackPanel
-                                    Orientation="Horizontal"
-                                    Margin="0, 10, 0, 2">
+                            Orientation="Horizontal"
+                            Margin="0, 10, 0, 2">
                                     <TextBlock
-                                        Text="Brightness: "
-                                        VerticalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="Brightness: "
+                                VerticalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                     <TextBlock
-                                        Text="{Binding Brightness}"
-                                        Margin="3,0,0,0"
-                                        HorizontalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="{Binding Brightness}"
+                                Margin="3,0,0,0"
+                                HorizontalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                 </StackPanel>
 
                                 <StackPanel
-                                    Orientation="Horizontal"
-                                    Margin="0, 2, 0, 2">
+                            Orientation="Horizontal"
+                            Margin="0, 2, 0, 2">
                                     <TextBlock
-                                        Text="Status: "
-                                        VerticalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="Status: "
+                                VerticalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                     <TextBlock
-                                        Text="{Binding DeviceStatus}"
-                                        Margin="3,0,0,0"
-                                        HorizontalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="{Binding DeviceStatus}"
+                                Margin="3,0,0,0"
+                                HorizontalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                 </StackPanel>
 
                                 <StackPanel
-                                    x:Name="idStackPanel"
-                                    Orientation="Horizontal"
-                                    Margin="0, 2, 0, 2"
-                                    Visibility="Collapsed">
+                            x:Name="idStackPanel"
+                            Orientation="Horizontal"
+                            Margin="0, 2, 0, 2"
+                            Visibility="Collapsed">
                                     <TextBlock
-                                        Text="Id: "
-                                        VerticalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="Id: "
+                                VerticalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                     <TextBlock
-                                        Text="{Binding Id}"
-                                        Margin="3,0,0,0"
-                                        HorizontalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="{Binding Id}"
+                                Margin="3,0,0,0"
+                                HorizontalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                 </StackPanel>
 
                                 <StackPanel
-                                    Visibility="Collapsed"
-                                    Orientation="Horizontal"
-                                    Margin="0, 2, 0, 2"
-                                    Name="creationHourStackPanel">
+                            Visibility="Collapsed"
+                            Orientation="Horizontal"
+                            Margin="0, 2, 0, 2"
+                            Name="creationHourStackPanel">
                                     <TextBlock
-                                        Text="Creation hour: "
-                                        VerticalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="Creation hour: "
+                                VerticalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                     <TextBlock
-                                        Text="{Binding CreationHour}"
-                                        Margin="3,0,0,0"
-                                        HorizontalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="{Binding CreationHour}"
+                                Margin="3,0,0,0"
+                                HorizontalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                 </StackPanel>
 
                                 <StackPanel
-                                    Visibility="Collapsed"
-                                    Name="lastModifiedStackPanel"
-                                    Orientation="Horizontal"
-                                    Margin="0, 2, 0, 2">
+                            Visibility="Collapsed"
+                            Name="lastModifiedStackPanel"
+                            Orientation="Horizontal"
+                            Margin="0, 2, 0, 2">
                                     <TextBlock
-                                        Text="Last modify: "
-                                        VerticalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="Last modify: "
+                                VerticalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                     <TextBlock
-                                        Text="{Binding LastModified}"
-                                        Margin="3,0,0,0"
-                                        HorizontalAlignment="Center"
-                                        FontSize="12"
-                                        Foreground="Gray"/>
+                                Text="{Binding LastModified}"
+                                Margin="3,0,0,0"
+                                HorizontalAlignment="Center"
+                                FontSize="12"
+                                Foreground="Gray"/>
                                 </StackPanel>
 
                             </StackPanel>
