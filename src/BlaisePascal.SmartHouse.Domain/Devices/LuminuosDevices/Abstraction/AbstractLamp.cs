@@ -1,5 +1,6 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
 
@@ -33,6 +34,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
             AbstractLampValidator.CheckIsOn(DeviceStatus);
             AbstractLampValidator.IsPositive(value);
             Brightness = Brightness.CreateNewNormal(Brightness + value);
+            
             LastModified = DateTime.UtcNow;
         }
 
