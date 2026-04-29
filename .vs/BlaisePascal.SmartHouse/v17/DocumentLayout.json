@@ -1,60 +1,68 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\",
+  "WorkspaceRootPath": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6AE0BB0E-AC7C-44BA-B7B4-28D54C338E3C}|Images{6AE0BB0E-AC7C-44BA-B7B4-28D54C338E3C}|C:\\Users\\alberto.mortani\\Downloads\\onofff-removebg-preview.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|solutionrelative:blaisepascal.smarthouse.sharedkernel\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6AE0BB0E-AC7C-44BA-B7B4-28D54C338E3C}|Images{6AE0BB0E-AC7C-44BA-B7B4-28D54C338E3C}|C:\\Users\\davide.cesaretti\\Downloads\\lamp.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\abstraction\\events\\deviceswitchedoffevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\abstraction\\events\\deviceswitchedoffevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|solutionrelative:src\\blaisepascal.smarthouse.domain\\devices\\abstraction\\events\\deviceswitchedoffevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\luminuosdevices\\abstraction\\events\\brightnesschangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|solutionrelative:blaisepascal.smarthouse.sharedkernel\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\luminuosdevices\\abstraction\\events\\brightnesschangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|solutionrelative:src\\blaisepascal.smarthouse.domain\\devices\\luminuosdevices\\abstraction\\events\\brightnesschangedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\abstraction\\events\\deviceswitchedonevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\abstraction\\events\\deviceswitchedonevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|solutionrelative:src\\blaisepascal.smarthouse.domain\\devices\\abstraction\\events\\deviceswitchedonevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|solutionrelative:blaisepascal.smarthouse.sharedkernel\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\luminuosdevices\\lamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.domain\\devices\\luminuosdevices\\lamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{30EB9C6B-CB6C-4F77-8B1C-2D21AA339C3C}|src\\BlaisePascal.SmartHouse.Domain\\BlaisePascal.SmartHouse.Domain.csproj|solutionrelative:src\\blaisepascal.smarthouse.domain\\devices\\luminuosdevices\\lamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\errortype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\errortype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|solutionrelative:blaisepascal.smarthouse.sharedkernel\\errortype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|solutionrelative:blaisepascal.smarthouse.sharedkernel\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\blaisepascal.smarthouse.sharedkernel\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0325414C-5AAC-40CD-AF85-D6CE42A80206}|BlaisePascal.SmartHouse.SharedKernel\\BlaisePascal.SmartHouse.SharedKernel.csproj|solutionrelative:blaisepascal.smarthouse.sharedkernel\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.infrastructure\\repositories\\devices\\luminuosdevices\\lampdevice\\jsonlamprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.infrastructure\\repositories\\devices\\luminuosdevices\\lampdevice\\jsonlamprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|solutionrelative:src\\blaisepascal.smarthouse.infrastructure\\repositories\\devices\\luminuosdevices\\lampdevice\\jsonlamprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.infrastructure\\repositories\\devices\\luminuosdevices\\lampdevice\\inmemorylamprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.infrastructure\\repositories\\devices\\luminuosdevices\\lampdevice\\inmemorylamprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|solutionrelative:src\\blaisepascal.smarthouse.infrastructure\\repositories\\devices\\luminuosdevices\\lampdevice\\inmemorylamprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|c:\\users\\alberto.mortani\\desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.infrastructure\\helper\\localpathhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|c:\\users\\davide.cesaretti\\desktop\\smarthouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.infrastructure\\helper\\localpathhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{408C94AC-5756-45F9-A98F-F99720E7B3B0}|src\\BlaisePascal.SmartHouse.Infrastructure\\BlaisePascal.SmartHouse.Infrastructure.csproj|solutionrelative:src\\blaisepascal.smarthouse.infrastructure\\helper\\localpathhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6AE0BB0E-AC7C-44BA-B7B4-28D54C338E3C}|Images{6AE0BB0E-AC7C-44BA-B7B4-28D54C338E3C}|C:\\Users\\alberto.mortani\\Downloads\\lamp.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\alberto.mortani\\Downloads\\lamp.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
     }
   ],
   "DocumentGroupContainers": [
@@ -64,31 +72,52 @@
       "DocumentGroups": [
         {
           "DockedWidth": 280,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "onofff-removebg-preview.png",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Downloads\\onofff-removebg-preview.png",
-              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\onofff-removebg-preview.png",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Downloads\\onofff-removebg-preview.png",
-              "RelativeToolTip": "..\\..\\..\\Downloads\\onofff-removebg-preview.png",
+              "DocumentIndex": 1,
+              "Title": "lamp.png",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Downloads\\lamp.png",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\lamp.png",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Downloads\\lamp.png",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\lamp.png",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-04-24T07:39:53.082Z",
+              "WhenOpened": "2026-04-29T08:43:30.511Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAuwBsBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:21:44.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml*",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T08:10:34.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "DeviceSwitchedOffEvent.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOffEvent.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOffEvent.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOffEvent.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOffEvent.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOffEvent.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOffEvent.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -97,115 +126,107 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "BrightnessChangedEvent.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\Events\\BrightnessChangedEvent.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\Events\\BrightnessChangedEvent.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\Events\\BrightnessChangedEvent.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\Events\\BrightnessChangedEvent.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\Events\\BrightnessChangedEvent.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\Events\\BrightnessChangedEvent.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T06:54:43.061Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Entity.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
-              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
-              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T06:23:01.742Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-24T06:54:43.061Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "DeviceSwitchedOnEvent.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
+              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
+              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T07:08:26.576Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-24T06:23:01.742Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Lamp.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Title": "DeviceSwitchedOnEvent.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\Events\\DeviceSwitchedOnEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T06:52:52.321Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IDomainEvent.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
-              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
-              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T06:23:55.087Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ErrorType.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
-              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
-              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T06:23:38.598Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-24T07:08:26.576Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "ValueObject.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
-              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
-              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Title": "Lamp.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Lamp.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T06:23:21.457Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-24T06:52:52.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
+              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:23:55.087Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Error.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
-              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
-              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
+              "Title": "ErrorType.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
+              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
+              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\ErrorType.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-24T06:23:09.291Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-24T06:23:38.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ValueObject.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
+              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
+              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\ValueObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:23:21.457Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
+              "Title": "Error.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
+              "RelativeDocumentMoniker": "BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
+              "RelativeToolTip": "BlaisePascal.SmartHouse.SharedKernel\\Error.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:23:09.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "InMemoryLampRepository.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\InMemoryLampRepository.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\InMemoryLampRepository.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\InMemoryLampRepository.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\InMemoryLampRepository.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\InMemoryLampRepository.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\InMemoryLampRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -213,22 +234,22 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "lamp.png",
               "DocumentMoniker": "C:\\Users\\alberto.mortani\\Downloads\\lamp.png",
-              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\lamp.png",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\alberto.mortani\\Downloads\\lamp.png",
               "ToolTip": "C:\\Users\\alberto.mortani\\Downloads\\lamp.png",
-              "RelativeToolTip": "..\\..\\..\\Downloads\\lamp.png",
+              "RelativeToolTip": "..\\..\\..\\..\\alberto.mortani\\Downloads\\lamp.png",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
               "WhenOpened": "2026-04-17T07:29:49.767Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "LocalPathHelper.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Helper\\LocalPathHelper.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Helper\\LocalPathHelper.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Infrastructure\\Helper\\LocalPathHelper.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Helper\\LocalPathHelper.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Helper\\LocalPathHelper.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Infrastructure\\Helper\\LocalPathHelper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -236,16 +257,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "JsonLampRepository.cs",
-              "DocumentMoniker": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\JsonLampRepository.cs",
+              "DocumentMoniker": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\JsonLampRepository.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\JsonLampRepository.cs",
-              "ToolTip": "C:\\Users\\alberto.mortani\\Desktop\\repos\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\JsonLampRepository.cs",
+              "ToolTip": "C:\\Users\\davide.cesaretti\\Desktop\\smartHouse\u00F9\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\JsonLampRepository.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Infrastructure\\Repositories\\Devices\\LuminuosDevices\\LampDevice\\JsonLampRepository.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-17T06:11:09.345Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-17T06:11:09.345Z"
             }
           ]
         }
