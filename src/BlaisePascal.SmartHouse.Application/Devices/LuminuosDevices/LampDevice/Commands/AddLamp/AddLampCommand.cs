@@ -12,7 +12,7 @@ using MediatR;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp
 {
-    /*public class AddLampCommand
+    public class AddLampCommand
     {
         private readonly ILampRepository _repository;
 
@@ -31,7 +31,7 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
         {
             _repository.Add(new Lamp(Brightness.CreateNewNormal(brightness), Name.CreateNew(lampName)));
         }
-    }*/
+    }
 
-    public sealed record AddLampCommand(string Name);
+    //public sealed record AddLampCommand(string Name);
 }
