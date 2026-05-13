@@ -24,7 +24,6 @@ namespace BlaisePascal.SmartHouse.Wpf
         public MainWindow()
         {
             InitializeComponent();
-            MainArea.Content = new LampView();
         }
 
         

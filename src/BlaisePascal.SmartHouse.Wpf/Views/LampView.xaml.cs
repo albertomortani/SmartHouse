@@ -18,9 +18,10 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
         private readonly ILampRepository lampRepository;
         public LampView()
         {
+            InitializeComponent();
             lampRepository = new InMemoryLampRepository();
             RefreshLampsList();
-            InitializeComponent();
+            
         }
 
         private void RefreshLampsList()
