@@ -59,6 +59,8 @@ namespace BlaisePascal.SmartHouse.Wpf
             if (SelectedLamp != null)
             {
                 removeLampButton.IsEnabled = true;
+                infoGrid.DataContext = SelectedLamp;
+                
 
                 if (SelectedLamp.DeviceStatus == "On")
                 {
@@ -68,9 +70,13 @@ namespace BlaisePascal.SmartHouse.Wpf
                     switchOffButton.IsEnabled = true;
                     setNewBrightnessTextBox.IsReadOnly = false;
                     renameTextBox.IsReadOnly = false;
+                    renameTextBox.DataContext = SelectedLamp;
+                    setNewBrightnessTextBox.DataContext = SelectedLamp;
                 }
                 else
                 {
+                    renameTextBox.DataContext = null;
+                    setNewBrightnessTextBox.DataContext = null;
                     dimmerButton.IsEnabled = false;
                     brightenButton.IsEnabled = false;
                     switchOnButton.IsEnabled = true;
@@ -78,6 +84,9 @@ namespace BlaisePascal.SmartHouse.Wpf
                 }
             }  else
             {
+                renameTextBox.DataContext = null;
+                setNewBrightnessTextBox.DataContext = null;
+                infoGrid.DataContext = null;
                 dimmerButton.IsEnabled = false;
                 brightenButton.IsEnabled = false;
                 switchOnButton.IsEnabled = false;
@@ -90,7 +99,7 @@ namespace BlaisePascal.SmartHouse.Wpf
         }
         private void ShowController()
         {
-            controllerGrid.Visibility = Visibility.Visible;
+            controllerStackPanel.Visibility = Visibility.Visible;
             creationGrid.Visibility = Visibility.Collapsed;
             controllerButton.IsEnabled = false;
             creationButton.IsEnabled = true;
@@ -99,7 +108,7 @@ namespace BlaisePascal.SmartHouse.Wpf
         }
         private void ShowCreation()
         {
-            controllerGrid.Visibility = Visibility.Collapsed;
+            controllerStackPanel.Visibility = Visibility.Collapsed;
             creationGrid.Visibility = Visibility.Visible;
             controllerButton.IsEnabled = true;
             creationButton.IsEnabled = false;
@@ -218,16 +227,18 @@ namespace BlaisePascal.SmartHouse.Wpf
 
         private void brightenButton_Click(object sender, RoutedEventArgs e)
         {
-            new BrightenLampCommand(lampRepository).Execute(SelectedLamp.Id, 10);
-            setNewBrightnessTextBox.Text = "";
-            RefreshLampsList();
+            int brightness = int.Parse(setNewBrightnessTextBox.Text);
+            brightness += 10;
+            setNewBrightnessTextBox.Text = $"{brightness}";
+            IsEnabled = true;
         }
 
         private void dimmerButton_Click(object sender, RoutedEventArgs e)
         {
-            new DimmerLampCommand(lampRepository).Execute(SelectedLamp.Id, 10);
-            setNewBrightnessTextBox.Text = "";
-            RefreshLampsList();
+            int brightness = int.Parse(setNewBrightnessTextBox.Text);
+            brightness -= 10;
+            setNewBrightnessTextBox.Text = $"{brightness}";
+            IsEnabled = true;
         }
 
 

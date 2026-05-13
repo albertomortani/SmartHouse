@@ -15,24 +15,22 @@
             <ColumnDefinition Width="3*" />
         </Grid.ColumnDefinitions>
 
-        <materialDesign:Card 
-                        Grid.Column="0"
-                        Margin="10"
-                        Background="#1e1e1e">
+        <materialDesign:Card Grid.Column="0"
+                             Margin="10"
+                             Background="#1e1e1e">
             <Grid>
-                <Grid>
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="*" />
-                    </Grid.RowDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
 
-                    <Grid
-                        Margin="15">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="*" />
-                        </Grid.ColumnDefinitions>
-                        <Button Grid.Row="0"
+                <Grid Margin="15">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <Button Grid.Column="0"
                             Name="creationButton"
                             Content="Creation"
                             Margin="0,0,10,0"
@@ -41,229 +39,236 @@
                             IsEnabled="False"
                             VerticalAlignment="Top"
                             Click="creationButton_Click" />
-                        <Button Grid.Column="1"
+
+                    <Button Grid.Column="1"
                             Name="controllerButton"
                             Content="Controller"
                             IsEnabled="true"
                             Margin="10,0,0,0"
                             Background="#1e1e1e"
                             Click="controllerButton_Click" />
-                    </Grid>
+                </Grid>
 
-                    <Grid
-                        Grid.Row="1">
-                        <Grid x:Name="controllerGrid" Visibility="Collapsed">
-                            <Grid.RowDefinitions>
-                                <RowDefinition Height="*" />
-                                <RowDefinition Height="Auto" />
-                                <RowDefinition Height="Auto" />
-                                <RowDefinition Height="0.2*" />
-                                <RowDefinition Height="Auto" />
-                                <RowDefinition Height="Auto" />
-                                <RowDefinition Height="0.2*" />
-                                <RowDefinition Height="Auto" />
-                                <RowDefinition Height="Auto" />
-                            </Grid.RowDefinitions>
+                <StackPanel Grid.Row="1"
+                            Orientation="Vertical"
+                            Margin="20,0,18,10"
+                            Name="controllerStackPanel">
 
-                            <TextBox 
-                                Grid.Row="1"
-                                Name="renameTextBox"
-                                materialDesign:HintAssist.Hint="New name"
-                                Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                Padding="3"
-                                Margin="13,0,13,7"
-                                Foreground="#ffffff" 
-                                TextChanged="renameTextBox_TextChanged"/>
-
-                            <Button 
-                                x:Name="renameButton"
-                                Grid.Row="2"
-                                IsEnabled="False"
-                                Content="Rename lamp"
-                                Margin="13,0,13,7"
-                                Background="#1e1e1e"
-                                Click="renameButton_Click"/>
-
-                            <Grid 
-                                x:Name="dimmerBrightenGrid"
-                                Grid.Row="4"
-                                Margin="13,0,13,7">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="2*" />
-                                    <ColumnDefinition Width="*" />
-                                </Grid.ColumnDefinitions>
-
-                                <Button 
-                                    Grid.Column="0"
-                                    Name="dimmerButton"
-                                    Content="-"
-                                    Background="#1e1e1e"
-                                    IsEnabled="False"
-                                    Click="dimmerButton_Click" />
-
-                                <TextBox 
-                                    Grid.Column="1"
-                                    Name="setNewBrightnessTextBox"
-                                    materialDesign:HintAssist.Hint="Brightness"
-                                    VerticalAlignment="Center"
-                                    Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                    Padding="3"
-                                    Margin="10,0,10,0"
-                                    Foreground="#ffffff"
-                                    IsReadOnly="True"
-                                    TextChanged="setNewBrightnessTextBox_TextChanged" />
-
-                                <Button 
-                                    Grid.Column="2"
-                                    Name="brightenButton"
-                                    Content="+"
-                                    Background="#1e1e1e"
-                                    IsEnabled="False"
-                                    Click="brightenButton_Click" />
-                            </Grid>
-
-                            <Button 
-                                Grid.Row="5"
-                                Name="setBrightnessButton"
-                                Content="Set new brightness"
-                                Margin="13,0,13,7"
-                                Background="#1e1e1e"
-                                IsEnabled="False"
-                                Click="setBrightnessButton_Click" />
-
-                            <Grid Grid.Row="7" Margin="13,0,13,7">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="*" />
-                                </Grid.ColumnDefinitions>
-
-                                <Button 
-                                    x:Name="switchOnButton"
-                                    Grid.Column="0"
-                                    Margin="0,0,10,0"
-                                    Background="#1e1e1e"
-                                    Content="Switch on" 
-                                    IsEnabled="False" Click="switchOnButton_Click"/>
-
-                                <Button 
-                                    x:Name="switchOffButton"
-                                    Grid.Column="1"
-                                    Margin="10,0,0,0"
-                                    IsEnabled="False"
-                                    Background="#1e1e1e"
-                                    Content="Switch off" Click="switchOffButton_Click" />
-                            </Grid>
-
-                            <Button 
-                                Grid.Row="8"
-                                Name="removeLampButton"
-                                Content="Remove lamp"
-                                Background="#1e1e1e"
-                                Margin="13,6,13,10"
-                                IsEnabled="False"
-                                Click="removeLampButton_Click" />
-                        </Grid>
-                    </Grid>
-
-                    <Grid
-                        Grid.Row="1"
-                        Visibility="Visible"
-                        Name="creationGrid">
+                    <Grid Name="infoGrid" Margin="0,10,0,0">
                         <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto" />
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
-                            <RowDefinition Height="0.04*"/>
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
-                            <RowDefinition Height="0.02*"/>
+                            <RowDefinition Height="Auto"/>
                         </Grid.RowDefinitions>
 
-                        <Border Grid.Row="0"
-                                BorderBrush="Black"
-                                BorderThickness="4"
-                                HorizontalAlignment="Center"
-                                Margin="0,20,0,30">
-                            <Image 
-                                Source="C:\Users\davide.cesaretti\Downloads\lamp.png"
-                                Height="170"
-                                Width="190"
-                                Margin="10"
-                                Stretch="Uniform">
-                            </Image>
-                        </Border>
+                        <TextBlock Grid.Row="0" Margin="0,0,0,4">
+                            <Run Text="Lamp name: " Foreground="Gray"/>
+                            <Run Text="{Binding Name}" Foreground="Gray" FontWeight="Bold"/>
+                        </TextBlock>
 
-                        <TextBox
-                            Grid.Row="1"
-                            Name="inputNameTextBox"
-                            materialDesign:HintAssist.Hint="Name"
-                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                            Padding="3"
-                            Margin="13,0,13,7"
-                            Foreground="#ffffff"
-                            TextChanged="inputNameTextBox_TextChanged"
-                            GotFocus="inputNameTextBox_GotFocus"/>
+                        <TextBlock Grid.Row="1" Margin="0,0,0,4">
+                            <Run Text="Brightness: " Foreground="Gray"/>
+                            <Run Text="{Binding Brightness}" Foreground="Gray"/>
+                        </TextBlock>
 
-                        <TextBox
-                            Grid.Row="2"
-                            Name="inputBrightnessTextBox"
-                            materialDesign:HintAssist.Hint="Brightness"
-                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                            Padding="3"
-                            Margin="13,3,13,7"
-                            Foreground="#ffffff"
-                            TextChanged="inputBrightnessTextBox_TextChanged"
-                            GotFocus="inputBrightnessTextBox_GotFocus"/>
+                        <TextBlock Grid.Row="2" Margin="0,0,0,4">
+                            <Run Text="Status: " Foreground="Gray"/>
+                            <Run Text="{Binding DeviceStatus}" Foreground="Gray"/>
+                        </TextBlock>
 
-                        <Button 
-                                Grid.Row="3"
-                                Name="addLampButton"
-                                Content="Add lamp"
-                                Margin="13,9,13,7"
+                        <TextBlock Grid.Row="3" Margin="0,0,0,4">
+                            <Run Text="Device ID: " Foreground="Gray"/>
+                            <Run Text="{Binding Id}" Foreground="Gray" FontSize="10"/>
+                        </TextBlock>
+
+                        <TextBlock Grid.Row="4" Margin="0,0,0,4">
+                            <Run Text="Created at: " Foreground="Gray"/>
+                            <Run Text="{Binding CreationHour}" Foreground="Gray"/>
+                        </TextBlock>
+
+                        <TextBlock Grid.Row="5" Margin="0,0,0,4">
+                            <Run Text="Last modified: " Foreground="Gray"/>
+                            <Run Text="{Binding LastModified}" Foreground="Gray"/>
+                        </TextBlock>
+                    </Grid>
+
+                    <TextBox Name="renameTextBox"
+                             materialDesign:HintAssist.Hint="New name"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             Padding="3"
+                             Margin="0,15,0,0"
+                             Foreground="#ffffff" 
+                             Text="{Binding Name}"
+                             TextChanged="renameTextBox_TextChanged"/>
+
+                    <Button x:Name="renameButton"
+                            IsEnabled="False"
+                            Content="Rename lamp"
+                            Margin="0,7,0,30"
+                            Background="#1e1e1e"
+                            Click="renameButton_Click"/>
+
+                    <Grid x:Name="dimmerBrightenGrid" Margin="0,0,0,7">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Button Grid.Column="0"
+                                Name="dimmerButton"
+                                Content="-"
                                 Background="#1e1e1e"
                                 IsEnabled="False"
-                                Click="addLampButton_Click"/>
+                                Click="dimmerButton_Click" />
 
-                        <TextBox
-                            Grid.Row="5"
-                            Name="inputDefaultNameTextBox"
-                            materialDesign:HintAssist.Hint="Name"
-                            Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                            Padding="3"
-                            Margin="13,3,13,7"
-                            Foreground="#ffffff" 
-                            TextChanged="inputDefaultNameTextBox_TextChanged"
-                            GotFocus="inputDefaultNameTextBox_GotFocus"/>
+                        <TextBox Grid.Column="1"
+                                 Name="setNewBrightnessTextBox"
+                                 materialDesign:HintAssist.Hint="Brightness"
+                                 VerticalAlignment="Center"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3"
+                                 Text="{Binding Brightness}"
+                                 Margin="10,0,10,0"
+                                 Foreground="#ffffff"
+                                 IsReadOnly="True"
+                                 TextChanged="setNewBrightnessTextBox_TextChanged" />
 
-                        <Button 
-                                Grid.Row="6"
-                                Name="addDefaultLampButton"
-                                Content="Add default lamp"
-                                Margin="13,9,13,7"
+                        <Button Grid.Column="2"
+                                Name="brightenButton"
+                                Content="+"
                                 Background="#1e1e1e"
-                                IsEnabled="False" Click="addDefaultLampButton_Click"/>
+                                IsEnabled="False"
+                                Click="brightenButton_Click" />
                     </Grid>
+
+                    <Button Name="setBrightnessButton"
+                            Content="Set new brightness"
+                            Margin="0,0,0,30"
+                            Background="#1e1e1e"
+                            IsEnabled="False"
+                            Click="setBrightnessButton_Click" />
+
+                    <Grid Margin="0,0,0,30">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Button x:Name="switchOnButton"
+                                Grid.Column="0"
+                                Margin="0,0,10,0"
+                                Background="#1e1e1e"
+                                Content="Switch on" 
+                                Padding="0"
+                                IsEnabled="False" 
+                                Click="switchOnButton_Click"/>
+
+                        <Button x:Name="switchOffButton"
+                                Grid.Column="1"
+                                Margin="10,0,0,0"
+                                IsEnabled="False"
+                                Padding="0"
+                                Background="#1e1e1e"
+                                Content="Switch off" 
+                                Click="switchOffButton_Click" />
+                    </Grid>
+
+                    <Button Name="removeLampButton"
+                            VerticalAlignment="Top"
+                            Content="Remove lamp"
+                            Background="#1e1e1e"
+                            IsEnabled="False"
+                            Click="removeLampButton_Click" />
+                </StackPanel>
+
+                <Grid Grid.Row="1"
+                      Visibility="Collapsed"
+                      Name="creationGrid">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="0.04*"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="0.02*"/>
+                    </Grid.RowDefinitions>
+
+                    <Border Grid.Row="0"
+                            BorderBrush="Black"
+                            BorderThickness="4"
+                            HorizontalAlignment="Center"
+                            Margin="0,20,0,30">
+                        <Image Source="C:\Users\davide.cesaretti\Downloads\lamp.png"
+                               Height="170"
+                               Width="190"
+                               Margin="10"
+                               Stretch="Uniform" />
+                    </Border>
+
+                    <TextBox Grid.Row="1"
+                             Name="inputNameTextBox"
+                             materialDesign:HintAssist.Hint="Name"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             Padding="3"
+                             Margin="13,0,13,7"
+                             Foreground="#ffffff"
+                             TextChanged="inputNameTextBox_TextChanged"
+                             GotFocus="inputNameTextBox_GotFocus"/>
+
+                    <TextBox Grid.Row="2"
+                             Name="inputBrightnessTextBox"
+                             materialDesign:HintAssist.Hint="Brightness"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             Padding="3"
+                             Margin="13,3,13,7"
+                             Foreground="#ffffff"
+                             TextChanged="inputBrightnessTextBox_TextChanged"
+                             GotFocus="inputBrightnessTextBox_GotFocus"/>
+
+                    <Button Grid.Row="3"
+                            Name="addLampButton"
+                            Content="Add lamp"
+                            Margin="13,9,13,7"
+                            Background="#1e1e1e"
+                            IsEnabled="False"
+                            Click="addLampButton_Click"/>
+
+                    <TextBox Grid.Row="5"
+                             Name="inputDefaultNameTextBox"
+                             materialDesign:HintAssist.Hint="Name"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             Padding="3"
+                             Margin="13,3,13,7"
+                             Foreground="#ffffff" 
+                             TextChanged="inputDefaultNameTextBox_TextChanged"
+                             GotFocus="inputDefaultNameTextBox_GotFocus"/>
+
+                    <Button Grid.Row="6"
+                            Name="addDefaultLampButton"
+                            Content="Add default lamp"
+                            Margin="13,9,13,7"
+                            Background="#1e1e1e"
+                            IsEnabled="False" 
+                            Click="addDefaultLampButton_Click"/>
                 </Grid>
             </Grid>
-
-
-
-
-
         </materialDesign:Card>
 
-
-        <materialDesign:Card
-    Grid.Column="1"
-    Margin="10"
-    Background="#121212">
+        <materialDesign:Card Grid.Column="1"
+                             Margin="10"
+                             Background="#121212">
 
             <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-             x:Name="lampsList" 
-             Margin="10" 
-             SelectionChanged="lampsList_SelectionChanged">
+                     x:Name="lampsList" 
+                     Margin="10" 
+                     SelectionChanged="lampsList_SelectionChanged">
+
                 <ListBox.ItemsPanel>
                     <ItemsPanelTemplate>
                         <WrapPanel />
@@ -272,46 +277,40 @@
 
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                        <materialDesign:Card
-                    Width="Auto"
-                    Height="Auto"
-                    Margin="8"
-                    Background="#1e1e1e">
+                        <materialDesign:Card Width="Auto"
+                                             Height="Auto"
+                                             Margin="8"
+                                             Background="#1e1e1e">
 
                             <StackPanel Orientation="Vertical" Margin="10">
-
                                 <Grid Margin="3">
                                     <Grid.ColumnDefinitions>
                                         <ColumnDefinition Width="*" />
                                         <ColumnDefinition Width="Auto" />
                                     </Grid.ColumnDefinitions>
 
-                                    <TextBlock
-                                Grid.Column="0"
-                                Text="{Binding Name}"
-                                FontWeight="Bold"
-                                FontSize="16"
-                                TextTrimming="CharacterEllipsis"
-                                Foreground="#ffffff"
-                                VerticalAlignment="Center"
-                                Margin="0,0,7,0" />
+                                    <TextBlock Grid.Column="0"
+                                               Text="{Binding Name}"
+                                               FontWeight="Bold"
+                                               FontSize="16"
+                                               TextTrimming="CharacterEllipsis"
+                                               Foreground="#ffffff"
+                                               VerticalAlignment="Center"
+                                               Margin="0,0,7,0" />
 
-                                    <Button
-                                        x:Name="onOffButton"
-                                        Grid.Column="1"
-                                        Width="25" 
-                                        Height="25"
-                                        Margin="3"
-                                        VerticalAlignment="Center"
-                                        HorizontalAlignment="Right"
-                                        Click="onOffButton_Click">
+                                    <Button x:Name="onOffButton"
+                                            Grid.Column="1"
+                                            Width="25" 
+                                            Height="25"
+                                            Margin="3"
+                                            VerticalAlignment="Center"
+                                            HorizontalAlignment="Right"
+                                            Click="onOffButton_Click">
                                         <Button.Style>
                                             <Style TargetType="Button" BasedOn="{StaticResource MaterialDesignFlatMidBgButton}">
                                                 <Setter Property="Background" Value="Gray" />
                                                 <Setter Property="BorderBrush" Value="Transparent"/>
-
                                                 <Setter Property="materialDesign:ButtonAssist.CornerRadius" Value="4" />
-
                                                 <Style.Triggers>
                                                     <DataTrigger Binding="{Binding DeviceStatus}" Value="On">
                                                         <Setter Property="Background" Value="Green" />
@@ -325,92 +324,69 @@
                                     </Button>
                                 </Grid>
 
-                                <StackPanel
-                            Orientation="Horizontal"
-                            Margin="0, 10, 0, 2">
-                                    <TextBlock
-                                Text="Brightness: "
-                                VerticalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
-                                    <TextBlock
-                                Text="{Binding Brightness}"
-                                Margin="3,0,0,0"
-                                HorizontalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
+                                <StackPanel Orientation="Horizontal" Margin="0, 10, 0, 2">
+                                    <TextBlock Text="Brightness: "
+                                               VerticalAlignment="Center"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
+                                    <TextBlock Text="{Binding Brightness}"
+                                               Margin="3,0,0,0"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
                                 </StackPanel>
 
-                                <StackPanel
-                            Orientation="Horizontal"
-                            Margin="0, 2, 0, 2">
-                                    <TextBlock
-                                Text="Status: "
-                                VerticalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
-                                    <TextBlock
-                                Text="{Binding DeviceStatus}"
-                                Margin="3,0,0,0"
-                                HorizontalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
+                                <StackPanel Orientation="Horizontal" Margin="0, 2, 0, 2">
+                                    <TextBlock Text="Status: "
+                                               VerticalAlignment="Center"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
+                                    <TextBlock Text="{Binding DeviceStatus}"
+                                               Margin="3,0,0,0"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
                                 </StackPanel>
 
-                                <StackPanel
-                            x:Name="idStackPanel"
-                            Orientation="Horizontal"
-                            Margin="0, 2, 0, 2"
-                            Visibility="Collapsed">
-                                    <TextBlock
-                                Text="Id: "
-                                VerticalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
-                                    <TextBlock
-                                Text="{Binding Id}"
-                                Margin="3,0,0,0"
-                                HorizontalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
+                                <StackPanel x:Name="idStackPanel"
+                                            Orientation="Horizontal"
+                                            Margin="0, 2, 0, 2"
+                                            Visibility="Collapsed">
+                                    <TextBlock Text="Id: "
+                                               VerticalAlignment="Center"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
+                                    <TextBlock Text="{Binding Id}"
+                                               Margin="3,0,0,0"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
                                 </StackPanel>
 
-                                <StackPanel
-                            Visibility="Collapsed"
-                            Orientation="Horizontal"
-                            Margin="0, 2, 0, 2"
-                            Name="creationHourStackPanel">
-                                    <TextBlock
-                                Text="Creation hour: "
-                                VerticalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
-                                    <TextBlock
-                                Text="{Binding CreationHour}"
-                                Margin="3,0,0,0"
-                                HorizontalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
+                                <StackPanel Visibility="Collapsed"
+                                            Orientation="Horizontal"
+                                            Margin="0, 2, 0, 2"
+                                            Name="creationHourStackPanel">
+                                    <TextBlock Text="Creation hour: "
+                                               VerticalAlignment="Center"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
+                                    <TextBlock Text="{Binding CreationHour}"
+                                               Margin="3,0,0,0"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
                                 </StackPanel>
 
-                                <StackPanel
-                            Visibility="Collapsed"
-                            Name="lastModifiedStackPanel"
-                            Orientation="Horizontal"
-                            Margin="0, 2, 0, 2">
-                                    <TextBlock
-                                Text="Last modify: "
-                                VerticalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
-                                    <TextBlock
-                                Text="{Binding LastModified}"
-                                Margin="3,0,0,0"
-                                HorizontalAlignment="Center"
-                                FontSize="12"
-                                Foreground="Gray"/>
+                                <StackPanel Visibility="Collapsed"
+                                            Name="lastModifiedStackPanel"
+                                            Orientation="Horizontal"
+                                            Margin="0, 2, 0, 2">
+                                    <TextBlock Text="Last modify: "
+                                               VerticalAlignment="Center"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
+                                    <TextBlock Text="{Binding LastModified}"
+                                               Margin="3,0,0,0"
+                                               FontSize="12"
+                                               Foreground="Gray"/>
                                 </StackPanel>
-
                             </StackPanel>
                         </materialDesign:Card>
                     </DataTemplate>
