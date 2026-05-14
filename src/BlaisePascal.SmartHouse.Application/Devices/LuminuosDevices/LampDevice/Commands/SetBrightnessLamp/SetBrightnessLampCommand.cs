@@ -1,7 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SetBrightnessLamp
 {
     public class SetBrightnessLampCommand
     {

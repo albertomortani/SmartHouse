@@ -1,7 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.UpdateLamp
 {
     public class UpdateLampCommand
     {

@@ -1,6 +1,6 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.RemoveLamp
 {
     public class RemoveLampCommand
     {
