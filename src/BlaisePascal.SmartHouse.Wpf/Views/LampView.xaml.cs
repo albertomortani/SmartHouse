@@ -4,10 +4,8 @@ using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Com
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Dto;
-using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.LuminousDevices;
-using System.Drawing;
 using System.Windows;
 using System.Windows.Controls;
 
