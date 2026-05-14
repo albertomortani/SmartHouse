@@ -16,7 +16,7 @@
             <StackPanel Grid.Column="0" Background="#FFEEEEEE">
                 <TextBlock Text="Navigation" FontSize="16" FontWeight="Bold" Margin="10" />
                 <Button Content="Lamp" Margin="10" Click="Button_Click_2" />
-                <Button Content="Settings" Margin="10" />
+                <Button Content="Settings" Margin="10" Click="Button_Click" />
             </StackPanel>
 
             <ContentControl Name="MainArea" Grid.Column="1" />

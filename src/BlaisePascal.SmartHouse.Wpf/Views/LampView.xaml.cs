@@ -13,11 +13,11 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 {
     public partial class LampView : UserControl
     {
-        private readonly ILampRepository lampRepository;
+        private readonly ILampRepository _lampRepository;
         public LampView()
         {
             InitializeComponent();
-            lampRepository = new InMemoryLampRepository();
+            _lampRepository = new InMemoryLampRepository();
             RefreshLampsList();
             
         }
@@ -25,7 +25,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
         private void RefreshLampsList()
         {
             var selectedId = SelectedLamp?.Id;
-            var lamps = new GetAllLampsQuery(lampRepository).Execute();
+            var lamps = new GetAllLampsQuery(_lampRepository).Execute();
             lampsList.ItemsSource = lamps;
 
             if (selectedId != null)
@@ -158,7 +158,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             try
             {
                 int brightness = int.Parse(inputBrightnessTextBox.Text);
-                new AddLampCommand(lampRepository).Execute(inputNameTextBox.Text, brightness);
+                new AddLampCommand(_lampRepository).Execute(inputNameTextBox.Text, brightness);
                 addLampButton.IsEnabled = false;
                 inputNameTextBox.Text = "";
                 inputBrightnessTextBox.Text = "";
@@ -175,7 +175,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void addDefaultLampButton_Click(object sender, RoutedEventArgs e)
         {
-            new AddLampCommand(lampRepository).Execute("lamp", 50);
+            new AddLampCommand(_lampRepository).Execute("lamp", 50);
             RefreshLampsList();
             inputBrightnessTextBox.Text = "";
             inputNameTextBox.Text = "";
@@ -203,7 +203,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             try
             {
                 var newBrightness = int.Parse(setNewBrightnessTextBox.Text);
-                new SetBrightnessLampCommand(lampRepository).Execute(SelectedLamp.Id, newBrightness);
+                new SetBrightnessLampCommand(_lampRepository).Execute(SelectedLamp.Id, newBrightness);
                 RefreshLampsList();
             }
 
@@ -249,7 +249,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void removeLampButton_Click(object sender, RoutedEventArgs e)
         {
-            new RemoveLampCommand(lampRepository).Execute(SelectedLamp.Id);
+            new RemoveLampCommand(_lampRepository).Execute(SelectedLamp.Id);
             RefreshLampsList();
             inputBrightnessTextBox.Text = "";
             inputNameTextBox.Text = "";
@@ -257,12 +257,12 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void switchOnButton_Click(object sender, RoutedEventArgs e)
         {
-            new SwitchOnLampCommand(lampRepository).Execute(SelectedLamp.Id);
+            new SwitchOnLampCommand(_lampRepository).Execute(SelectedLamp.Id);
             RefreshLampsList();
         }
         private void switchOffButton_Click(object sender, RoutedEventArgs e)
         {
-            new SwitchOffLampCommand(lampRepository).Execute(SelectedLamp.Id);
+            new SwitchOffLampCommand(_lampRepository).Execute(SelectedLamp.Id);
             RefreshLampsList();
         }
 
@@ -281,7 +281,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void renameButton_Click(object sender, RoutedEventArgs e)
         {
-            new RenameLampCommand(lampRepository).Execute(renameTextBox.Text, SelectedLamp.Id);
+            new RenameLampCommand(_lampRepository).Execute(renameTextBox.Text, SelectedLamp.Id);
             renameTextBox.Text = "";
             renameButton.IsEnabled = false;
             RefreshLampsList();
@@ -295,11 +295,11 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             {
                 if (selectedLamp.DeviceStatus == "On")
                 {
-                    new SwitchOffLampCommand(lampRepository).Execute(selectedLamp.Id);
+                    new SwitchOffLampCommand(_lampRepository).Execute(selectedLamp.Id);
                 }
                 else
                 {
-                    new SwitchOnLampCommand(lampRepository).Execute(selectedLamp.Id);
+                    new SwitchOnLampCommand(_lampRepository).Execute(selectedLamp.Id);
                 }
 
                 RefreshLampsList();

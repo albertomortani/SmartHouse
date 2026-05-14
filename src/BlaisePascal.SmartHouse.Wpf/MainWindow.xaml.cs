@@ -32,5 +32,10 @@ namespace BlaisePascal.SmartHouse.Wpf
         {
             MainArea.Content = new LampView();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            MainArea.Content = new DoorView();
+        }
     }
 }
