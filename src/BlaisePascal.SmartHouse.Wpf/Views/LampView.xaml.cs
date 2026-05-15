@@ -1,8 +1,11 @@
-﻿using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Commands;
-using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries;
+﻿using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp;
-using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Commands;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.RemoveLamp;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.RenameLamp;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SetBrightnessLamp;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SwitchOffLamp;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SwitchOnLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Dto;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.LuminousDevices;

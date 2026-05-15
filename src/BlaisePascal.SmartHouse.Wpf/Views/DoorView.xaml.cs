@@ -1,10 +1,10 @@
 ﻿using BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Dto;
 using BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Queries;
-using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.RenameLamp;
 using BlaisePascal.SmartHouse.Domain.Devices.Door.Repositories;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.DoorDevice;
@@ -119,7 +119,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void renameButton_Click(object sender, RoutedEventArgs e)
         {
-            new RenameLampCommand(_lampRepository).Execute(renameTextBox.Text, SelectedLamp.Id);
+            new RenameDoorCommand(_doorRepository).Execute(renameTextBox.Text, SelectedDoor.Id);
             renameTextBox.Text = "";
             renameButton.IsEnabled = false;
             RefreshLampsList();
