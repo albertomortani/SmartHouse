@@ -6,7 +6,12 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.SharedKernel
 {
-    internal class ErrorType
+    public enum ErrorType
     {
+        Failure = 0,
+        Validation = 1,
+        Problem = 2,
+        NotFound = 3,
+        Conflict = 4
     }
 }

@@ -4,7 +4,7 @@ using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries
 {
-    internal class GetLampByIdQuery
+    /*public class GetLampByIdQuery
     {
         private readonly ILampRepository _repository;
 
@@ -17,5 +17,7 @@ namespace BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries
         {
             return LampMapper.ToDto(_repository.GetById(id));
         }
-    }
+    }*/
+
+
 }
