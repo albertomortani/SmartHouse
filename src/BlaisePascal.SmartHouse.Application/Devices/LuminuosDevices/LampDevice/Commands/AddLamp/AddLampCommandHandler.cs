@@ -22,7 +22,7 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
 
         public Task<Result<Guid>> Handle(AddLampCommand request, CancellationToken)
         {
-            var nameResult = new Name(request.Name);
+            var nameResult = Name.CreateNew(request.Name);
 
             var lamp = new Lamp(nameResult);
 
