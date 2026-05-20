@@ -16,6 +16,5 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices.Abstraction.Eve
         {
             LampId = lampId;
         }
-
     }
 }

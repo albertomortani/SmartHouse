@@ -20,11 +20,9 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
             _repository = repository;
         }
 
-        public Task<Result<Guid>> Handle(AddLampCommand request, CancellationToken)
+        public Task<Result<Guid>> Handle(AddLampCommand request, CancellationToken cancellationToken)
         {
-            var nameResult = Name.CreateNew(request.Name);
-
-            var lamp = new Lamp(nameResult);
+            var lamp = new Lamp(Name.CreateNew(request.name));
 
             var result = _repository.Add(lamp);
 
@@ -33,7 +31,5 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
 
             return Task.FromResult(Result.Success(lamp.Id));
         }
-
-        
     }
 }

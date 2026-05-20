@@ -13,26 +13,5 @@ using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp
 {
-    /*public class AddLampCommand
-    {
-        private readonly ILampRepository _repository;
-
-        public AddLampCommand(ILampRepository lampRepository)
-        {
-            _repository = lampRepository;
-        }
-
-
-        public void Execute(string lampName)
-        {
-            _repository.Add(new Lamp(Name.CreateNew(lampName)));
-        }
-
-        public void Execute(string lampName, int brightness)
-        {
-            _repository.Add(new Lamp(Brightness.CreateNewNormal(brightness), Name.CreateNew(lampName)));
-        }
-    }*/
-
-    public sealed record AddLampCommand(string Name) : IRequest<Result>;
+    public sealed record AddLampCommand(string name) : IRequest<Result<Guid>>;
 }

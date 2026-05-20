@@ -7,23 +7,5 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.DimmerLamp
 {
-    public class DimmerLampCommand
-    {
-        private readonly ILampRepository _repository;
-
-        public DimmerLampCommand(ILampRepository lampRepository)
-        {
-            _repository = lampRepository;
-        }
-
-        public void Execute(Guid id, int brightness)
-        {
-            var lamp = _repository.GetById(id);
-            if (lamp != null)
-            {
-                lamp.Dimmer(brightness);
-                _repository.Update(lamp);
-            }
-        }
-    }
+    public sealed record DimmerLampCommand(string )
 }

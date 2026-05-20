@@ -4,7 +4,7 @@ using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.SharedKernel;
 using MediatR;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries
+namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Queries.GetLampById
 {
     /*public class GetLampByIdQuery
     {

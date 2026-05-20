@@ -1,21 +1,24 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
 {
     public static class AbstractLampValidator
     {
-        public static void CheckIsOn(DeviceStatus status)
+        public static Result CheckIsOn(DeviceStatus status)
         {
             if (status != DeviceStatus.On)
-                throw new InvalidOperationException("Cannot modify lamp when device is off");
+                return Result.Failure(new Error("000", "lamp is already on", ErrorType.Failure));
+
+            return Result.Success();
         }
 
-        public static int IsPositive(int value)
+        public static Result<int> IsPositive(int value)
         {
             if (value <= 0)
-                throw new ArgumentException("value must be greater than 0");
+                return Result.Failure<int>(new Error("000", "lamp is already on", ErrorType.Failure));
 
-            return value;
+            return Result.Success(value);
         }
     }
 }

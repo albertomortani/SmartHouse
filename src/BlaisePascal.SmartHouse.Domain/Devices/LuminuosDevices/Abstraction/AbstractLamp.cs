@@ -29,28 +29,30 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
             Brightness = CheckRange(brightness);
         } 
 
-        public virtual void Brighten(int value)
+        public virtual Result Brighten(int value)
         {
             AbstractLampValidator.CheckIsOn(DeviceStatus);
             AbstractLampValidator.IsPositive(value);
             Brightness = Brightness.CreateNewNormal(Brightness + value);
-            
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public virtual void Dimmer(int value)
+        public virtual Result Dimmer(int value)
         {
             AbstractLampValidator.CheckIsOn(DeviceStatus);
             AbstractLampValidator.IsPositive(value);
             Brightness = Brightness.CreateNewNormal(Brightness - value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public virtual void SetBrightness(Brightness brightness)
+        public virtual Result SetBrightness(Brightness brightness)
         {
             AbstractLampValidator.CheckIsOn(DeviceStatus);
             Brightness = Brightness.CreateNewNormal(brightness.Value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
         private Brightness CheckRange(Brightness brightness)
