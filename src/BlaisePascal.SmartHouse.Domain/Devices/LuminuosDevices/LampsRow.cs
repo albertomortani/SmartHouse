@@ -1,6 +1,8 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
+using BlaisePascal.SmartHouse.SharedKernel;
+using System.Reflection.Metadata.Ecma335;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
 {
@@ -47,15 +49,17 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
 
 
 
-        public override void SwitchOn()
+        public override Result SwitchOn()
         {
             foreach (AbstractLamp lamp in Lamps)
             {
                 lamp.SwitchOn();
             }
+            
+            return Result.Success();
         }
 
-        public void SwitchOn(Guid id)
+        public Result SwitchOn(Guid id)
         {
             bool foundLamp = false;
             foreach (AbstractLamp lamp in Lamps)
@@ -70,9 +74,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid id");
             }
+
+            return Result.Success();
         }
 
-        public void SwitchOn(string name)
+        public Result SwitchOn(string name)
         {
             bool foundLamp = false;
             foreach (AbstractLamp lamp in Lamps)
@@ -87,17 +93,21 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid name");
             }
+
+            return Result.Success();
         }
 
-        public override void SwitchOff()
+        public override Result SwitchOff()
         {
             foreach (AbstractLamp lamp in Lamps)
             {
                 lamp.SwitchOff();
             }
+
+            return Result.Success();
         }
 
-        public void SwitchOff(Guid id)
+        public Result SwitchOff(Guid id)
         {
             bool foundLamp = false;
             foreach (AbstractLamp lamp in Lamps)
@@ -112,9 +122,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid id");
             }
+
+            return Result.Success();
         }
 
-        public void SwitchOff(string name)
+        public Result SwitchOff(string name)
         {
             bool foundLamp = false;
             foreach (AbstractLamp lamp in Lamps)
@@ -129,14 +141,17 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid name");
             }
+
+            return Result.Success();
         }
 
-        public void AddLamp(AbstractLamp lamp)
+        public Result AddLamp(AbstractLamp lamp)
         {
             Lamps.Add(lamp);
+            return Result.Success();
         }
 
-        public void AddLampInPosition(AbstractLamp lamp, int position)
+        public Result AddLampInPosition(AbstractLamp lamp, int position)
         {
 
             while (Lamps.Count < LampValidator.IsPositionValid(position))
@@ -145,10 +160,10 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             }
 
             Lamps.Insert(position, lamp);
-            
+            return Result.Success();
         }
 
-        public void RemoveLamp(Guid id)
+        public Result RemoveLamp(Guid id)
         {
             bool foundLamp = false; 
             for (int i = 0; i < Lamps.Count; i++)
@@ -164,9 +179,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid id");
             }
+
+            return Result.Success();
         }
 
-        public void RemoveLamp(string name)
+        public Result RemoveLamp(string name)
         {
             bool foundLamp = false;
             for (int i = 0; i < Lamps.Count; i++)
@@ -182,22 +199,26 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid name");
             }
+
+            return Result.Success();
         }
 
-        public void RemoveInPosition(int position)
+        public Result RemoveInPosition(int position)
         {
             Lamps.RemoveAt(LampValidator.IsInMinMax(position, 0, Lamps.Count - 1));
+            return Result.Success();
         }
 
-        public void SetIntensityForAllLamps(Brightness newBrightness)
+        public Result SetIntensityForAllLamps(Brightness newBrightness)
         {
             foreach (AbstractLamp lamp in Lamps)
             {
                 lamp.SetBrightness(newBrightness);
             }
+            return Result.Success();
         }
 
-        public void SetIntensityForLamp(Guid id, Brightness brightness)
+        public Result SetIntensityForLamp(Guid id, Brightness brightness)
         {
             bool foundLamp = false;
             foreach (AbstractLamp lamp in Lamps)
@@ -211,9 +232,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
 
             if (foundLamp == false)
                 throw new ArgumentException("not valid id");
+            
+            return Result.Success();
         }
 
-        public void SetIntensityForLamp(string name, Brightness brightness)
+        public Result SetIntensityForLamp(string name, Brightness brightness)
         {
             bool foundLamp = false;
             foreach (AbstractLamp lamp in Lamps)
@@ -227,6 +250,8 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
 
             if (foundLamp == false)
                 throw new ArgumentException("not valid id");
+
+            return Result.Success();
         }
 
         public AbstractLamp? FindLampWithMaxIntensity()

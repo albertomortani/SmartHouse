@@ -2,6 +2,7 @@
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.ValueObjects;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner
 {
@@ -28,46 +29,52 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner
             Temperature = Temperature.AirConditionerCreateNew(initialTemperature.Value);
         }
 
-        public void SetTemperature(Temperature temperature)
+        public Result SetTemperature(Temperature temperature)
         {
             AirConditionerValidator.CheckIsOn(DeviceStatus);   
             Temperature = Temperature.AirConditionerCreateNew(temperature.Value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void SetTemperature()
+        public Result SetTemperature()
         {
             AirConditionerValidator.CheckIsOn(DeviceStatus);
             Temperature = DefaultTemperature;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void IncreaseTemperature()
+        public Result IncreaseTemperature()
         {
             AirConditionerValidator.CheckIsOn(DeviceStatus);
             Temperature = Temperature.AirConditionerCreateNew(Temperature + DefaultStep);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void IncreaseTemperature(int value)
+        public Result IncreaseTemperature(int value)
         {
             AirConditionerValidator.CheckIsOn(DeviceStatus);
             AirConditionerValidator.CheckIsPositive(value);
             Temperature = Temperature.AirConditionerCreateNew(Temperature + value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
-        public void DecreaseTemperature()
+        public Result DecreaseTemperature()
         {
             AirConditionerValidator.CheckIsOn(DeviceStatus);
             Temperature = Temperature.AirConditionerCreateNew(Temperature - DefaultStep);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
-        public void DecreaseTemperature(int value)
+        public Result DecreaseTemperature(int value)
         {
             AirConditionerValidator.CheckIsOn(DeviceStatus);
             AirConditionerValidator.CheckIsPositive(value);
             Temperature = Temperature.AirConditionerCreateNew(Temperature - value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
     }
 }

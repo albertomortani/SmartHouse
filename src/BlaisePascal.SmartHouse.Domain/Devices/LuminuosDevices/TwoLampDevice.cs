@@ -1,6 +1,8 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
+using BlaisePascal.SmartHouse.SharedKernel;
+using System.Security.Cryptography;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
 {
@@ -31,16 +33,18 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
         }
 
 
-        public override void SwitchOn()
+        public override Result SwitchOn()
         {
             if(FirstLamp.DeviceStatus == DeviceStatus.Off)
                 FirstLamp.SwitchOn();
 
             if(SecondLamp.DeviceStatus == DeviceStatus.Off)
                 SecondLamp.SwitchOn();  
+
+            return Result.Success();
         }
 
-        public void SwitchLampOn(Guid id)
+        public Result SwitchLampOn(Guid id)
         {
             if (FirstLamp.Id == id) 
             {
@@ -54,9 +58,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("non valid id");
             }
+
+            return Result.Success();
         }
 
-        public void SwitchLampOn(string name)
+        public Result SwitchLampOn(string name)
         {
             if (FirstLamp.Name == name)
             {
@@ -69,9 +75,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("non valid name");
             }
+
+            return Result.Success();
         }
 
-        public void EcoSwitchOn(Guid id)
+        public Result EcoSwitchOn(Guid id)
         {
             if (FirstLamp.Id == id && FirstLamp is EcoLamp firstLamp)
             {
@@ -83,9 +91,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid id");
             }
+
+            return Result.Success();
         }
 
-        public void EcoSwitchOnLamp(string name)
+        public Result EcoSwitchOnLamp(string name)
         {
             if (FirstLamp.Name == name && FirstLamp is EcoLamp firstLamp)
             {
@@ -99,9 +109,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid name");
             }
+
+            return Result.Success();
         }
 
-        public void EcoSwitchOnLamp(Guid id, int timer)
+        public Result EcoSwitchOnLamp(Guid id, int timer)
         {
             if (FirstLamp.Id == id && FirstLamp is EcoLamp firstLamp)
             {
@@ -115,9 +127,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid id");
             }
+
+            return Result.Success();
         }
 
-        public void EcoSwitchOnLamp(string name, int timer)
+        public Result EcoSwitchOnLamp(string name, int timer)
         {
             if (FirstLamp.Name == name && FirstLamp is EcoLamp firstLamp)
             {
@@ -131,18 +145,22 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid name");
             }
+
+            return Result.Success();
         }
 
-        public override void SwitchOff()
+        public override Result SwitchOff()
         {
             if(FirstLamp.DeviceStatus == DeviceStatus.On)
                 FirstLamp.SwitchOff();
 
             if(SecondLamp.DeviceStatus == DeviceStatus.On)
                 SecondLamp.SwitchOff();
+
+            return Result.Success();
         }
 
-        public void SwitchLampOff(Guid id)
+        public Result SwitchLampOff(Guid id)
         {
             if (FirstLamp.Id == id)
             {
@@ -156,9 +174,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("non valid id");
             }
+
+            return Result.Success();
         }
 
-        public void SwitchLampOff(Name name)
+        public Result SwitchLampOff(Name name)
         {
             if (FirstLamp.Name == name)
             {
@@ -172,15 +192,18 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
                 throw new ArgumentException("non valid name");
                 
             }
+
+            return Result.Success();
         }
 
-        public void SetBothLampsBrightness(Brightness newBrightness)
+        public Result SetBothLampsBrightness(Brightness newBrightness)
         {
             FirstLamp.SetBrightness(newBrightness);
             SecondLamp.SetBrightness(newBrightness);
+            return Result.Success();    
         }
 
-        public void SetLampBrightness(Guid id, Brightness newBrightness)
+        public Result SetLampBrightness(Guid id, Brightness newBrightness)
         {
             if(FirstLamp.Id == id)
             {
@@ -193,9 +216,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("non valid id");
             }
+
+            return Result.Success();
         }
 
-        public void SetLampBrightness(Name name, Brightness newBrightness)
+        public Result SetLampBrightness(Name name, Brightness newBrightness)
         {
             if (FirstLamp.Name == name)
             {
@@ -209,15 +234,18 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("non valid name");
             }
+
+            return Result.Success();
         }
 
-        public void BrightenBothLamps(int value)
+        public Result BrightenBothLamps(int value)
         {
             FirstLamp.Brighten(value);
             SecondLamp.Brighten(value);
+            return Result.Success();
         }
 
-        public void BrightenLamp(Guid id, int step)
+        public Result BrightenLamp(Guid id, int step)
         {
 
             if (FirstLamp.Id == id)
@@ -232,10 +260,12 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid id");
             }
+
+            return Result.Success();
         }
 
 
-        public void BrightenLamp(Name name, int step)
+        public Result BrightenLamp(Name name, int step)
         {
 
             if (FirstLamp.Name == name)
@@ -249,16 +279,19 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid name");
             }
+
+            return Result.Success();
         }
 
 
-        public void DimmerBothLamps(int step)
+        public Result DimmerBothLamps(int step)
         {
             FirstLamp.Dimmer(step);
             SecondLamp.Dimmer(step);
+            return Result.Success();
         }
 
-        public void DimmerLamp(Guid id, int step)
+        public Result DimmerLamp(Guid id, int step)
         {
 
             if (FirstLamp.Id == id)
@@ -273,10 +306,12 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid id");
             }
+
+            return Result.Success();
         }
 
 
-        public void DimmerLamp(Name name, int step)
+        public Result DimmerLamp(Name name, int step)
         {
 
             if (FirstLamp.Name == name)
@@ -291,6 +326,8 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 throw new ArgumentException("not valid name");
             }
+
+            return Result.Success();
         }
     }
 }

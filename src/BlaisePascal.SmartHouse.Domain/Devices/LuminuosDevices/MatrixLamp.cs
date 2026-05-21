@@ -1,6 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
 {
@@ -52,23 +53,27 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             Matrix = matrix;
         }
 
-        public override void SwitchOff()
+        public override Result SwitchOff()
         {
             foreach(AbstractLamp led in Matrix)
             {
                 led.SwitchOff();
             }
+
+            return Result.Success();
         }
 
-        public override void SwitchOn()
+        public override Result SwitchOn()
         {
             foreach (AbstractLamp led in Matrix)
             {
                 led.SwitchOn();
             }
+
+            return Result.Success();
         }
 
-        public void SwitchOffInPosition(int row, int col)
+        public Result SwitchOffInPosition(int row, int col)
         {
             if(row < 0 && row > Matrix.GetLength(0))
             {
@@ -81,9 +86,10 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             }
 
             Matrix[row, col].SwitchOff();
+            return Result.Success();
         }
 
-        public void SwitchOnInPosition(int row, int col)
+        public Result SwitchOnInPosition(int row, int col)
         {
             if (row < 0 && row > Matrix.GetLength(0))
             {
@@ -96,9 +102,10 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             }
 
             Matrix[row, col].SwitchOn();
+            return Result.Success();
         }
 
-        public void AddLampInPosition(int row, int col, AbstractLamp lamp)
+        public Result AddLampInPosition(int row, int col, AbstractLamp lamp)
         {
             if (row < 0 && row > Matrix.GetLength(0))
             {
@@ -111,10 +118,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             }
 
             Matrix[row, col] = lamp;
+            return Result.Success();
         }
 
 
-        public void RemoveLampInPosition(int row, int col, AbstractLamp lamp)
+        public Result RemoveLampInPosition(int row, int col, AbstractLamp lamp)
         {
             if (row < 0 && row > Matrix.GetLength(0))
             {
@@ -127,6 +135,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             }
 
             Matrix[row, col] = null;
+            return Result.Success();
         }
 
         public AbstractLamp? FindMinBrightnessLed()

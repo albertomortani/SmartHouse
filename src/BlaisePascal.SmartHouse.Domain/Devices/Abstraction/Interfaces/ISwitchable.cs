@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BlaisePascal.SmartHouse.SharedKernel;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,7 +9,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Abstraction.Interfaces
 {
     public interface ISwitchable
     {
-        void SwitchOn();
-        void SwitchOff();
+        Result SwitchOn();
+        Result SwitchOff();
     }
 }

@@ -1,6 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
 {
@@ -27,60 +28,68 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
         {
 
         }
-        public override void SwitchOn()
+        public override Result SwitchOn()
         {
             EcoSwitchOn(enableAutoOff: false);
+            return Result.Success();
         }
 
-        public void EcoSwitchOn(bool enableAutoOff)
+        public Result EcoSwitchOn(bool enableAutoOff)
         {
             base.SwitchOn();
             autoOffAtUtc = enableAutoOff
                 ? DateTime.UtcNow.AddMinutes(DefaultAutoOffMinutes)
                 : null;
+
+            return Result.Success();
         }
 
-        public void EcoSwitchOn(int autoOffMinutes)
+        public Result EcoSwitchOn(int autoOffMinutes)
         {
             if (autoOffMinutes < MinAutoOffMinutes)
                 throw new ArgumentOutOfRangeException(nameof(autoOffMinutes));
 
             base.SwitchOn();
             autoOffAtUtc = DateTime.UtcNow.AddMinutes(autoOffMinutes);
+            return Result.Success();
         }
 
-        public override void SetBrightness(Brightness brightness)
+        public override Result SetBrightness(Brightness brightness)
         {
             Brightness newBrightness = Brightness.CreateNewEco(brightness.Value);
             base.SetBrightness(newBrightness);
             ResetAutoOffIfNeeded();
+            return Result.Success();
         }
 
-        public override void Brighten(int value)
+        public override Result Brighten(int value)
         {
             AbstractLampValidator.CheckIsOn(DeviceStatus);
             AbstractLampValidator.IsPositive(value);
             Brightness = Brightness.CreateNewEco(Brightness + value);
             LastModified = DateTime.UtcNow;
             ResetAutoOffIfNeeded();
+            return Result.Success();
         }
 
-        public override void Dimmer(int value)
+        public override Result Dimmer(int value)
         {
             AbstractLampValidator.CheckIsOn(DeviceStatus);
             AbstractLampValidator.IsPositive(value);
             Brightness = Brightness.CreateNewEco(Brightness - value);
             LastModified = DateTime.UtcNow;
             ResetAutoOffIfNeeded();
+            return Result.Success();
         }
 
-        public override void SwitchOff()
+        public override Result SwitchOff()
         {
             base.SwitchOff();
             autoOffAtUtc = null;
+            return Result.Success();
         }
 
-        public void EcoSwitchOn()
+        public Result EcoSwitchOn()
         {
             if (DeviceStatus == DeviceStatus.On &&
                 autoOffAtUtc.HasValue &&
@@ -88,12 +97,16 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices
             {
                 SwitchOff();
             }
+
+            return Result.Success();
         }
 
-        private void ResetAutoOffIfNeeded()
+        private Result ResetAutoOffIfNeeded()
         {
             if (autoOffAtUtc.HasValue)
                 autoOffAtUtc = DateTime.UtcNow.AddMinutes(DefaultAutoOffMinutes);
+
+            return Result.Success();
         }
     }
 }

@@ -31,23 +31,25 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Abstraction
         }
 
 
-        public virtual void SwitchOn()
+        public virtual Result SwitchOn()
         {
             AbstractDeviceValidator.CheckIsOn(DeviceStatus);
             DeviceStatus = DeviceStatus.On;
             Raise(new DeviceSwitchedOnEvent(Id));   
             LastModified = DateTime.Now;
+            return Result.Success();
         }
 
-        public virtual void SwitchOff()
+        public virtual Result SwitchOff()
         {
             AbstractDeviceValidator.CheckIsOff(DeviceStatus);
             DeviceStatus = DeviceStatus.Off;
             Raise(new DeviceSwitchedOffEvent(Id));
             LastModified = DateTime.Now;
+            return Result.Success();
         }
 
-        public void Rename(Name name)
+        public Result Rename(Name name)
         {
             if (string.IsNullOrWhiteSpace(name.Value))
             {
@@ -57,6 +59,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Abstraction
             Name oldName = Name;
             Name = Name.CreateNew(name.Value);
             Name = name;
+            return Result.Success();
         }
     }
 }
