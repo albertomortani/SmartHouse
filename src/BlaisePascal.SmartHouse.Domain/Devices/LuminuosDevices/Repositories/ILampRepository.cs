@@ -15,6 +15,6 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories
         Result Update(Lamp lamp);
         Result Remove(Guid id);
         Result<Lamp> GetById(Guid id);
-        List<Result<Lamp>> GetAll();
+        Result<List<Lamp>> GetAll();
     }
 }
