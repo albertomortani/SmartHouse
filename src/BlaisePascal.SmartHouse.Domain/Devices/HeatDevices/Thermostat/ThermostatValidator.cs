@@ -1,19 +1,22 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 {
     public static class ThermostatValidator
     {
-        public static void CheckIsOn(DeviceStatus deviceStatus)
+        public static Result CheckIsOn(DeviceStatus deviceStatus)
         {
             if (deviceStatus != DeviceStatus.On)
-                throw new InvalidOperationException("cannot modify thermostat when it is off");
+                return Result.Failure(new Error("ThermostatValidator.CheckIsOn", "cannot modify thermostat when it is off", ErrorType.Validation));
+            return Result.Success();
         }
         
-        public static void CheckIsPositive(int value)
+        public static Result CheckIsPositive(int value)
         {
             if (value <= 0)
-                throw new ArgumentException("value must be greater than 0");
+                return Result.Failure(new Error("ThermostatValidator.CheckIsPositive", "cannot modify thermostat when it is off", ErrorType.Validation));
+            return Result.Success();
         } 
         
     }

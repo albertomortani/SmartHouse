@@ -1,6 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.CCTV.ValueObjects;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 {
@@ -35,103 +36,117 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
         }
 
 
-        public void SetRotationDegrees()
+        public Result SetRotationDegrees()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             RotationDegrees = DefaultRotationDegrees;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void SetRotationDegrees(Rotation rotationDegrees)
+        public Result SetRotationDegrees(Rotation rotationDegrees)
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             RotationDegrees = rotationDegrees;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void IncreaseRotationDegrees()
+        public Result IncreaseRotationDegrees()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             RotationDegrees = Rotation.CreateNew(RotationDegrees + RotationDefaultStep);
             LastModified = DateTime.Now;
+            return Result.Success();
         }
-        public void IncreaseRotationDegrees(float value)
+        public Result IncreaseRotationDegrees(float value)
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             CCTVValidator.CheckIsPositive(value);
             RotationDegrees = Rotation.CreateNew(RotationDegrees + value);
-            LastModified = DateTime.Now; 
+            LastModified = DateTime.Now;
+            return Result.Success();
         } 
 
-        public void DecreaseRotationDegrees()
+        public Result DecreaseRotationDegrees()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             RotationDegrees = Rotation.CreateNew(RotationDegrees - RotationDefaultStep);
             LastModified = DateTime.Now;
+            return Result.Success();
         }
-        public void DecreaseRotationDegrees(float value)
+        public Result DecreaseRotationDegrees(float value)
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             CCTVValidator.CheckIsPositive(value);
             RotationDegrees = Rotation.CreateNew(RotationDegrees - value);
             LastModified = DateTime.Now;
+            return Result.Success();
         }
 
-        public void SetZoom()
+        public Result SetZoom()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             ZoomValue = DefaultZoomValue;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void SetZoom(Zoom zoom)
+        public Result SetZoom(Zoom zoom)
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             ZoomValue = zoom;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void IncreaseZoom()
+        public Result IncreaseZoom()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             ZoomValue = Zoom.CreateNew(ZoomValue + ZoomDefaultStep);
             LastModified = DateTime.Now;
+            return Result.Success();
         }
-        public void IncreaseZoom(float value)
+        public Result IncreaseZoom(float value)
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             CCTVValidator.CheckIsPositive(value);
             ZoomValue = Zoom.CreateNew(ZoomValue + value);
             LastModified = DateTime.Now;
+            return Result.Success();
         }
 
-        public void DecreaseZoom()
+        public Result DecreaseZoom()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             ZoomValue = Zoom.CreateNew(ZoomValue - ZoomDefaultStep);
             LastModified = DateTime.Now;
+            return Result.Success();
         }
 
-        public void DecreaseZoom(float value)
+        public Result DecreaseZoom(float value)
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             CCTVValidator.CheckIsPositive(value);
             ZoomValue = Zoom.CreateNew(ZoomValue - value);
             LastModified = DateTime.Now;
+            return Result.Success();
         }
-        public void StartRecording()
+        public Result StartRecording()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             CCTVValidator.CheckIsRecording(IsRecording);
             IsRecording = true;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
-        public void StopRecording()
+        public Result StopRecording()
         {
             CCTVValidator.CheckIsOn(DeviceStatus);
             CCTVValidator.CheckIsNotRecording(IsRecording);
             IsRecording = false;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
     }
 }

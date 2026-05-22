@@ -4,6 +4,7 @@ using BlaisePascal.SmartHouse.Domain.Devices.Door;
 using BlaisePascal.SmartHouse.Domain.Devices.Door.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.ValueObjects;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 {
@@ -30,48 +31,54 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
             Temperature = Temperature.ThermostatCreateNew(initialTemperature.Value);
         }
 
-        public void SetTemperature(Temperature temperature)
+        public Result SetTemperature(Temperature temperature)
         {
             ThermostatValidator.CheckIsOn(DeviceStatus);
             Temperature = Temperature.ThermostatCreateNew(temperature.Value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void SetTemperature()
+        public Result SetTemperature()
         {
             ThermostatValidator.CheckIsOn(DeviceStatus);
             Temperature = DefaultTemperature;
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void IncreaseTemperature()
+        public Result IncreaseTemperature()
         {
             ThermostatValidator.CheckIsOn(DeviceStatus);
             Temperature = Temperature.ThermostatCreateNew(Temperature + DefaultStep);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void IncreaseTemperature(int value)
+        public Result IncreaseTemperature(int value)
         {
             ThermostatValidator.CheckIsOn(DeviceStatus);
             ThermostatValidator.CheckIsPositive(value);
             Temperature = Temperature.ThermostatCreateNew(Temperature + value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void DecreaseTemperature()
+        public Result DecreaseTemperature()
         {
             ThermostatValidator.CheckIsOn(DeviceStatus);
             Temperature = Temperature.ThermostatCreateNew(Temperature - DefaultStep);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
 
-        public void DecreaseTemperature(int value)
+        public Result DecreaseTemperature(int value)
         {
             ThermostatValidator.CheckIsOn(DeviceStatus);
             ThermostatValidator.CheckIsPositive(value);
             Temperature = Temperature.ThermostatCreateNew(Temperature - value);
             LastModified = DateTime.UtcNow;
+            return Result.Success();
         }
     }
 }

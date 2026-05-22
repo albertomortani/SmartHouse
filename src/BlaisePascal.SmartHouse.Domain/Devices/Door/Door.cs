@@ -1,6 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.Door.ValueObjects;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.Door
 {
@@ -22,42 +23,47 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Door
             Password = password;
         }
 
-        public void Open()
+        public Result Open()
         {
             DoorValidator.CheckIsOn(DeviceStatus);
             DoorValidator.CanOpen(DoorStatus);
             DoorStatus = DoorStatus.Open;
             LastModified = DateTime.Now;
+            return Result.Success();
         }
-        public void Close()
+        public Result Close()
         {
             DoorValidator.CheckIsOn(DeviceStatus);
             DoorValidator.CanClose(DoorStatus);
             DoorStatus = DoorStatus.Closed;
             LastModified = DateTime.Now;
+            return Result.Success();
         }
-        public void Lock()
+        public Result Lock()
         {
             DoorValidator.CheckIsOn(DeviceStatus);
             DoorValidator.CanLock(DoorStatus);
             DoorStatus = DoorStatus.Locked;
             LastModified = DateTime.Now;
+            return Result.Success();
         }
-        public void Unlock(Password password)
+        public Result Unlock(Password password)
         {
             DoorValidator.CheckIsOn(DeviceStatus);
             DoorValidator.CanUnlock(DoorStatus);
             DoorValidator.IsPasswordRight(Password, password);
             DoorStatus = DoorStatus.Closed;
             LastModified = DateTime.Now;
+            return Result.Success();
         }
 
-        public void ChangePassword(Password oldPassword, Password newPassword)
+        public Result ChangePassword(Password oldPassword, Password newPassword)
         {
             DoorValidator.CheckIsOn(DeviceStatus);
             DoorValidator.IsPasswordRight(Password, oldPassword);
             Password = newPassword;
             LastModified = DateTime.Now;
+            return Result.Success();
         }
     }
 }

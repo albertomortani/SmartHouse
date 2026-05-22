@@ -1,4 +1,5 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction;
+using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 {
@@ -9,50 +10,54 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
         public const float MaxZoom = 10;
         public const float MinZoom = 1;
 
-        public static void CheckIsOn(DeviceStatus status)
+        public static Result CheckIsOn(DeviceStatus status)
         {
             if (status != DeviceStatus.On)
-                throw new InvalidOperationException("Cannot modify CCTV when device is off");
+                return Result.Failure(new Error("CCTVValidator.CheckIsOn", "Cannot modify CCTV when device is off", ErrorType.Problem));
+            return Result.Success();
         }
 
-        public static void CheckIsPositive(float value)
+        public static Result CheckIsPositive(float value)
         {
             if (value <= 0)
-                throw new ArgumentException("value must be positive");
+                return Result.Failure(new Error("CCTVValidator.CheckIsPositive", "Value must be positive", ErrorType.Problem));
+            return Result.Success();
         }
 
-        public static float RotationValidator(float rotation)
+        public static Result RotationValidator(float rotation)
         {
             if (rotation < MinRotationDegrees)
-                return MinRotationDegrees;
+                return Result.Success(MinRotationDegrees);
 
             if (rotation > MaxRotationDegrees)
-                return MaxRotationDegrees;
+                return Result.Success(MaxRotationDegrees);
 
-            return rotation;
+            return Result.Success(rotation);
         }
 
-        public static float ZoomValidator(float zoom)
+        public static Result ZoomValidator(float zoom)
         {
             if (zoom < MinZoom)
-                return MinZoom;
+                return Result.Success(MinZoom);
 
             if (zoom > MaxZoom)
-                return MaxZoom;
+                return Result.Success(MaxZoom);
 
-            return zoom;
+            return Result.Success(zoom);
         }
 
-        public static void CheckIsRecording(bool isRecording)
+        public static Result CheckIsRecording(bool isRecording)
         {
             if (isRecording)
-                throw new InvalidOperationException("CCTV is already recording");
+                return Result.Failure(new Error("CCTVValidator.CheckIsRecording", "CCTV is already recording", ErrorType.Validation));
+            return Result.Success();
         }
 
-        public static void CheckIsNotRecording(bool isRecording)
+        public static Result CheckIsNotRecording(bool isRecording)
         {
             if (!isRecording)
-                throw new InvalidOperationException("CCTV is already not recording");
+                return Result.Failure(new Error("CCTVValidator.CheckIsNotRecording", "CCTV is already not recording", ErrorType.Validation));
+            return Result.Success();
         }
     }
 }

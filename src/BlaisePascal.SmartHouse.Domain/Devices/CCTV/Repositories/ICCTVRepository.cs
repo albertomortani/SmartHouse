@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BlaisePascal.SmartHouse.SharedKernel;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,9 +9,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV.Repositories
 {
     public interface ICCTVRepository
     {
-        void Add(CCTV cctv);
-        void Update(CCTV cctv);
-        void Remove(Guid id);
+        Result Add(CCTV cctv);
+        Result Update(CCTV cctv);
+        Result Remove(Guid id);
         CCTV GetById(Guid id);
         List<CCTV> GetAll();
     }

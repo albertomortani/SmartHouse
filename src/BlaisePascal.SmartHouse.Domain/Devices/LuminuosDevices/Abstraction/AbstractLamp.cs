@@ -55,15 +55,15 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
             return Result.Success();
         }
 
-        private Brightness CheckRange(Brightness brightness)
+        private Result CheckRange(Brightness brightness)
         {
-            if(brightness < MinBrigthness)
-                    return MinBrigthness;
+            if (brightness < MinBrigthness)
+                return Result.Success(MinBrigthness);
 
             if (brightness > MaxBrightness)
-                return MaxBrightness;
+                return Result.Success(MaxBrightness);
 
-            return brightness;
+            return Result.Success(brightness);
         }
             
     }
