@@ -21,15 +21,17 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
         public GetLampByIdQueryHandler(ILampRepository repository)
         {
             _lampRepository = repository;
-        }
-        public Task Handle(Result<LampDto> request, CancellationToken cancellationToken)
-        {
-            var result = 
-        }
+        }       
 
         public Task<Result<LampDto>> Handle(GetLampByIdQuery request, CancellationToken cancellationToken)
         {
-            throw new NotImplementedException();
+            var lamp = _lampRepository.GetById(request.Id);
+            if(lamp.IsFailure)
+            {
+                return Task.FromResult(Result.Failure<LampDto>(lamp.Error));
+            }
+
+            return Task.FromResult(Result.Success(LampMapper.ToDto(lamp.Value)));
         }
     }
 }

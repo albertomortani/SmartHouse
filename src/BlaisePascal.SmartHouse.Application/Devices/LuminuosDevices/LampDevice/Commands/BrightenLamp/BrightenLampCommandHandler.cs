@@ -12,7 +12,7 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.BrightenLamp
 {
-    public class BrightenLampCommandHandler : IRequestHandler<BrightenLampCommand, Result<Guid>>
+    public sealed class BrightenLampCommandHandler : IRequestHandler<BrightenLampCommand, Result<Guid>>
     {
         private readonly ILampRepository _repository;
 
@@ -23,13 +23,16 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
 
         public Task<Result<Guid>> Handle(BrightenLampCommand request, CancellationToken cancellationToken)
         {
-            var lamp = GetLampByIdQuery(request.id).To
-            var result = _repository.Add(lamp);
+            var lamp = _repository.GetById(request.id);
+            if(lamp.IsFailure)
+                return Task.FromResult(Result.Failure<Guid>(lamp.Error));
+
+            var result = lamp.Value.Brighten(request.value);
 
             if (result.IsFailure)
                 return Task.FromResult(Result.Failure<Guid>(result.Error));
 
-            return Task.FromResult(Result.Success(lamp.Id));
+            return Task.FromResult(Result.Success(lamp.Value.Id));
         }
     }
 }
