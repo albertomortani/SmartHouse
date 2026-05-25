@@ -3,68 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\queries\\getlampbyid\\getlampbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\queries\\getlampbyid\\getlampbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\setdefaulttemperaturethermostat\\setdefaulttemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\setdefaulttemperaturethermostat\\setdefaulttemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchonlamp\\switchonlampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchonlamp\\switchonlampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\setdefaulttemperaturethermostat\\setdefaulttemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\setdefaulttemperaturethermostat\\setdefaulttemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchonlamp\\switchonlampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchonlamp\\switchonlampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\removethermostat\\removethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\removethermostat\\removethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchofflamp\\switchofflampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchofflamp\\switchofflampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasetemperaturethermostat\\increasetemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasetemperaturethermostat\\increasetemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchofflamp\\switchofflampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\switchofflamp\\switchofflampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasetemperaturethermostat\\increasetemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasetemperaturethermostat\\increasetemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\setbrightnesslamp\\setbrightnesslampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\setbrightnesslamp\\setbrightnesslampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasetemperaturethermostat\\decreasethermostattemperaturecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasetemperaturethermostat\\decreasethermostattemperaturecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\setbrightnesslamp\\setbrightnesslampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\setbrightnesslamp\\setbrightnesslampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasetemperaturethermostat\\decreasetemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasetemperaturethermostat\\decreasetemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\renamelamp\\renamelampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\renamelamp\\renamelampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasedefaulttemperaturethermostat\\decreasedefaulttemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasedefaulttemperaturethermostat\\decreasedefaulttemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\renamelamp\\renamelampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\renamelamp\\renamelampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasedefaulttemperaturethermostat\\decreasedefaulttemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\decreasedefaulttemperaturethermostat\\decreasedefaulttemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\removelamp\\removelampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\removelamp\\removelampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasedefaulttemperaturethermostat\\increasedefaulttemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasedefaulttemperaturethermostat\\increasedefaulttemperaturethermostatcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\removelamp\\removelampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\removelamp\\removelampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\brightenlamp\\brightenlampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\brightenlamp\\brightenlampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\dimmerlamp\\dimmerlampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\dimmerlamp\\dimmerlampcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\dimmerlamp\\dimmerlampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\commands\\dimmerlamp\\dimmerlampcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\blaisepascal.smarthouse.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\blaisepascal.smarthouse.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\queries\\getalllamps\\getalllampshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\luminuosdevices\\lampdevice\\queries\\getalllamps\\getalllampshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasedefaulttemperaturethermostat\\increasedefaulttemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\increasedefaulttemperaturethermostat\\increasedefaulttemperaturethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -74,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 280,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -98,210 +78,145 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "GetLampByIdHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetLampById\\GetLampByIdHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetLampById\\GetLampByIdHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetLampById\\GetLampByIdHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetLampById\\GetLampByIdHandler.cs",
+              "DocumentIndex": 2,
+              "Title": "RemoveThermostatCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.605Z",
+              "WhenOpened": "2026-05-25T18:46:58.145Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SwitchOnLampCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommand.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommand.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "SetDefaultTemperatureThermostatCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommand.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommand.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.139Z",
+              "WhenOpened": "2026-05-25T18:46:39.716Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SwitchOnLampCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommandHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOnLamp\\SwitchOnLampCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "SetDefaultTemperatureThermostatCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\SetDefaultTemperatureThermostat\\SetDefaultTemperatureThermostatCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.12Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "SwitchOffLampCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommand.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommand.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.102Z",
+              "WhenOpened": "2026-05-25T18:46:28.683Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "SwitchOffLampCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommandHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SwitchOffLamp\\SwitchOffLampCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IncreaseTemperatureThermostatCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommand.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommand.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.085Z",
+              "WhenOpened": "2026-05-25T18:45:27.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IncreaseTemperatureThermostatCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseTemperatureThermostat\\IncreaseTemperatureThermostatCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T18:45:11.584Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "SetBrightnessLampCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommand.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommand.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "DecreaseThermostatTemperatureCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseThermostatTemperatureCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseThermostatTemperatureCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseThermostatTemperatureCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseThermostatTemperatureCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.067Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SetBrightnessLampCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommandHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\SetBrightnessLamp\\SetBrightnessLampCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.049Z",
+              "WhenOpened": "2026-05-25T18:44:55.993Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "RenameLampCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommand.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommand.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "DecreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.03Z",
+              "WhenOpened": "2026-05-25T18:43:51.873Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "RenameLampCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommandHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RenameLamp\\RenameLampCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "DecreaseDefaultTemperatureThermostatCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommand.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommand.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseDefaultTemperatureThermostat\\DecreaseDefaultTemperatureThermostatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:23.011Z",
+              "WhenOpened": "2026-05-25T18:43:02.659Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "RemoveLampCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommand.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommand.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "DecreaseTemperatureThermostatCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseTemperatureThermostatCommand.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseTemperatureThermostatCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseTemperatureThermostatCommand.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\DecreaseTemperatureThermostat\\DecreaseTemperatureThermostatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:22.992Z",
+              "WhenOpened": "2026-05-25T18:42:50.794Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "RemoveLampCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommandHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\RemoveLamp\\RemoveLampCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IncreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:22.972Z",
+              "WhenOpened": "2026-05-25T18:41:41.416Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "BrightenLampCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\BrightenLamp\\BrightenLampCommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\BrightenLamp\\BrightenLampCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\BrightenLamp\\BrightenLampCommandHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\BrightenLamp\\BrightenLampCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "IncreaseDefaultTemperatureThermostatCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommand.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommand.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\IncreaseDefaultTemperatureThermostat\\IncreaseDefaultTemperatureThermostatCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:22.954Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "DimmerLampCommand.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommand.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommand.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommand.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:22.935Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "DimmerLampCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommandHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommandHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Commands\\DimmerLamp\\DimmerLampCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:22.911Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "BlaisePascal.SmartHouse.Application",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-23T08:57:22.861Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "GetAllLampsHandler.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLamps\\GetAllLampsHandler.cs",
-              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLamps\\GetAllLampsHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLamps\\GetAllLampsHandler.cs",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\LuminuosDevices\\LampDevice\\Queries\\GetAllLamps\\GetAllLampsHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-23T08:57:21.406Z",
+              "WhenOpened": "2026-05-25T18:41:20.953Z",
               "EditorCaption": ""
             }
           ]

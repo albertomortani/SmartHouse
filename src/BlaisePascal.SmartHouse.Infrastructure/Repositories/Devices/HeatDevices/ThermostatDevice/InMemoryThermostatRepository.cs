@@ -1,6 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat.Repositories;
+using BlaisePascal.SmartHouse.SharedKernel;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.HeatDevices.ThermostatDevice
 {
-    public class InMemoryThermostatRepository: IThermostatRepositories
+    public class InMemoryThermostatRepository: IThermostatRepository
     {
         private readonly List<Thermostat> _thermostats;
 
@@ -23,48 +24,55 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.HeatDevice
             }
         }
 
-        public List<Thermostat> GetAll()
+        public Result<List<Thermostat>> GetAll()
         {
+            if(_thermostats.Count == 0) 
+                return Result.Failure<List<Thermostat>>(new Error("InMemoryThermostatRepository.GetAll", "No thermostats in repository", ErrorType.NotFound));
             return _thermostats;
         }
 
-        public Thermostat GetById(Guid id)
+        public Result<Thermostat> GetById(Guid id)
         {
             foreach (var thermostat in _thermostats)
             {
                 if (thermostat.Id == id)
                 {
-                    return thermostat;
+                    return Result.Success(thermostat);
                 }
             }
 
-            return null;
+            return Result.Failure<Thermostat>(new Error ("InMemoryThermostatRepository.GetById", "Thermostat not found", ErrorType.NotFound));
         }
 
-        public void Add(Thermostat thermostat)
+        public Result Add(Thermostat thermostat)
         {
             if (thermostat == null)
             {
-                throw new ArgumentNullException("cannot add a null thermostat");
+                Result.Failure(new Error("InMemoryThermostatRepository.Add", "Thermostat cannot be null", ErrorType.Problem));
             }
             _thermostats.Add(thermostat);
+            return Result.Success();
         }
 
-        public void Remove(Guid id)
+        public Result Remove(Guid id)
         {
             var thermostat = GetById(id);
-            if (thermostat != null)
+            if (thermostat .IsFailure)
             {
-                _thermostats.Remove(thermostat);
+                Result.Failure(thermostat.Error);
 
             }
 
-            throw new ArgumentNullException("thermostat not found");
+            _thermostats.Remove(thermostat.Value);
+            return Result.Success();
         }
 
-        public void Update(Thermostat thermostat)
+        public Result Update(Thermostat thermostat)
         {
+            if(thermostat == null)
+                return Result.Failure(new Error("InMemoryThermostatRepository.Update", "Thermostat cannot be null", ErrorType.Problem));
 
+            return Result.Success();
         }
     }
 }

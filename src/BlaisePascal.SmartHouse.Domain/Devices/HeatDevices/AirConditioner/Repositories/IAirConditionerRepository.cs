@@ -8,7 +8,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.Repo
         Result Add(AirConditioner airConditioner);
         Result Update(AirConditioner airConditioner);
         Result Remove(Guid id);
-        AirConditioner GetById(Guid id);
-        List<AirConditioner> GetAll();
+        Result<AirConditioner> GetById(Guid id);
+        Result<List<AirConditioner>> GetAll();
     }
 }

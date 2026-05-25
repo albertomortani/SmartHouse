@@ -2,12 +2,12 @@
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat.Repositories
 {
-    public interface IThermostatRepositories
+    public interface IThermostatRepository
     {
         Result Add(Thermostat thermostat);
         Result Remove(Guid id);
         Result Update(Thermostat thermostat);
-        Thermostat GetById(Guid id);
-        List<Thermostat> GetAll();
+        Result<Thermostat> GetById(Guid id);
+        Result<List<Thermostat>> GetAll();
     }
 }

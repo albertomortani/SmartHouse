@@ -11,9 +11,9 @@ namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevi
 {
     internal class GetAllThermostatByIdQuery
     {
-        private readonly IThermostatRepositories _repository;
+        private readonly IThermostatRepository _repository;
 
-        public GetAllThermostatByIdQuery(IThermostatRepositories repository)
+        public GetAllThermostatByIdQuery(IThermostatRepository repository)
         {
             _repository = repository;
         }
