@@ -9,7 +9,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.Valu
         private const int MaxAirConditionerTemperature = 50;
         private const int MinThermostatTemperature = 10;
         private const int MaxThermostatTemperature = 30;
-        private const int DeaultAirConditionerTemperature = 18;
+        private const int DefaultAirConditionerTemperature = 18;
         private const int DefaultThermostatTemperature = 18;
 
         public int Value { get; init; }
@@ -60,7 +60,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.Valu
 
             if(temperatureType == TemperatureType.AIR_CONDITIONER)
             {
-                defaultTemperature = CreateNew(DeaultAirConditionerTemperature);
+                defaultTemperature = CreateNew(DefaultAirConditionerTemperature);
             } else
             {
                 defaultTemperature = CreateNew(DefaultThermostatTemperature);
