@@ -10,5 +10,5 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevice.Commands
 {
-    public sealed class SetDefaultTemperatureThermostatCommand(Guid id, int value): IRequest<Result<Guid>>;
+    public sealed record SetDefaultTemperatureThermostatCommand(Guid id): IRequest<Result<Guid>>;
 }
