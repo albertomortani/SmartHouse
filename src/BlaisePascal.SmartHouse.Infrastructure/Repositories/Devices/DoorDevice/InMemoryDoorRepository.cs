@@ -2,6 +2,7 @@
 using BlaisePascal.SmartHouse.Domain.Devices.Door;
 using BlaisePascal.SmartHouse.Domain.Devices.Door.Repositories;
 using BlaisePascal.SmartHouse.Domain.Devices.Door.ValueObjects;
+using BlaisePascal.SmartHouse.SharedKernel;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -24,48 +25,57 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.DoorDevice
             }
         }
 
-        public List<Door> GetAll()
+        public Result<List<Door>> GetAll()
         {
+            if(_doors.Count == 0)
+                return Result.Failure<List<Door>>(new Error("InMemoryDoorRepository.GetAll", "No lamps in repository", ErrorType.NotFound);
             return _doors;
         }
 
-        public Door GetById(Guid id)
+        public Result<Door> GetById(Guid id)
         {
             foreach (var door in _doors)
             {
                 if (door.Id == id)
                 {
-                    return door;
+                    return Result.Success(door);
                 }
             }
 
-            throw new ArgumentException("door not found");
+            return Result.Failure<Door>(new Error("InMemoryDoorRepository.GetById", "Door not found", ErrorType.NotFound));
         }
 
-        public void Add(Door door)
+        public Result Add(Door door)
         {
             if(door == null)
             {
-                throw new ArgumentNullException("cannot add a null door");
+                return Result.Failure(new Error("InMemoryDoorRepository.Add", "Door cannot be null", ErrorType.Problem));
             }
 
             _doors.Add(door);
+            return Result.Success();
         }
 
-        public void Remove(Guid id)
+        public Result Remove(Guid id)
         {
             var door = GetById(id);
-            if(door != null)
+            if(door.IsFailure)
             {
-                _doors.Remove(door);
+                return Result.Failure(door.Error);
             }
 
-            throw new ArgumentException("door not found");
+            _doors.Remove(door.Value);
+            return Result.Success();
         }
 
-        public void Update(Door door)
+        public Result Update(Door door)
         {
-            
+            if(door == null)
+            {
+                Result.Failure(new Error("InMemoryDoorRepository.Update", "Door cannot be null", ErrorType.Problem));
+            }
+
+            return Result.Success();
         }
     }
 }

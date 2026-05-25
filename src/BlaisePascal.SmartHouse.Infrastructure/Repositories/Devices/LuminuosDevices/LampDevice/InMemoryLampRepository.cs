@@ -53,20 +53,19 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.L
         public Result Remove(Guid id)
         {
             var lamp = GetById(id);
-            if (lamp.IsSuccess)
+            if (lamp.IsFailure)
             {
-                _lamps.Remove(lamp.Value);
-                return Result.Success();
+                return Result.Failure(lamp.Error);
             }
 
-            return Result.Failure(new Error("InMemoryLampRepository.Remove", "Lamp cannot be null", ErrorType.Failure));
-
+            _lamps.Remove(lamp.Value);
+            return Result.Success();
         }
 
         public Result Update(Lamp lamp)
         {
             if(lamp == null)
-                return Result.Failure(new Error("InMemoryLampRepository.Update", "Lamp cannot be null", ErrorType.NotFound));
+                return Result.Failure(new Error("InMemoryLampRepository.Update", "Lamp cannot be null", ErrorType.Problem));
 
             return Result.Success();
         }
