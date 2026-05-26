@@ -25,7 +25,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.Sha
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "data", "data", "{B0BEE28C-F0E1-4BE8-8304-466EFDC0E1AB}"
 	ProjectSection(SolutionItems) = preProject
+		data\airconditioners.json = data\airconditioners.json
+		data\cctvs.json = data\cctvs.json
+		data\doors.json = data\doors.json
 		data\lamps.json = data\lamps.json
+		data\thermostats.json = data\thermostats.json
 	EndProjectSection
 EndProject
 Global

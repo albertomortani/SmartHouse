@@ -1,5 +1,6 @@
 ﻿using BlaisePascal.SmartHouse.Wpf;
 using BlaisePascal.SmartHouse.Wpf.Views;
+using Microsoft.Extensions.DependencyInjection;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,26 +17,39 @@ using System.Windows.Shapes;
 
 namespace BlaisePascal.SmartHouse.Wpf
 {
-    /// <summary>
-    /// Logica di interazione per MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
-        public MainWindow()
+        private readonly IServiceProvider _services; 
+
+        public MainWindow(IServiceProvider services)
         {
             InitializeComponent();
+            _services = services;
         }
 
-        
-
-        private void Button_Click_2(object sender, RoutedEventArgs e)
+        private void LampButton_Click(object sender, RoutedEventArgs e)
         {
-            MainArea.Content = new LampView();
+            MainArea.Content = _services.GetRequiredService<LampView>();
         }
 
-        private void Button_Click(object sender, RoutedEventArgs e)
+        private void DoorButton_Click(object sender, RoutedEventArgs e)
         {
-            MainArea.Content = new DoorView();
+            MainArea.Content = _services.GetRequiredService<DoorView>();
+        }
+
+        private void CctvButton_Click(object sender, RoutedEventArgs e)
+        {
+            MainArea.Content = _services.GetRequiredService<CCTVView>();
+        }
+
+        private void AirConditionerButton_Click(object sender, RoutedEventArgs e)
+        {
+            MainArea.Content = _services.GetRequiredService<AirConditionerView>();  
+        }
+
+        private void ThermostatButton_Click(object sender, RoutedEventArgs e)
+        {
+            MainArea.Content = _services.GetRequiredService<ThermostatView>();
         }
     }
 }

@@ -24,26 +24,26 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
             return Result.Success();
         }
 
-        public static Result RotationValidator(float rotation)
+        public static float RotationValidator(float rotation)
         {
             if (rotation < MinRotationDegrees)
-                return Result.Success(MinRotationDegrees);
+                return MinRotationDegrees;
 
             if (rotation > MaxRotationDegrees)
-                return Result.Success(MaxRotationDegrees);
+                return MaxRotationDegrees;
 
-            return Result.Success(rotation);
+            return rotation;
         }
 
-        public static Result ZoomValidator(float zoom)
+        public static float ZoomValidator(float zoom)
         {
             if (zoom < MinZoom)
-                return Result.Success(MinZoom);
+                return MinZoom  ;
 
             if (zoom > MaxZoom)
-                return Result.Success(MaxZoom);
+                return  MaxZoom ;
 
-            return Result.Success(zoom);
+            return zoom;
         }
 
         public static Result CheckIsRecording(bool isRecording)

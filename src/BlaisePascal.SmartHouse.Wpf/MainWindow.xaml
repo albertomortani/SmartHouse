@@ -5,21 +5,44 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:BlaisePascal.SmartHouse.Wpf"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Smart House Management" Height="600" Width="950">
+
     <Grid>
-        <Grid>
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="200" />
-                <ColumnDefinition Width="*" />
-            </Grid.ColumnDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
 
-            <StackPanel Grid.Column="0" Background="#FFEEEEEE">
-                <TextBlock Text="Navigation" FontSize="16" FontWeight="Bold" Margin="10" />
-                <Button Content="Lamp" Margin="10" Click="Button_Click_2" />
-                <Button Content="Settings" Margin="10" Click="Button_Click" />
-            </StackPanel>
+        <Grid Grid.Column="0" Background="#FFEEEEEE">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
 
-            <ContentControl Name="MainArea" Grid.Column="1" />
+            <TextBlock Text="Navigator" 
+                       FontSize="20" 
+                       FontWeight="Bold" 
+                       Foreground="#222222"
+                       Margin="0,20,0,15" 
+                       HorizontalAlignment="Center" />
+
+            <Grid Grid.Row="1" Margin="15,0,15,20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <Button Grid.Row="0" Content="Lamp" VerticalAlignment="Center" Height="40" Margin="0,5" Click="LampButton_Click" />
+                <Button Grid.Row="1" Content="Door" VerticalAlignment="Center" Height="40" Margin="0,5" Click="DoorButton_Click" />
+                <Button Grid.Row="2" Content="CCTV" VerticalAlignment="Center" Height="40" Margin="0,5" Click="CctvButton_Click" />
+                <Button Grid.Row="3" Content="Air Conditioner" VerticalAlignment="Center" Height="40" Margin="0,5" Click="AirConditionerButton_Click" />
+                <Button Grid.Row="4" Content="Thermostat" VerticalAlignment="Center" Height="40" Margin="0,5" Click="ThermostatButton_Click" />
+            </Grid>
         </Grid>
+
+        <ContentControl Name="MainArea" Grid.Column="1" />
     </Grid>
 </Window>

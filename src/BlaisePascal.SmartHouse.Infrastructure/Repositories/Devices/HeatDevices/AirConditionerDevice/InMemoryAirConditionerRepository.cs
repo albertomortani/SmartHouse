@@ -1,6 +1,7 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.Repositories;
+using BlaisePascal.SmartHouse.SharedKernel;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -23,8 +24,10 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.HeatDevice
             }
         }
 
-        public List<AirConditioner> GetAll()
+        public Result<List<AirConditioner>> GetAll()
         {
+            if(_airConditioners.Count == 0)
+                return Result.Failure(new Error("InMemoryAirConditionerRepository.GetAll", "No air conditioners in repository", ErrorType.NotFound))
             return _airConditioners;
         }
 

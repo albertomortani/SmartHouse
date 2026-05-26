@@ -41,7 +41,6 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.LuminuosDe
 
             var json = File.ReadAllText(_filePath);
             var dtos = JsonSerializer.Deserialize<List<LampDto>>(json) ?? new();
-            _lamps.Add(new Lamp(Name.CreateNew("pulga lamp")));
             return dtos.Select(LampMapper.ToDomain).ToList();
         }
         public Result<List<Lamp>> GetAll() 

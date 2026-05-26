@@ -1,4 +1,5 @@
 ﻿using BlaisePascal.SmartHouse.Application.Devices.HeatDevice.ThermostatDevice.Commands;
+using BlaisePascal.SmartHouse.Application.Devices.HeatDevice.ThermostatDevice.Commands.RemoveThermostat;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat.Repositories;
 using BlaisePascal.SmartHouse.SharedKernel;
 using MediatR;
@@ -23,7 +24,13 @@ namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevi
         {
             var thermostat = _thermostatRepository.GetById(request.id);
             if(thermostat.IsFailure)
+                return Task.FromResult(Result.Failure<Guid>(thermostat.Error));
 
+            var result = _thermostatRepository.Remove(thermostat.Value.Id);
+            if(result.IsFailure)
+                return Task.FromResult(Result.Failure<Guid>(result.Error));
+
+            return Task.FromResult(Result.Success<Guid>(thermostat.Value.Id));
         }
     }
 }
