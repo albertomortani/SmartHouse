@@ -13,5 +13,5 @@ using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp
 {
-    public sealed record AddLampCommand(string name) : IRequest<Result<Guid>>;
+    public sealed record AddLampCommand(string name, int value) : IRequest<Result<Guid>>;
 }

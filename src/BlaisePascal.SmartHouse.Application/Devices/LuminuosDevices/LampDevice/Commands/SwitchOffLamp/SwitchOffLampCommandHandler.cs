@@ -24,6 +24,12 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
             var lamp = _lampRepository.GetById(request.id);
             if(lamp.IsFailure)
                 return Task.FromResult(Result.Failure<Guid>(lamp.Error));
+
+            var result = lamp.Value.SwitchOff();
+            if(result.IsFailure)
+                return Task.FromResult(Result.Failure<Guid>(result.Error));
+
+            return Task.FromResult(Result.Success(lamp.Value.Id));
         }
     }
 }

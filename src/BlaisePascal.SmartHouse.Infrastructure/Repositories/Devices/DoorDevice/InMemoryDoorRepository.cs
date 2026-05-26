@@ -28,7 +28,7 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.DoorDevice
         public Result<List<Door>> GetAll()
         {
             if(_doors.Count == 0)
-                return Result.Failure<List<Door>>(new Error("InMemoryDoorRepository.GetAll", "No lamps in repository", ErrorType.NotFound);
+                return Result.Failure<List<Door>>(new Error("InMemoryDoorRepository.GetAll", "No lamps in repository", ErrorType.NotFound));
             return _doors;
         }
 

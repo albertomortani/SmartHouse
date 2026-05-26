@@ -1,5 +1,5 @@
 ﻿using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries;
-using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands;
+using BlaisePascal.SmartHouse.Application.Devices.Luminuos.Lamps.Queries.GetAllLamps;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.RemoveLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.RenameLamp;
@@ -7,8 +7,10 @@ using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Com
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SwitchOffLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SwitchOnLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Dto;
-using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
-using BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.LuminousDevices;
+using BlaisePascal.SmartHouse.SharedKernel; // Ripristinato lo Shared Kernel
+using MediatR;
+using System;
+using System.Threading;
 using System.Windows;
 using System.Windows.Controls;
 
@@ -16,40 +18,42 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 {
     public partial class LampView : UserControl
     {
-        public LampView()
+        private readonly IMediator _mediator;
+
+        public LampView(IMediator mediator)
         {
             InitializeComponent();
-            _lampRepository = new InMemoryLampRepository();
+            _mediator = mediator;
             RefreshLampsList();
-            
         }
 
-        private void RefreshLampsList()
+        private async void RefreshLampsList()
         {
             var selectedId = SelectedLamp?.Id;
-            var lamps = new GetAllLampsQuery(_lampRepository).Execute();
-            lampsList.ItemsSource = lamps;
 
-            if (selectedId != null)
+            var result = await _mediator.Send(new GetAllLampsQuery());
+
+            if (result.IsSuccess)
             {
-                foreach (var l in lamps)
+                var lamps = result.Value;
+                lampsList.ItemsSource = lamps;
+
+                if (selectedId != null && lamps != null)
                 {
-                    if (l.Id == selectedId)
+                    foreach (var l in lamps)
                     {
-                        lampsList.SelectedItem = l;
-                        break;
+                        if (l.Id == selectedId)
+                        {
+                            lampsList.SelectedItem = l;
+                            break;
+                        }
                     }
                 }
             }
-        }
-
-        private void controllerButton_Click(object sender, RoutedEventArgs e)
-        {
-            ShowController();
-        }
-        private void creationButton_Click(object sender, RoutedEventArgs e)
-        {
-            ShowCreation();
+            else
+            {
+                MessageBox.Show($"Error: {result.Error.Description}", "Query Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
         }
 
         private LampDto? SelectedLamp => lampsList?.SelectedItem as LampDto;
@@ -106,9 +110,19 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
                 removeLampButton.IsEnabled = false;
                 renameTextBox.IsReadOnly = true;
                 renameTextBox.DataContext = null;
-
             }
         }
+
+        private void controllerButton_Click(object sender, RoutedEventArgs e)
+        {
+            ShowController();
+        }
+
+        private void creationButton_Click(object sender, RoutedEventArgs e)
+        {
+            ShowCreation();
+        }
+
         private void ShowController()
         {
             controllerStackPanel.Visibility = Visibility.Visible;
@@ -118,8 +132,8 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             lampsList.SelectedItem = null;
             inputBrightnessTextBox.Text = "";
             inputNameTextBox.Text = "";
-
         }
+
         private void ShowCreation()
         {
             controllerStackPanel.Visibility = Visibility.Collapsed;
@@ -129,89 +143,90 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             lampsList.SelectedItem = null;
         }
 
-
         private void inputNameTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (!string.IsNullOrEmpty(inputNameTextBox.Text))
-            {
-                addLampButton.IsEnabled = true;
-            }
-            else
-            {
-                addLampButton.IsEnabled = false;
-            }
+            ToggleAddButton();
         }
 
         private void inputBrightnessTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (!string.IsNullOrEmpty(inputBrightnessTextBox.Text))
-            {
-                addLampButton.IsEnabled = true;
-            }
-            else
-            {
-                addLampButton.IsEnabled = false;
-            }
+            ToggleAddButton();
         }
 
-        private void addLampButton_Click(object sender, RoutedEventArgs e)
+        private void ToggleAddButton()
         {
+            addLampButton.IsEnabled = !string.IsNullOrEmpty(inputNameTextBox.Text) &&
+                                      !string.IsNullOrEmpty(inputBrightnessTextBox.Text);
+        }
 
-            try
+        private async void addLampButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (!int.TryParse(inputBrightnessTextBox.Text, out int brightness))
             {
-                int brightness = int.Parse(inputBrightnessTextBox.Text);
-                new AddLampCommand(_lampRepository).Execute(inputNameTextBox.Text, brightness);
+                MessageBox.Show("Brightness must be a valid number.", "Input Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            Result<Guid> result = await _mediator.Send(new AddLampCommand(inputNameTextBox.Text, brightness));
+
+            if (result.IsSuccess)
+            {
                 addLampButton.IsEnabled = false;
                 inputNameTextBox.Text = "";
                 inputBrightnessTextBox.Text = "";
                 RefreshLampsList();
             }
-
-            catch (Exception ex)
+            else
             {
-                MessageBox.Show(ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                MessageBox.Show(result.Error.Code, "Creation Error", MessageBoxButton.OK, MessageBoxImage.Warning);
                 inputBrightnessTextBox.Clear();
                 inputBrightnessTextBox.Focus();
             }
         }
 
-        private void addDefaultLampButton_Click(object sender, RoutedEventArgs e)
+        private async void addDefaultLampButton_Click(object sender, RoutedEventArgs e)
         {
-            new AddLampCommand(_lampRepository).Execute("lamp", 50);
-            RefreshLampsList();
-            inputBrightnessTextBox.Text = "";
-            inputNameTextBox.Text = "";
-        }
+            Result<Guid> result = await _mediator.Send(new AddLampCommand("lamp", 50));
 
-
-        private void setNewBrightnessTextBox_TextChanged(object sender, TextChangedEventArgs e)
-        {
-            if (!string.IsNullOrWhiteSpace(setNewBrightnessTextBox.Text))
+            if (result.IsSuccess)
             {
-                setBrightnessButton.IsEnabled = true;
-                brightenButton.IsEnabled = true;
-                dimmerButton.IsEnabled = true;
+                RefreshLampsList();
+                inputBrightnessTextBox.Text = "";
+                inputNameTextBox.Text = "";
             }
             else
             {
-                setBrightnessButton.IsEnabled = false;
-                brightenButton.IsEnabled = false;
-                dimmerButton.IsEnabled = false;
+                MessageBox.Show(result.Error.Code, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
 
-        private void setBrightnessButton_Click(object sender, RoutedEventArgs e)
+        private void setNewBrightnessTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            try
+            bool hasText = !string.IsNullOrWhiteSpace(setNewBrightnessTextBox.Text);
+            setBrightnessButton.IsEnabled = hasText;
+            brightenButton.IsEnabled = hasText;
+            dimmerButton.IsEnabled = hasText;
+        }
+
+        private async void setBrightnessButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (SelectedLamp == null) return;
+
+            if (!int.TryParse(setNewBrightnessTextBox.Text, out int newBrightness))
             {
-                var newBrightness = int.Parse(setNewBrightnessTextBox.Text);
-                new SetBrightnessLampCommand(_lampRepository).Execute(SelectedLamp.Id, newBrightness);
-                RefreshLampsList();
+                MessageBox.Show("Please enter a valid numeric value.", "Input Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
             }
 
-            catch (Exception ex)
+            Result result = await _mediator.Send(new SetBrightnessLampCommand(SelectedLamp.Id, newBrightness));
+
+            if (result.IsSuccess)
             {
-                MessageBox.Show(ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                RefreshLampsList();
+            }
+            else
+            {
+                MessageBox.Show(result.Error.Code, "Brightness Error", MessageBoxButton.OK, MessageBoxImage.Warning);
                 setNewBrightnessTextBox.Clear();
                 setNewBrightnessTextBox.Focus();
             }
@@ -219,92 +234,109 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void brightenButton_Click(object sender, RoutedEventArgs e)
         {
-            try
+            if (int.TryParse(setNewBrightnessTextBox.Text, out int brightness))
             {
-                int brightness = int.Parse(setNewBrightnessTextBox.Text);
                 brightness += 10;
                 setNewBrightnessTextBox.Text = $"{brightness}";
-            }
-
-            catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
-                setNewBrightnessTextBox.Focus();
             }
         }
 
         private void dimmerButton_Click(object sender, RoutedEventArgs e)
         {
-            try
+            if (int.TryParse(setNewBrightnessTextBox.Text, out int brightness))
             {
-                int brightness = int.Parse(setNewBrightnessTextBox.Text);
                 brightness -= 10;
                 setNewBrightnessTextBox.Text = $"{brightness}";
             }
+        }
 
-            catch (Exception ex)
+        private async void removeLampButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (SelectedLamp == null) return;
+
+            Result result = await _mediator.Send(new RemoveLampCommand(SelectedLamp.Id));
+
+            if (result.IsSuccess)
             {
-                MessageBox.Show(ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
-                setNewBrightnessTextBox.Focus();
-            }
-        }
-
-        private void removeLampButton_Click(object sender, RoutedEventArgs e)
-        {
-            new RemoveLampCommand(_lampRepository).Execute(SelectedLamp.Id);
-            RefreshLampsList();
-            inputBrightnessTextBox.Text = "";
-            inputNameTextBox.Text = "";
-        }
-
-        private void switchOnButton_Click(object sender, RoutedEventArgs e)
-        {
-            new SwitchOnLampCommand(_lampRepository).Execute(SelectedLamp.Id);
-            RefreshLampsList();
-        }
-        private void switchOffButton_Click(object sender, RoutedEventArgs e)
-        {
-            new SwitchOffLampCommand(_lampRepository).Execute(SelectedLamp.Id);
-            RefreshLampsList();
-        }
-
-
-        private void renameTextBox_TextChanged(object sender, TextChangedEventArgs e)
-        {
-            if (!string.IsNullOrWhiteSpace(renameTextBox.Text))
-            {
-                renameButton.IsEnabled = true;
+                RefreshLampsList();
+                inputBrightnessTextBox.Text = "";
+                inputNameTextBox.Text = "";
             }
             else
             {
-                renameButton.IsEnabled = false;
+                MessageBox.Show(result.Error.Code, "Removal Error", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
 
-        private void renameButton_Click(object sender, RoutedEventArgs e)
+        private async void switchOnButton_Click(object sender, RoutedEventArgs e)
         {
-            new RenameLampCommand(_lampRepository).Execute(renameTextBox.Text, SelectedLamp.Id);
-            renameTextBox.Text = "";
-            renameButton.IsEnabled = false;
-            RefreshLampsList();
+            if (SelectedLamp == null) return;
+
+            Result result = await _mediator.Send(new SwitchOnLampCommand(SelectedLamp.Id));
+            if (result.IsSuccess)
+            {
+                RefreshLampsList();
+            }
+            else
+            {
+                MessageBox.Show(result.Error.Code, "Activation Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
         }
 
-        private void onOffButton_Click(object sender, RoutedEventArgs e)
+        private async void switchOffButton_Click(object sender, RoutedEventArgs e)
         {
-            var selectedButton = sender as Button;
-            var selectedLamp = selectedButton.DataContext as LampDto;
-            if (selectedLamp != null)
+            if (SelectedLamp == null) return;
+
+            Result result = await _mediator.Send(new SwitchOffLampCommand(SelectedLamp.Id));
+            if (result.IsSuccess)
             {
-                if (selectedLamp.DeviceStatus == "On")
+                RefreshLampsList();
+            }
+            else
+            {
+                MessageBox.Show(result.Error.Code, "Deactivation Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void renameTextBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            renameButton.IsEnabled = !string.IsNullOrWhiteSpace(renameTextBox.Text);
+        }
+
+        private async void renameButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (SelectedLamp == null) return;
+
+            Result result = await _mediator.Send(new RenameLampCommand(SelectedLamp.Id, renameTextBox.Text));
+
+            if (result.IsSuccess)
+            {
+                renameTextBox.Text = "";
+                renameButton.IsEnabled = false;
+                RefreshLampsList();
+            }
+            else
+            {
+                MessageBox.Show(result.Error.Code, "Rename Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+            }
+        }
+
+        private async void onOffButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (sender is Button selectedButton && selectedButton.DataContext is LampDto selectedLamp)
+            {
+                Result result = selectedLamp.DeviceStatus == "On"
+                    ? await _mediator.Send(new SwitchOffLampCommand(selectedLamp.Id))
+                    : await _mediator.Send(new SwitchOnLampCommand(selectedLamp.Id));
+
+                if (result.IsSuccess)
                 {
-                    new SwitchOffLampCommand(_lampRepository).Execute(selectedLamp.Id);
+                    RefreshLampsList();
                 }
                 else
                 {
-                    new SwitchOnLampCommand(_lampRepository).Execute(selectedLamp.Id);
+                    MessageBox.Show(result.Error.Code, "Toggle Error", MessageBoxButton.OK, MessageBoxImage.Error);
                 }
-
-                RefreshLampsList();
             }
         }
     }

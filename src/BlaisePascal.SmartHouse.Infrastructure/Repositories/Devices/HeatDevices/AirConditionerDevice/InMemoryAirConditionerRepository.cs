@@ -10,61 +10,70 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.HeatDevices.AirConditionerDevice
 {
-    public class InMemoryAirConditionerRepository: IAirConditionerRepository
+    public class InMemoryAirConditionerRepository : IAirConditionerRepository
     {
         private readonly List<AirConditioner> _airConditioners;
 
         public InMemoryAirConditionerRepository()
         {
-            _airConditioners = new List<AirConditioner>();
+            _airConditioners = new List<AirConditioner>
             {
-                new AirConditioner(Name.CreateNew("air 1"));
-                new AirConditioner(Name.CreateNew("air 2"));
-                new AirConditioner(Name.CreateNew("air 3"));
-            }
+                new AirConditioner(Name.CreateNew("air 1")),
+                new AirConditioner(Name.CreateNew("air 2")),
+                new AirConditioner(Name.CreateNew("air 3"))
+            };
         }
 
         public Result<List<AirConditioner>> GetAll()
         {
-            if(_airConditioners.Count == 0)
-                return Result.Failure(new Error("InMemoryAirConditionerRepository.GetAll", "No air conditioners in repository", ErrorType.NotFound))
+            if (_airConditioners.Count == 0)
+                return Result.Failure<List<AirConditioner>>(new Error("InMemoryAirConditionerRepository.GetAll", "No air conditioners in repository", ErrorType.NotFound));
+
             return _airConditioners;
         }
 
-        public AirConditioner GetById(Guid id)
+        public Result<AirConditioner> GetById(Guid id)
         {
-            foreach(var airConditioner in _airConditioners)
+            foreach (var airConditioner in _airConditioners)
             {
                 if (airConditioner.Id == id)
                 {
-                    return airConditioner;
+                    return Result.Success(airConditioner);
                 }
             }
 
-            return null;
-        }
-        public void Add(AirConditioner airConditioner)
-        {
-            if(airConditioner == null)
-                throw new ArgumentNullException("cannot add a null airConditioner");
-
-            _airConditioners.Add(airConditioner);
+            return Result.Failure<AirConditioner>(new Error("InMemoryAirConditionerRepository.GetById", "Air conditioner not found", ErrorType.NotFound));
         }
 
-        public void Remove(Guid id)
+        public Result Add(AirConditioner airConditioner)
         {
-            var airConditioner = GetById(id);   
-            if(airConditioner != null)
+            if (airConditioner == null)
             {
-                _airConditioners.Remove(airConditioner);
+                return Result.Failure(new Error("InMemoryAirConditionerRepository.Add", "Air conditioner cannot be null", ErrorType.Problem));
             }
 
-            throw new ArgumentException("airConditioner not found");
+            _airConditioners.Add(airConditioner);
+            return Result.Success();
         }
 
-        public void Update(AirConditioner airConditioner)
+        public Result Remove(Guid id)
         {
-            
+            var airConditionerResult = GetById(id);
+            if (airConditionerResult.IsFailure)
+            {
+                return Result.Failure(airConditionerResult.Error);
+            }
+
+            _airConditioners.Remove(airConditionerResult.Value);
+            return Result.Success();
+        }
+
+        public Result Update(AirConditioner airConditioner)
+        {
+            if (airConditioner == null)
+                return Result.Failure(new Error("InMemoryAirConditionerRepository.Update", "Air conditioner cannot be null", ErrorType.Problem));
+
+            return Result.Success();
         }
     }
 }

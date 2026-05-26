@@ -1,4 +1,5 @@
 ﻿using BlaisePascal.SmartHouse.Application.Devices.HeatDevice.ThermostatDevice.Commands;
+using BlaisePascal.SmartHouse.Application.Devices.HeatDevice.ThermostatDevice.Commands.AddThermostat;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat;

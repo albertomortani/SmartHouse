@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
+using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction;
 using BlaisePascal.SmartHouse.Domain.Devices.Illumination.Repositories;
 using BlaisePascal.SmartHouse.Domain.Devices.LuminuosDevices;
 using BlaisePascal.SmartHouse.SharedKernel;
@@ -22,7 +23,7 @@ namespace BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice
 
         public Task<Result<Guid>> Handle(AddLampCommand request, CancellationToken cancellationToken)
         {
-            var lamp = new Lamp(Name.CreateNew(request.name));
+            var lamp = new Lamp(Brightness.CreateNew(request.value), Name.CreateNew(request.name));
 
             var result = _repository.Add(lamp);
 

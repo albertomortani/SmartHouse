@@ -1,7 +1,6 @@
 ﻿using BlaisePascal.SmartHouse.Domain.Devices.Abstraction.ValueObjects;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat.Repositories;
-using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat.ValueObjects;
 using BlaisePascal.SmartHouse.SharedKernel;
 using System;
 using System.Threading;

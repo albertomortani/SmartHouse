@@ -2,6 +2,8 @@
 using BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Dto;
 using BlaisePascal.SmartHouse.Domain.Devices.Door;
 using BlaisePascal.SmartHouse.Domain.Devices.Door.Repositories;
+using BlaisePascal.SmartHouse.SharedKernel;
+using MediatR;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,18 +12,5 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Queries.GetDoorById
 {
-    public class GetDoorByIdQueries
-    {
-        private readonly IDoorRepository _repository;
-
-        public GetDoorByIdQueries(IDoorRepository repository)
-        {
-            _repository = repository;
-        }
-
-        public DoorDto Execute(Guid id)
-        {
-            return DoorMapper.ToDto(_repository.GetById(id));
-        }
-    }
+    public sealed record GetDoorByIdQuery(Guid id): IRequest<Result<DoorDto>>;
 }
