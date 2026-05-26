@@ -16,7 +16,6 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 {
     public partial class LampView : UserControl
     {
-        private readonly ILampRepository _lampRepository;
         public LampView()
         {
             InitializeComponent();

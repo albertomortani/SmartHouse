@@ -32,5 +32,4 @@ namespace BlaisePascal.SmartHouse.Application.Devices.CCTVDevice.Commands.Increa
             return Task.FromResult(Result.Success(cctv.Value.Id));
         }
     }
-    }
 }

@@ -3,6 +3,50 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\views\\lampview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\views\\lampview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\views\\thermostatview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\views\\thermostatview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\views\\thermostatview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\views\\thermostatview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\views\\doorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\views\\doorview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\views\\doorview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\views\\doorview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\views\\cctvview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\views\\cctvview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\views\\airconditionerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\views\\airconditionerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\cctvdevice\\commands\\decreasezoom\\decreasezoomcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\cctvdevice\\commands\\decreasezoom\\decreasezoomcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\cctvdevice\\commands\\increaserotationdegrees\\increaserotationdegreescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\cctvdevice\\commands\\increaserotationdegrees\\increaserotationdegreescommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\airconditionerdevice\\commands\\decreasedefaulttemperatureairconditioner\\decreasedefaulttemperatureairconditionercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\airconditionerdevice\\commands\\decreasedefaulttemperatureairconditioner\\decreasedefaulttemperatureairconditionercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\removethermostat\\removethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7291A82D-A8D1-4ED2-953B-46C7F358D53C}|src\\BlaisePascal.SmartHouse.Application\\BlaisePascal.SmartHouse.Application.csproj|solutionrelative:src\\blaisepascal.smarthouse.application\\devices\\heatdevices\\thermostatdevice\\commands\\removethermostat\\removethermostatcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -39,10 +83,6 @@
       "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|c:\\users\\user\\desktop\\smarthouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\blaisepascal.smarthouse.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{9EC82FCE-5F0A-47E8-9A11-0FF4213B4366}|src\\BlaisePascal.SmartHouse.Wpf\\BlaisePascal.SmartHouse.Wpf.csproj|solutionrelative:src\\blaisepascal.smarthouse.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
@@ -54,11 +94,139 @@
       "DocumentGroups": [
         {
           "DockedWidth": 280,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ThermostatView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:29:19.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThermostatView.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\ThermostatView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T09:29:15.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LampView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\LampView.xaml.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\LampView.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\LampView.xaml.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\LampView.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:29:03.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DoorView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:28:54.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoorView.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\DoorView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T09:28:53.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CCTVView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\CCTVView.xaml.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\CCTVView.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\CCTVView.xaml.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\CCTVView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:26:16.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AirConditionerView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\AirConditionerView.xaml.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\AirConditionerView.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\Views\\AirConditionerView.xaml.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\Views\\AirConditionerView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:26:13.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DecreaseZoomCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\DecreaseZoom\\DecreaseZoomCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\DecreaseZoom\\DecreaseZoomCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\DecreaseZoom\\DecreaseZoomCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\DecreaseZoom\\DecreaseZoomCommandHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAwwB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:25:59.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IncreaseRotationDegreesCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\IncreaseRotationDegrees\\IncreaseRotationDegreesCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\IncreaseRotationDegrees\\IncreaseRotationDegreesCommandHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\IncreaseRotationDegrees\\IncreaseRotationDegreesCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\CCTVDevice\\Commands\\IncreaseRotationDegrees\\IncreaseRotationDegreesCommandHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAMwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:25:54.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DecreaseDefaultTemperatureAirConditionerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\AirConditionerDevice\\Commands\\DecreaseDefaultTemperatureAirConditioner\\DecreaseDefaultTemperatureAirConditionerCommand.cs",
+              "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\AirConditionerDevice\\Commands\\DecreaseDefaultTemperatureAirConditioner\\DecreaseDefaultTemperatureAirConditionerCommand.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\AirConditionerDevice\\Commands\\DecreaseDefaultTemperatureAirConditioner\\DecreaseDefaultTemperatureAirConditionerCommand.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\AirConditionerDevice\\Commands\\DecreaseDefaultTemperatureAirConditioner\\DecreaseDefaultTemperatureAirConditionerCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T09:25:49.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "RemoveThermostatCommand.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommand.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommand.cs",
@@ -71,12 +239,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 11,
               "Title": "RemoveThermostatCommandHandler.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs*",
-              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs*",
+              "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
+              "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Application\\Devices\\HeatDevices\\ThermostatDevice\\Commands\\RemoveThermostat\\RemoveThermostatCommandHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwCAAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T09:24:16.144Z",
@@ -84,7 +252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 13,
               "Title": "Zoom.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\CCTV\\ValueObjects\\Zoom.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\CCTV\\ValueObjects\\Zoom.cs",
@@ -97,7 +265,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 15,
               "Title": "AbstractLamp.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\AbstractLamp.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\LuminuosDevices\\Abstraction\\AbstractLamp.cs",
@@ -110,7 +278,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 14,
               "Title": "CCTVValidator.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\CCTV\\CCTVValidator.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\CCTV\\CCTVValidator.cs",
@@ -143,7 +311,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 16,
               "Title": "Rotation.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\CCTV\\ValueObjects\\Rotation.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\CCTV\\ValueObjects\\Rotation.cs",
@@ -156,7 +324,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 17,
               "Title": "AbstractDevice.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\AbstractDevice.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Domain\\Devices\\Abstraction\\AbstractDevice.cs",
@@ -169,7 +337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml.cs",
@@ -182,20 +350,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs",
               "RelativeToolTip": "src\\BlaisePascal.SmartHouse.Wpf\\App.xaml.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAADQAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T09:03:17.497Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 20,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\App.xaml",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\App.xaml",
@@ -207,7 +375,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 19,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\SmartHouse\\smarthouseddd-balzani_cesaretti_mortani\\src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",
               "RelativeDocumentMoniker": "src\\BlaisePascal.SmartHouse.Wpf\\MainWindow.xaml",

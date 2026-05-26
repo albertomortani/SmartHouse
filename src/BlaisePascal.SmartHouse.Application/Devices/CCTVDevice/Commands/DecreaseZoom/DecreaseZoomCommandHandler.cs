@@ -30,5 +30,4 @@ namespace BlaisePascal.SmartHouse.Application.Devices.CCTVDevice.Commands.Decrea
             return Task.FromResult(Result.Success(cctv.Value.Id));
         }
     }
-    }
 }
