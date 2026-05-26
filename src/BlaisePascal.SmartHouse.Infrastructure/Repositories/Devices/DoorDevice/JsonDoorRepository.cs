@@ -44,13 +44,12 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.DoorDevice
 
         public Result<List<Door>> GetAll()
         {
-            if (_doors.Count == 0)
-                return Result.Failure<List<Door>>(new Error("JsonDoorRepository.GetAll", "No doors in repository", ErrorType.NotFound));
             return Result.Success(_doors);
         }
 
         public Result<Door> GetById(Guid id)
         {
+
             foreach (var door in _doors)
             {
                 if (door.Id == id)

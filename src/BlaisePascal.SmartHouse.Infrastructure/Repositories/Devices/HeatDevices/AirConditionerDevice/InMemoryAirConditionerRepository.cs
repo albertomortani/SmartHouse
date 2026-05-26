@@ -26,9 +26,6 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.HeatDevice
 
         public Result<List<AirConditioner>> GetAll()
         {
-            if (_airConditioners.Count == 0)
-                return Result.Failure<List<AirConditioner>>(new Error("InMemoryAirConditionerRepository.GetAll", "No air conditioners in repository", ErrorType.NotFound));
-
             return _airConditioners;
         }
 

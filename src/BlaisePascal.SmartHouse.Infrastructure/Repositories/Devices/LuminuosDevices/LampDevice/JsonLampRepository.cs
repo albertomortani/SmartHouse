@@ -45,8 +45,6 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.LuminuosDe
         }
         public Result<List<Lamp>> GetAll() 
         {
-            if(_lamps.Count == 0)
-                return Result.Failure<List<Lamp>>(new Error("JsonLampRepository.GetAll", "No lamps in repository", ErrorType.NotFound));
             return Result.Success(_lamps);
         }
 
@@ -58,7 +56,7 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.LuminuosDe
                     return Result.Success(lamp);
             }
 
-            return Result.Failure<Lamp>(new Error("JsonLampRepository.GetById", $"Lamp not found", ErrorType.NotFound));
+            return Result.Failure<Lamp>(new Error("JsonLampRepository.GetById", "Lamp not found", ErrorType.NotFound));
         }
 
         public Result Add(Lamp lamp)

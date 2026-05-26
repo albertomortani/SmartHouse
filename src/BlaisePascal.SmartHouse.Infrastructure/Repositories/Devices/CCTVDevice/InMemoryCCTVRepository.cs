@@ -29,9 +29,6 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.CCTVDevice
 
         public Result<List<CCTV>> GetAll()
         {
-            if (_cctvs.Count == 0)
-                return Result.Failure<List<CCTV>>(new Error("InMemotyCCTVRepository.Add", "No CCTVs in repository", ErrorType.NotFound));
-
             return Result.Success(_cctvs);
         }
 

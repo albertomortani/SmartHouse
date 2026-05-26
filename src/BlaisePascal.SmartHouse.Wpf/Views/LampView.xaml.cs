@@ -7,7 +7,7 @@ using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Com
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SwitchOffLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.SwitchOnLamp;
 using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.Lamps.Dto;
-using BlaisePascal.SmartHouse.SharedKernel; // Ripristinato lo Shared Kernel
+using BlaisePascal.SmartHouse.SharedKernel; 
 using MediatR;
 using System;
 using System.Threading;

@@ -1,0 +1,10 @@
+[
+  {
+    "Id": "a3b758df-5433-43f5-8a8d-8b1aa95edf0c",
+    "Name": "lamp",
+    "DeviceStatus": "On",
+    "Brightness": 50,
+    "CreationHour": "2026-05-26T23:09:10.4361678+02:00",
+    "LastModified": "2026-05-26T23:09:10.4361748+02:00"
+  }
+]

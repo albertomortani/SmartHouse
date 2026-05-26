@@ -6,7 +6,7 @@
              xmlns:local="clr-namespace:BlaisePascal.SmartHouse.Wpf.Views" 
              xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
              mc:Ignorable="d" 
-             d:DesignHeight="500" d:DesignWidth="800">
+             d:DesignHeight="700" d:DesignWidth="1200">
 
     <Grid Background="#121212">
         <Grid.ColumnDefinitions>
@@ -54,7 +54,7 @@
 
                     <TextBlock Grid.Row="1" Margin="0,0,0,6" FontSize="13">
                         <Run Text="Status: " Foreground="Gray"/>
-                        <Run Text="{Binding DeviceStatus}" Foreground="Gray"/>
+                        <Run Text="{Binding DoorStatus}" Foreground="Gray"/>
                     </TextBlock>
 
                     <TextBlock Grid.Row="2" Margin="0,0,0,6" FontSize="11">
@@ -79,49 +79,56 @@
                         <RowDefinition Height="Auto" />
                     </Grid.RowDefinitions>
 
-                    <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
-                        <StackPanel VerticalAlignment="Top">
-                            <TextBox Name="renameTextBox" materialDesign:HintAssist.Hint="New name"
-                                     Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" IsReadOnly="True" Margin="0,10,0,10" Foreground="#ffffff"
-                                     Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=Explicit}"
-                                     TextChanged="renameTextBox_TextChanged"/>
+                    <StackPanel VerticalAlignment="Top">
+                        <TextBox Name="renameTextBox" materialDesign:HintAssist.Hint="New name"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" IsReadOnly="True" Margin="0,10,0,10" Foreground="#ffffff"
+                                 Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=Explicit}"
+                                 TextChanged="renameTextBox_TextChanged"/>
 
-                            <Button x:Name="renameButton" IsEnabled="False" Content="Rename door"
-                                    Margin="0,0,0,20" Background="#1e1e1e" Height="35"
-                                    Click="renameButton_Click"/>
+                        <Button x:Name="renameButton" IsEnabled="False" Content="Rename door"
+                                Margin="0,0,0,20" Background="#1e1e1e" Height="35"
+                                Click="renameButton_Click"/>
 
-                            <Grid Margin="0,0,0,20">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="*" />
-                                </Grid.ColumnDefinitions>
+                        <Grid Margin="0,0,0,20">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
 
-                                <Button x:Name="openDoorButton" Grid.Column="0" Margin="0,0,4,0" Height="35"
-                                        Background="#1e1e1e" Content="Open" Padding="0"
-                                        IsEnabled="False" Click="openDoorButton_Click"/>
+                            <Button x:Name="openDoorButton" Grid.Column="0" Margin="0,0,4,0" Height="35"
+                                    Background="#1e1e1e" Content="Open" Padding="0"
+                                    IsEnabled="False" Click="openDoorButton_Click"/>
 
-                                <Button x:Name="closeDoorButton" Grid.Column="1" Margin="4,0,4,0" Height="35"
-                                        Background="#1e1e1e" Content="Close" Padding="0"
-                                        IsEnabled="False" Click="closeDoorButton_Click"/>
+                            <Button x:Name="closeDoorButton" Grid.Column="1" Margin="4,0,4,0" Height="35"
+                                    Background="#1e1e1e" Content="Close" Padding="0"
+                                    IsEnabled="False" Click="closeDoorButton_Click"/>
 
-                                <Button x:Name="lockDoorButton" Grid.Column="2" Margin="4,0,0,0" Height="35"
-                                        Background="#1e1e1e" Content="Lock" Padding="0"
-                                        IsEnabled="False" Click="lockDoorButton_Click"/>
-                            </Grid>
+                            <Button x:Name="lockDoorButton" Grid.Column="2" Margin="4,0,0,0" Height="35"
+                                    Background="#1e1e1e" Content="Lock" Padding="0"
+                                    IsEnabled="False" Click="lockDoorButton_Click"/>
+                        </Grid>
 
-                            <TextBox Name="oldPasswordTextBox" materialDesign:HintAssist.Hint="Old Password"
-                                     Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" Margin="0,0,0,10" Foreground="#ffffff"
-                                     IsReadOnly="True" TextChanged="passwordTextBoxes_TextChanged"/>
+                        <TextBox Name="unlockPasswordTextBox" materialDesign:HintAssist.Hint="Unlock Password"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" IsReadOnly="True" Margin="0,0,0,10" Foreground="#ffffff"
+                                 TextChanged="unlockPasswordTextBox_TextChanged"/>
 
-                            <TextBox Name="newPasswordTextBox" materialDesign:HintAssist.Hint="New Password"
-                                     Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" Margin="0,0,0,15" Foreground="#ffffff"
-                                     IsReadOnly="True" TextChanged="passwordTextBoxes_TextChanged"/>
-                        </StackPanel>
-                    </ScrollViewer>
+                        <Button x:Name="unlockButton" IsEnabled="False" Content="Unlock"
+                                Margin="0,0,0,20" Background="#1e1e1e" Height="35"
+                                Click="unlockButton_Click"/>
+
+                        <TextBox Name="oldPasswordTextBox" materialDesign:HintAssist.Hint="Old Password"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" Margin="0,0,0,10" Foreground="#ffffff"
+                                 IsReadOnly="True" TextChanged="passwordTextBoxes_TextChanged"/>
+
+                        <TextBox Name="newPasswordTextBox" materialDesign:HintAssist.Hint="New Password"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" Margin="0,0,0,15" Foreground="#ffffff"
+                                 IsReadOnly="True" TextChanged="passwordTextBoxes_TextChanged"/>
+                    </StackPanel>
 
                     <Button Name="changePasswordButton" Grid.Row="1" Content="Change Password"
                             Background="#1e1e1e" IsEnabled="False" Margin="0,10,0,5" Height="38"
@@ -134,27 +141,25 @@
                         <RowDefinition Height="Auto" />
                     </Grid.RowDefinitions>
 
-                    <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
-                        <StackPanel VerticalAlignment="Top">
-                            <TextBox Name="inputNameTextBox" materialDesign:HintAssist.Hint="Name"
-                                     Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" Margin="0,10,0,10" Foreground="#ffffff"
-                                     TextChanged="inputNameTextBox_TextChanged"/>
+                    <StackPanel VerticalAlignment="Top">
+                        <TextBox Name="inputNameTextBox" materialDesign:HintAssist.Hint="Name"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" Margin="0,10,0,10" Foreground="#ffffff"
+                                 TextChanged="inputNameTextBox_TextChanged"/>
 
-                            <TextBox Name="inputPasswordTextBox" materialDesign:HintAssist.Hint="Initial Password"
-                                     Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" Foreground="#ffffff" Margin="0,0,0,25"
-                                     TextChanged="inputPasswordTextBox_TextChanged"/>
+                        <TextBox Name="inputPasswordTextBox" materialDesign:HintAssist.Hint="Initial Password"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" Foreground="#ffffff" Margin="0,0,0,25"
+                                 TextChanged="inputPasswordTextBox_TextChanged"/>
 
-                            <Button Name="addDoorButton" Content="Add door"
-                                    Background="#1e1e1e" IsEnabled="False" Margin="0,0,0,10" Height="35"
-                                    Click="addDoorButton_Click"/>
+                        <Button Name="addDoorButton" Content="Add door"
+                                Background="#1e1e1e" IsEnabled="False" Margin="0,0,0,10" Height="35"
+                                Click="addDoorButton_Click"/>
 
-                            <Button Name="addDefaultDoorButton" Content="Add default door"
-                                    Background="#1e1e1e" IsEnabled="True" Margin="0,0,0,10" Height="35"
-                                    Click="addDefaultDoorButton_Click"/>
-                        </StackPanel>
-                    </ScrollViewer>
+                        <Button Name="addDefaultDoorButton" Content="Add default door"
+                                Background="#1e1e1e" IsEnabled="True" Margin="0,0,0,10" Height="35"
+                                Click="addDefaultDoorButton_Click"/>
+                    </StackPanel>
 
                     <Button Name="removeDoorButton" Grid.Row="1" Content="Remove door"
                             Background="#1e1e1e" IsEnabled="False" Margin="0,10,0,5" Height="38"
@@ -203,13 +208,13 @@
                                                 <Setter Property="BorderBrush" Value="Transparent"/>
                                                 <Setter Property="materialDesign:ButtonAssist.CornerRadius" Value="4" />
                                                 <Style.Triggers>
-                                                    <DataTrigger Binding="{Binding DeviceStatus}" Value="Open">
+                                                    <DataTrigger Binding="{Binding DoorStatus}" Value="Open">
                                                         <Setter Property="Background" Value="Green" />
                                                     </DataTrigger>
-                                                    <DataTrigger Binding="{Binding DeviceStatus}" Value="Locked">
+                                                    <DataTrigger Binding="{Binding DoorStatus}" Value="Locked">
                                                         <Setter Property="Background" Value="Red" />
                                                     </DataTrigger>
-                                                    <DataTrigger Binding="{Binding DeviceStatus}" Value="Closed">
+                                                    <DataTrigger Binding="{Binding DoorStatus}" Value="Closed">
                                                         <Setter Property="Background" Value="DarkGoldenrod" />
                                                     </DataTrigger>
                                                 </Style.Triggers>
@@ -218,9 +223,15 @@
                                     </Button>
                                 </Grid>
 
-                                <StackPanel Grid.Row="1" Orientation="Horizontal" VerticalAlignment="Center">
-                                    <TextBlock Text="Status: " FontSize="12" Foreground="Gray"/>
-                                    <TextBlock Text="{Binding DeviceStatus}" Margin="3,0,0,0" FontSize="12" Foreground="Gray" FontWeight="Medium"/>
+                                <StackPanel Grid.Row="1" Orientation="Vertical" VerticalAlignment="Center">
+                                    <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                                        <TextBlock Text="Status: " FontSize="12" Foreground="Gray"/>
+                                        <TextBlock Text="{Binding DoorStatus}" Margin="3,0,0,0" FontSize="12" Foreground="Gray" FontWeight="Medium"/>
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Password: " FontSize="11" Foreground="Gray"/>
+                                        <TextBlock Text="{Binding Password}" Margin="3,0,0,0" FontSize="11" Foreground="Gray" FontWeight="Normal"/>
+                                    </StackPanel>
                                 </StackPanel>
 
                                 <StackPanel Grid.Row="2" Orientation="Vertical">

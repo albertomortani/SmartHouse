@@ -26,8 +26,6 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.HeatDevice
 
         public Result<List<Thermostat>> GetAll()
         {
-            if(_thermostats.Count == 0) 
-                return Result.Failure<List<Thermostat>>(new Error("InMemoryThermostatRepository.GetAll", "No thermostats in repository", ErrorType.NotFound));
             return _thermostats;
         }
 

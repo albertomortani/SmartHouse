@@ -26,10 +26,9 @@ namespace BlaisePascal.SmartHouse.Wpf
 
         protected override void OnStartup(StartupEventArgs e)
         {
-            base.OnStartup(e);
-
             var services = new ServiceCollection();
 
+            services.AddLogging();
 
             services.AddSingleton<ILampRepository, JsonLampRepository>();
             services.AddSingleton<IThermostatRepository, JsonThermostatRepository>();
@@ -39,18 +38,18 @@ namespace BlaisePascal.SmartHouse.Wpf
 
             services.AddSingleton<MainWindow>();
             services.AddSingleton<LampView>();
-            services.AddSingleton<CCTVView>();
             services.AddSingleton<DoorView>();
-            services.AddSingleton<ThermostatView>();
-            services.AddSingleton<AirConditionerView>();
 
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(AddLampCommand).Assembly));
 
             Services = services.BuildServiceProvider();
 
+          
             var mainWindow = Services.GetRequiredService<MainWindow>();
-
             mainWindow.Show();
+
+            
+            base.OnStartup(e);
 
         }
     }

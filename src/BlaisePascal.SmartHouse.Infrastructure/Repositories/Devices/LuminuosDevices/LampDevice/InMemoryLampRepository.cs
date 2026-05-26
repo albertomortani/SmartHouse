@@ -24,8 +24,6 @@ namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.InMemory.Devices.L
 
         public Result<List<Lamp>> GetAll()
         {
-            if(_lamps.Count == 0)
-                return Result.Failure<List<Lamp>>(new Error("InMemoryLampRepository.GetAll", "No lamps in repository", ErrorType.NotFound));
 
             return Result.Success(_lamps);
         }
