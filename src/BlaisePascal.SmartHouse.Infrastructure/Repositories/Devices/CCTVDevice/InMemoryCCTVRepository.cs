@@ -9,11 +9,11 @@ using System.Threading.Tasks;
 
 namespace BlaisePascal.SmartHouse.Infrastructure.Repositories.Devices.CCTVDevice
 {
-    public class InMemotyCCTVRepository : ICCTVRepository
+    public class InMemoryCCTVRepository : ICCTVRepository
     {
         private readonly List<CCTV> _cctvs;
 
-        public InMemotyCCTVRepository()
+        public InMemoryCCTVRepository()
         {
             _cctvs = new List<CCTV>();
         }

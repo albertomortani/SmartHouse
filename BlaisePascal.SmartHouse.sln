@@ -23,6 +23,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.Wpf
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlaisePascal.SmartHouse.SharedKernel", "BlaisePascal.SmartHouse.SharedKernel\BlaisePascal.SmartHouse.SharedKernel.csproj", "{0325414C-5AAC-40CD-AF85-D6CE42A80206}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "data", "data", "{B0BEE28C-F0E1-4BE8-8304-466EFDC0E1AB}"
+	ProjectSection(SolutionItems) = preProject
+		data\lamps.json = data\lamps.json
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
