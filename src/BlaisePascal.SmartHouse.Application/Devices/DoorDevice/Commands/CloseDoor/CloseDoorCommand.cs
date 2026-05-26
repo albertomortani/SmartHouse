@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands.CloseDoor
 {
     public sealed record CloseDoorCommand(Guid id): IRequest<Result<Guid>>;
 }

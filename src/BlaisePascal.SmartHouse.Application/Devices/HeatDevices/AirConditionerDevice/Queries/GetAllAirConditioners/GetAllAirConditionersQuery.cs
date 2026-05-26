@@ -9,7 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.AirConditionerDevice.Queries
+namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.AirConditionerDevice.Queries.GetAllAirConditioners
 {
     public sealed record GetAllAirConditionersQuery: IRequest<Result<List<AirConditionerDto>>>;
 }

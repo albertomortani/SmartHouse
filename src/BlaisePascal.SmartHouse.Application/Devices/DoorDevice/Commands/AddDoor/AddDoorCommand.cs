@@ -10,7 +10,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands.AddDoor
 {
     public sealed record AddDoorCommand(string name, string password): IRequest<Result<Guid>>;
 }

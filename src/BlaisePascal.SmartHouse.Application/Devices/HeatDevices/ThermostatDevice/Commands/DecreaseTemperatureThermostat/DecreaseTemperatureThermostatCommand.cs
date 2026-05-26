@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevice.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevice.Commands.DecreaseTemperatureThermostat
 {
     public sealed record DecreaseTemperatureThermostatCommand(Guid id, int value): IRequest<Result<Guid>>;
 }

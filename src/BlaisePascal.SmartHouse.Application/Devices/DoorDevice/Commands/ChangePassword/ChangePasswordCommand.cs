@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands.ChangePassword
 {
     public sealed record ChangePasswordCommand(Guid id, string oldPassword, string newPassword): IRequest<Result<Guid>>;
 }

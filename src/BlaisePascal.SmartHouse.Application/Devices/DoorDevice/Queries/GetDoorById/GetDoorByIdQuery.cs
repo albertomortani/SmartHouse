@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Queries
+namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Queries.GetDoorById
 {
     public class GetDoorByIdQueries
     {

@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.AirConditionerDevice.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.AirConditionerDevice.Commands.DecreaseTemperatureAirConditioner
 {
     public sealed record DecreaseTemperatureAirConditionerCommand(Guid id, int value):IRequest<Result<Guid>>;
 }

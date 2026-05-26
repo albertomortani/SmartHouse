@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevice.ThermostatDevice.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevice.ThermostatDevice.Commands.RemoveThermostat
 {
     public sealed record RemoveThermostatCommand(Guid id): IRequest<Result<Guid>>;
 }

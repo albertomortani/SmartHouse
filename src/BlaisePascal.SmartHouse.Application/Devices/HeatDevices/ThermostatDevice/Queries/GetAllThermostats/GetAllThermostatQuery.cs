@@ -9,7 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevice.Queries
+namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevice.Queries.GetAllThermostats
 {
     public sealed record GetAllThermostatQuery: IRequest<Result<List<ThermostatDto>>>;
 }

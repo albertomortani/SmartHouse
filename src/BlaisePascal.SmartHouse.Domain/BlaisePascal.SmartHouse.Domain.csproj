@@ -8,13 +8,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Devices\Abstraction\Errors\**" />
     <Compile Remove="Devices\LuminuosDevices\Nuova cartella1\**" />
+    <EmbeddedResource Remove="Devices\Abstraction\Errors\**" />
     <EmbeddedResource Remove="Devices\LuminuosDevices\Nuova cartella1\**" />
+    <None Remove="Devices\Abstraction\Errors\**" />
     <None Remove="Devices\LuminuosDevices\Nuova cartella1\**" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Devices\Abstraction\Errors\" />
   </ItemGroup>
 
   <ItemGroup>

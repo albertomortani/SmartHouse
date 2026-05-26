@@ -9,7 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevice.Commands
+namespace BlaisePascal.SmartHouse.Application.Devices.HeatDevices.ThermostatDevice.Commands.SetTemperatureThermostat
 {
     public sealed record SetTemperatureThermostatCommand(Guid id, int value): IRequest<Result<Guid>>;
 }

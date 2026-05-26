@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Queries
+namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Queries.GetAllDoors
 {
     public sealed record GetAllDoorsQuery: IRequest<Result<List<DoorDto>>>;
 }

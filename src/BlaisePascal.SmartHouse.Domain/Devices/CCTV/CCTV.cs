@@ -5,7 +5,7 @@ using BlaisePascal.SmartHouse.SharedKernel;
 
 namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 {
-    public class CCTV : AbstractDevice, ICCTV
+    public class CCTV : AbstractDevice
     {
         public bool IsRecording { get; private set; }
 
@@ -21,11 +21,11 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
         public Rotation MaxRotationDegrees { get; private set; } = Rotation.CreateNew(CCTVValidator.MaxRotationDegrees);
         public Rotation DefaultRotationDegrees { get; private set; } = Rotation.CreateNew(0);
 
-        public CCTV(Name name, bool isRecording, float zoomValue, float rotation): base(name)
+        public CCTV(Guid id, Name name, DeviceStatus status, bool isRecording, Zoom zoomValue, Rotation rotation, DateTime creation, DateTime lastModified): base(id, name,status, creation, lastModified)
         {
             IsRecording = isRecording;
-            ZoomValue = Zoom.CreateNew(zoomValue);
-            RotationDegrees = Rotation.CreateNew(rotation);
+            ZoomValue = zoomValue;
+            RotationDegrees = rotation;
         }
 
         public CCTV(Name name): base(name)
