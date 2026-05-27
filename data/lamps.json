@@ -6,5 +6,29 @@
     "Brightness": 50,
     "CreationHour": "2026-05-26T23:09:10.4361678+02:00",
     "LastModified": "2026-05-26T23:09:10.4361748+02:00"
+  },
+  {
+    "Id": "d2a75637-b35d-4baa-8c54-1d89fbc65405",
+    "Name": "lamp",
+    "DeviceStatus": "On",
+    "Brightness": 50,
+    "CreationHour": "2026-05-27T13:38:02.678182+02:00",
+    "LastModified": "2026-05-27T13:38:02.6781886+02:00"
+  },
+  {
+    "Id": "a8e622e5-1b3b-4738-a075-795b69b1275d",
+    "Name": "lamp",
+    "DeviceStatus": "On",
+    "Brightness": 50,
+    "CreationHour": "2026-05-27T13:38:03.6995011+02:00",
+    "LastModified": "2026-05-27T13:38:03.6995088+02:00"
+  },
+  {
+    "Id": "976b409c-c454-4788-8cae-ac3c7fcb3403",
+    "Name": "lamp",
+    "DeviceStatus": "On",
+    "Brightness": 50,
+    "CreationHour": "2026-05-27T13:38:03.8668313+02:00",
+    "LastModified": "2026-05-27T13:38:03.8668385+02:00"
   }
 ]

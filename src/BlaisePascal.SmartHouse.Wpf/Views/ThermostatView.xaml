@@ -31,12 +31,12 @@
                     </Grid.ColumnDefinitions>
 
                     <Button Grid.Column="0" Name="creationButton" Content="Creation"
-                            Margin="0,0,5,0" Background="#1e1e1e" Height="35"
+                            Margin="0,0,4,0" Background="#1e1e1e" Height="35"
                             IsEnabled="False"
                             Click="creationButton_Click" />
 
                     <Button Grid.Column="1" Name="controllerButton" Content="Controller"
-                            Margin="5,0,0,0" Background="#1e1e1e" Height="35"
+                            Margin="4,0,0,0" Background="#1e1e1e" Height="35"
                             IsEnabled="True"
                             Click="controllerButton_Click" />
                 </Grid>
@@ -56,111 +56,108 @@
                         <Run Text="Thermostat name: " Foreground="Gray"/>
                         <Run Text="{Binding Name}"     Foreground="Gray" FontWeight="Bold"/>
                     </TextBlock>
-
                     <TextBlock Grid.Row="1" Margin="0,0,0,6" FontSize="13">
                         <Run Text="Temperature: " Foreground="Gray"/>
                         <Run Text="{Binding Temperature}" Foreground="Gray"/>
                         <Run Text=" °C"           Foreground="Gray"/>
                     </TextBlock>
-
                     <TextBlock Grid.Row="2" Margin="0,0,0,6" FontSize="13">
                         <Run Text="Status: "          Foreground="Gray"/>
                         <Run Text="{Binding DeviceStatus}" Foreground="Gray"/>
                     </TextBlock>
-
                     <TextBlock Grid.Row="3" Margin="0,0,0,6" FontSize="11">
                         <Run Text="Device ID: " Foreground="Gray"/>
                         <Run Text="{Binding Id}" Foreground="Gray"/>
                     </TextBlock>
-
                     <TextBlock Grid.Row="4" Margin="0,0,0,6" FontSize="13">
                         <Run Text="Created at: "       Foreground="Gray"/>
                         <Run Text="{Binding CreationHour}" Foreground="Gray"/>
                     </TextBlock>
-
                     <TextBlock Grid.Row="5" Margin="0,0,0,6" FontSize="13">
                         <Run Text="Last modified: "    Foreground="Gray"/>
                         <Run Text="{Binding LastModified}" Foreground="Gray"/>
                     </TextBlock>
                 </Grid>
 
+                <!-- CONTROLLER PANEL -->
                 <Grid Grid.Row="2" Margin="18,0,18,12"
                       Name="controllerStackPanel" Visibility="Collapsed">
-                    <ScrollViewer VerticalScrollBarVisibility="Auto"
-                                  HorizontalScrollBarVisibility="Disabled">
-                        <StackPanel VerticalAlignment="Top">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
 
-                            <!-- Rename -->
-                            <TextBox Name="renameTextBox"
-                                     materialDesign:HintAssist.Hint="New name"
+                    <StackPanel VerticalAlignment="Top">
+
+                        <!-- Rename -->
+                        <TextBox Name="renameTextBox"
+                                 materialDesign:HintAssist.Hint="New name"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" IsReadOnly="True"
+                                 Margin="0,10,0,10" Foreground="#ffffff"
+                                 Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=Explicit}"
+                                 TextChanged="renameTextBox_TextChanged"/>
+
+                        <Button x:Name="renameButton" IsEnabled="False"
+                                Content="Rename thermostat"
+                                Margin="0,0,0,8" Background="#1e1e1e" Height="35"
+                                Click="renameButton_Click"/>
+
+                        <!-- Temperature adjuster -->
+                        <Grid x:Name="tempAdjusterGrid" Margin="0,0,0,8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"  />
+                                <ColumnDefinition Width="2*" />
+                                <ColumnDefinition Width="*"  />
+                            </Grid.ColumnDefinitions>
+
+                            <Button Grid.Column="0" Name="decreaseButton"
+                                    Content="-" Height="35"
+                                    Background="#1e1e1e" IsEnabled="False"
+                                    Click="decreaseButton_Click" />
+
+                            <TextBox Grid.Column="1" Name="setNewTemperatureTextBox"
+                                     materialDesign:HintAssist.Hint="Temperature"
+                                     VerticalAlignment="Center"
                                      Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" IsReadOnly="True"
-                                     Margin="0,10,0,10" Foreground="#ffffff"
-                                     Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=Explicit}"
-                                     TextChanged="renameTextBox_TextChanged"/>
+                                     Padding="3"
+                                     Text="{Binding Temperature, Mode=TwoWay, UpdateSourceTrigger=Explicit}"
+                                     Margin="10,0,10,0" Foreground="#ffffff" IsReadOnly="True"
+                                     TextChanged="setNewTemperatureTextBox_TextChanged"/>
 
-                            <Button x:Name="renameButton" IsEnabled="False"
-                                    Content="Rename thermostat"
-                                    Margin="0,0,0,20" Background="#1e1e1e" Height="35"
-                                    Click="renameButton_Click"/>
+                            <Button Grid.Column="2" Name="increaseButton"
+                                    Content="+" Height="35"
+                                    Background="#1e1e1e" IsEnabled="False"
+                                    Click="increaseButton_Click" />
+                        </Grid>
 
-                            <!-- Temperature adjuster -->
-                            <Grid x:Name="tempAdjusterGrid" Margin="0,0,0,10">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*"  />
-                                    <ColumnDefinition Width="2*" />
-                                    <ColumnDefinition Width="*"  />
-                                </Grid.ColumnDefinitions>
+                        <Button Name="setTemperatureButton"
+                                Content="Set temperature"
+                                Margin="0,0,0,8" Background="#1e1e1e" Height="35"
+                                IsEnabled="False"
+                                Click="setTemperatureButton_Click" />
 
-                                <Button Grid.Column="0" Name="decreaseButton"
-                                        Content="-" Height="35"
-                                        Background="#1e1e1e" IsEnabled="False"
-                                        Click="decreaseButton_Click" />
+                        <!-- Switch On / Off -->
+                        <Grid Margin="0,0,0,8">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
 
-                                <TextBox Grid.Column="1" Name="setNewTemperatureTextBox"
-                                         materialDesign:HintAssist.Hint="Temperature"
-                                         VerticalAlignment="Center"
-                                         Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                         Padding="3"
-                                         Text="{Binding Temperature, Mode=TwoWay, UpdateSourceTrigger=Explicit}"
-                                         Margin="10,0,10,0" Foreground="#ffffff" IsReadOnly="True"
-                                         TextChanged="setNewTemperatureTextBox_TextChanged"/>
+                            <Button x:Name="switchOnButton"  Grid.Column="0"
+                                    Margin="0,0,4,0" Height="35"
+                                    Background="#1e1e1e" Content="Switch on"
+                                    IsEnabled="False" Click="switchOnButton_Click"/>
 
-                                <Button Grid.Column="2" Name="increaseButton"
-                                        Content="+" Height="35"
-                                        Background="#1e1e1e" IsEnabled="False"
-                                        Click="increaseButton_Click" />
-                            </Grid>
+                            <Button x:Name="switchOffButton" Grid.Column="1"
+                                    Margin="4,0,0,0" Height="35"
+                                    Background="#1e1e1e" Content="Switch off"
+                                    IsEnabled="False" Click="switchOffButton_Click"/>
+                        </Grid>
 
-                            <Button Name="setTemperatureButton"
-                                    Content="Set temperature"
-                                    Margin="0,0,0,20" Background="#1e1e1e" Height="35"
-                                    IsEnabled="False"
-                                    Click="setTemperatureButton_Click" />
-
-                            <!-- Switch On / Off -->
-                            <Grid Margin="0,0,0,10">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="*" />
-                                </Grid.ColumnDefinitions>
-
-                                <Button x:Name="switchOnButton"  Grid.Column="0"
-                                        Margin="0,0,5,0" Height="35"
-                                        Background="#1e1e1e" Content="Switch on"
-                                        IsEnabled="False" Click="switchOnButton_Click"/>
-
-                                <Button x:Name="switchOffButton" Grid.Column="1"
-                                        Margin="5,0,0,0" Height="35"
-                                        Background="#1e1e1e" Content="Switch off"
-                                        IsEnabled="False" Click="switchOffButton_Click"/>
-                            </Grid>
-
-                        </StackPanel>
-                    </ScrollViewer>
+                    </StackPanel>
                 </Grid>
 
-                
+                <!-- CREATION PANEL -->
                 <Grid Name="creationStackPanel" Grid.Row="2"
                       Margin="18,0,18,12" Visibility="Visible">
                     <Grid.RowDefinitions>
@@ -168,34 +165,29 @@
                         <RowDefinition Height="Auto" />
                     </Grid.RowDefinitions>
 
-                    <ScrollViewer Grid.Row="0"
-                                  VerticalScrollBarVisibility="Auto"
-                                  HorizontalScrollBarVisibility="Disabled">
-                        <StackPanel VerticalAlignment="Top">
+                    <StackPanel Grid.Row="0" VerticalAlignment="Top">
+                        <TextBox Name="inputNameTextBox"
+                                 materialDesign:HintAssist.Hint="Name"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" Margin="0,10,0,10" Foreground="#ffffff"
+                                 TextChanged="inputNameTextBox_TextChanged"/>
 
-                            <TextBox Name="inputNameTextBox"
-                                     materialDesign:HintAssist.Hint="Name"
-                                     Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" Margin="0,10,0,10" Foreground="#ffffff"
-                                     TextChanged="inputNameTextBox_TextChanged"/>
+                        <TextBox Name="inputTemperatureTextBox"
+                                 materialDesign:HintAssist.Hint="Temperature (°C)"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 Padding="3" Foreground="#ffffff" Margin="0,0,0,20"
+                                 TextChanged="inputTemperatureTextBox_TextChanged"/>
 
-                            <TextBox Name="inputTemperatureTextBox"
-                                     materialDesign:HintAssist.Hint="Temperature (°C)"
-                                     Style="{StaticResource MaterialDesignFloatingHintTextBox}"
-                                     Padding="3" Foreground="#ffffff" Margin="0,0,0,20"
-                                     TextChanged="inputTemperatureTextBox_TextChanged"/>
+                        <Button Name="addThermostatButton" Content="Add thermostat"
+                                Background="#1e1e1e" IsEnabled="False"
+                                Margin="0,0,0,8" Height="35"
+                                Click="addThermostatButton_Click"/>
 
-                            <Button Name="addThermostatButton" Content="Add thermostat"
-                                    Background="#1e1e1e" IsEnabled="False"
-                                    Margin="0,0,0,10" Height="35"
-                                    Click="addThermostatButton_Click"/>
-
-                            <Button Name="addDefaultThermostatButton" Content="Add default thermostat"
-                                    Background="#1e1e1e" IsEnabled="True"
-                                    Margin="0,0,0,10" Height="35"
-                                    Click="addDefaultThermostatButton_Click"/>
-                        </StackPanel>
-                    </ScrollViewer>
+                        <Button Name="addDefaultThermostatButton" Content="Add default thermostat"
+                                Background="#1e1e1e" IsEnabled="True"
+                                Margin="0,0,0,8" Height="35"
+                                Click="addDefaultThermostatButton_Click"/>
+                    </StackPanel>
 
                     <Button Name="removeThermostatButton" Grid.Row="1"
                             Content="Remove thermostat"
@@ -231,7 +223,6 @@
                                     <RowDefinition Height="Auto" />
                                 </Grid.RowDefinitions>
 
-                                <!-- Row 0: Name + status indicator -->
                                 <Grid Margin="5">
                                     <Grid.ColumnDefinitions>
                                         <ColumnDefinition Width="Auto" />
@@ -270,7 +261,6 @@
                                     </Button>
                                 </Grid>
 
-                                <!-- Row 1: Temperature + status -->
                                 <StackPanel Grid.Row="1" VerticalAlignment="Center">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="Temperature: " FontSize="12" Foreground="Gray"/>
@@ -285,7 +275,6 @@
                                     </StackPanel>
                                 </StackPanel>
 
-                                <!-- Row 2: ID (collapsed) -->
                                 <StackPanel Grid.Row="2" Orientation="Vertical">
                                     <StackPanel Orientation="Horizontal"
                                                 Name="idStackPanel" Visibility="Collapsed">

@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "Id": "75b7365a-345a-4d01-a818-e3b95a32a808",
+    "Name": "Air Conditioner",
+    "DeviceStatus": "Off",
+    "Temperature": 22,
+    "CreationHour": "2026-05-27T13:45:36.6489305+02:00",
+    "LastModified": "2026-05-27T13:45:37.6615839+02:00"
+  },
+  {
+    "Id": "11804981-1df0-495b-84ed-4702c4cd4aa7",
+    "Name": "Air Conditioner",
+    "DeviceStatus": "On",
+    "Temperature": 22,
+    "CreationHour": "2026-05-27T13:45:44.6109046+02:00",
+    "LastModified": "2026-05-27T13:45:44.6109147+02:00"
+  }
+]

@@ -41,6 +41,7 @@ namespace BlaisePascal.SmartHouse.Wpf
             services.AddSingleton<LampView>();
             services.AddSingleton<DoorView>();
             services.AddSingleton<ThermostatView>();
+            services.AddSingleton<AirConditionerView>();
 
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(AddLampCommand).Assembly));
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(RenameDoorCommand).Assembly));

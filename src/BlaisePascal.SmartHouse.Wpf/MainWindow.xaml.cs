@@ -44,7 +44,7 @@ namespace BlaisePascal.SmartHouse.Wpf
 
         private void AirConditionerButton_Click(object sender, RoutedEventArgs e)
         {
-            //MainArea.Content = _services.GetRequiredService<AirConditionerView>();  
+            MainArea.Content = _services.GetRequiredService<AirConditionerView>();
         }
 
         private void ThermostatButton_Click(object sender, RoutedEventArgs e)
