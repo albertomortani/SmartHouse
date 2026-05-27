@@ -15,7 +15,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
         public static Result CheckIsPositive(int value)
         {
             if (value <= 0)
-                return Result.Failure(new Error("ThermostatValidator.CheckIsPositive", "cannot modify thermostat when it is off", ErrorType.Validation));
+                return Result.Failure(new Error("ThermostatValidator.CheckIsPositive", "value must be positive", ErrorType.Validation));
             return Result.Success();
         } 
         

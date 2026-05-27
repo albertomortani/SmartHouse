@@ -33,16 +33,20 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Abstraction
 
         public virtual Result SwitchOn()
         {
-            AbstractDeviceValidator.CheckIsOn(DeviceStatus);
+            var check = AbstractDeviceValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             DeviceStatus = DeviceStatus.On;
-            Raise(new DeviceSwitchedOnEvent(Id));   
+            Raise(new DeviceSwitchedOnEvent(Id));
             LastModified = DateTime.Now;
             return Result.Success();
         }
 
         public virtual Result SwitchOff()
         {
-            AbstractDeviceValidator.CheckIsOff(DeviceStatus);
+            var check = AbstractDeviceValidator.CheckIsOff(DeviceStatus);
+            if (check.IsFailure) return check;
+
             DeviceStatus = DeviceStatus.Off;
             Raise(new DeviceSwitchedOffEvent(Id));
             LastModified = DateTime.Now;

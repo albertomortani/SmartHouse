@@ -1,17 +1,23 @@
-﻿namespace BlaisePascal.SmartHouse.Domain.Devices.Abstraction
+﻿using BlaisePascal.SmartHouse.SharedKernel;
+
+namespace BlaisePascal.SmartHouse.Domain.Devices.Abstraction
 {
     public static class AbstractDeviceValidator
     {
-        public static void CheckIsOn(DeviceStatus status)
+        public static Result CheckIsOn(DeviceStatus status)
         {
             if (status == DeviceStatus.On)
-                throw new InvalidOperationException("device is already on");
+                return Result.Failure(new Error("AbstractDevice.DeviceValidator", "device is already on ", ErrorType.Problem));
+
+            return Result.Success();
         }
 
-        public static void CheckIsOff(DeviceStatus status)
+        public static Result CheckIsOff(DeviceStatus status)
         {
             if (status == DeviceStatus.Off)
-                throw new InvalidOperationException("device is already off");
+                return Result.Failure(new Error("AbstractDevice.DeviceValidator", "device is already off ", ErrorType.Problem));
+
+            return Result.Success();
         }
     }
 }

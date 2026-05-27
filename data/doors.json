@@ -1,29 +1,11 @@
 [
   {
-    "Id": "20582a31-e97e-4345-bcba-c338d9d197f1",
+    "Id": "17c8c7bb-baac-4013-b4f7-fcd21f418b66",
     "Name": "Default Door",
     "DeviceStatus": "On",
-    "DoorStatus": "CLOSED",
+    "DoorStatus": "Closed",
     "Password": "1234",
-    "CreationHour": "2026-05-26T22:50:21.7897794+02:00",
-    "LastModified": "2026-05-26T22:50:21.7897862+02:00"
-  },
-  {
-    "Id": "0242e44b-cd7d-4b04-90f6-d7c6af7e127d",
-    "Name": "Default Door",
-    "DeviceStatus": "On",
-    "DoorStatus": "CLOSED",
-    "Password": "1234",
-    "CreationHour": "2026-05-26T22:50:21.964637+02:00",
-    "LastModified": "2026-05-26T22:50:21.9646456+02:00"
-  },
-  {
-    "Id": "2419ec24-b58b-40cd-89db-614a784d6768",
-    "Name": "Default Door",
-    "DeviceStatus": "On",
-    "DoorStatus": "CLOSED",
-    "Password": "1234",
-    "CreationHour": "2026-05-26T23:01:19.590926+02:00",
-    "LastModified": "2026-05-26T23:01:19.5909333+02:00"
+    "CreationHour": "2026-05-27T08:18:17.7938784+02:00",
+    "LastModified": "2026-05-27T08:18:17.7939704+02:00"
   }
 ]

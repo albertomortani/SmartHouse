@@ -33,7 +33,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 
         public Result SetTemperature(Temperature temperature)
         {
-            ThermostatValidator.CheckIsOn(DeviceStatus);
+            var check = ThermostatValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = Temperature.ThermostatCreateNew(temperature.Value);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -41,7 +43,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 
         public Result SetTemperature()
         {
-            ThermostatValidator.CheckIsOn(DeviceStatus);
+            var check = ThermostatValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = DefaultTemperature;
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -49,7 +53,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 
         public Result IncreaseTemperature()
         {
-            ThermostatValidator.CheckIsOn(DeviceStatus);
+            var check = ThermostatValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = Temperature.ThermostatCreateNew(Temperature + DefaultStep);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -57,8 +63,12 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 
         public Result IncreaseTemperature(int value)
         {
-            ThermostatValidator.CheckIsOn(DeviceStatus);
-            ThermostatValidator.CheckIsPositive(value);
+            var check = ThermostatValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = ThermostatValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             Temperature = Temperature.ThermostatCreateNew(Temperature + value);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -66,7 +76,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 
         public Result DecreaseTemperature()
         {
-            ThermostatValidator.CheckIsOn(DeviceStatus);
+            var check = ThermostatValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = Temperature.ThermostatCreateNew(Temperature - DefaultStep);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -74,8 +86,12 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.Thermostat
 
         public Result DecreaseTemperature(int value)
         {
-            ThermostatValidator.CheckIsOn(DeviceStatus);
-            ThermostatValidator.CheckIsPositive(value);
+            var check = ThermostatValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = ThermostatValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             Temperature = Temperature.ThermostatCreateNew(Temperature - value);
             LastModified = DateTime.UtcNow;
             return Result.Success();

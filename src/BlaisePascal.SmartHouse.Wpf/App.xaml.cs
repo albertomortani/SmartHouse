@@ -1,4 +1,5 @@
-﻿using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp;
+﻿using BlaisePascal.SmartHouse.Application.Devices.DoorDevice.Commands.RenameDoor;
+using BlaisePascal.SmartHouse.Application.Devices.LuminuosDevices.LampDevice.Commands.AddLamp;
 using BlaisePascal.SmartHouse.Domain.Devices.CCTV.Repositories;
 using BlaisePascal.SmartHouse.Domain.Devices.Door.Repositories;
 using BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.Repositories;
@@ -41,6 +42,7 @@ namespace BlaisePascal.SmartHouse.Wpf
             services.AddSingleton<DoorView>();
 
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(AddLampCommand).Assembly));
+            services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(RenameDoorCommand).Assembly));
 
             Services = services.BuildServiceProvider();
 

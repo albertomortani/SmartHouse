@@ -27,12 +27,16 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
         public AbstractLamp(Guid id, Name name, DeviceStatus status, DateTime creationHour, DateTime lastModified, Brightness brightness) : base(id, name, status, creationHour, lastModified)
         {
             Brightness = CheckRange(brightness);
-        } 
+        }
 
         public virtual Result Brighten(int value)
         {
-            AbstractLampValidator.CheckIsOn(DeviceStatus);
-            AbstractLampValidator.IsPositive(value);
+            var check = AbstractLampValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = AbstractLampValidator.IsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             Brightness = Brightness.CreateNewNormal(Brightness + value);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -40,8 +44,12 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
 
         public virtual Result Dimmer(int value)
         {
-            AbstractLampValidator.CheckIsOn(DeviceStatus);
-            AbstractLampValidator.IsPositive(value);
+            var check = AbstractLampValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = AbstractLampValidator.IsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             Brightness = Brightness.CreateNewNormal(Brightness - value);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -49,7 +57,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Illumination.Abstraction
 
         public virtual Result SetBrightness(Brightness brightness)
         {
-            AbstractLampValidator.CheckIsOn(DeviceStatus);
+            var check = AbstractLampValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Brightness = Brightness.CreateNewNormal(brightness.Value);
             LastModified = DateTime.UtcNow;
             return Result.Success();

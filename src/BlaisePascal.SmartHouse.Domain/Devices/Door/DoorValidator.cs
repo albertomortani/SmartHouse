@@ -39,9 +39,10 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Door
 
         public static Result IsPasswordRight(Password rightPassword, Password password)
         {
-            if (!password.Equals(rightPassword))
+            if (!(rightPassword == password))
                 return Result.Failure(new Error("DoorValidator.IsPasswordRight", "The password is wrong", ErrorType.Validation));
-            return Result.Success();
+            else 
+                return Result.Success();
         }
 
         public static Result CanUnlock(DoorStatus doorStatus)

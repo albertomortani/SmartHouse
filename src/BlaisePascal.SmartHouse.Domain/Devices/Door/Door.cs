@@ -25,33 +25,54 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Door
 
         public Result Open()
         {
-            DoorValidator.CheckIsOn(DeviceStatus);
-            DoorValidator.CanOpen(DoorStatus);
+            var check = DoorValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var can = DoorValidator.CanOpen(DoorStatus);
+            if (can.IsFailure) return can;
+
             DoorStatus = DoorStatus.Open;
             LastModified = DateTime.Now;
             return Result.Success();
         }
+
         public Result Close()
         {
-            DoorValidator.CheckIsOn(DeviceStatus);
-            DoorValidator.CanClose(DoorStatus);
+            var check = DoorValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var can = DoorValidator.CanClose(DoorStatus);
+            if (can.IsFailure) return can;
+
             DoorStatus = DoorStatus.Closed;
             LastModified = DateTime.Now;
             return Result.Success();
         }
+
         public Result Lock()
         {
-            DoorValidator.CheckIsOn(DeviceStatus);
-            DoorValidator.CanLock(DoorStatus);
+            var check = DoorValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var can = DoorValidator.CanLock(DoorStatus);
+            if (can.IsFailure) return can;
+
             DoorStatus = DoorStatus.Locked;
             LastModified = DateTime.Now;
             return Result.Success();
         }
+
         public Result Unlock(Password password)
         {
-            DoorValidator.CheckIsOn(DeviceStatus);
-            DoorValidator.CanUnlock(DoorStatus);
-            DoorValidator.IsPasswordRight(Password, password);
+            var check = DoorValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var can = DoorValidator.CanUnlock(DoorStatus);
+            if (can.IsFailure) return can;
+
+            var passwordCheck = DoorValidator.IsPasswordRight(Password, password);
+            if (passwordCheck.IsFailure) return passwordCheck;
+
             DoorStatus = DoorStatus.Closed;
             LastModified = DateTime.Now;
             return Result.Success();
@@ -60,7 +81,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.Door
         public Result ChangePassword(Password oldPassword, Password newPassword)
         {
             DoorValidator.CheckIsOn(DeviceStatus);
-            DoorValidator.IsPasswordRight(Password, oldPassword);
+            var checkResult = DoorValidator.IsPasswordRight(Password, oldPassword);
+            if (checkResult.IsFailure)
+                return Result.Failure(checkResult.Error);
             Password = newPassword;
             LastModified = DateTime.Now;
             return Result.Success();

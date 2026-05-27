@@ -190,18 +190,12 @@
                                     <RowDefinition Height="Auto" />
                                 </Grid.RowDefinitions>
 
-                                <Grid Grid.Row="0">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-
-                                    <TextBlock Grid.Column="0" Text="{Binding Name}" FontWeight="Bold"
-                                               FontSize="15" TextTrimming="CharacterEllipsis"
-                                               Foreground="#ffffff" VerticalAlignment="Center" Margin="0,0,8,0" />
-
-                                    <Button x:Name="statusIndicatorButton" Grid.Column="1" Width="22" Height="22"
-                                            VerticalAlignment="Center" HorizontalAlignment="Right" IsHitTestVisible="False">
+                                <StackPanel Grid.Row="0" Orientation="Horizontal">
+                                    <TextBlock Text="{Binding Name}" FontWeight="Bold"
+               FontSize="15" TextTrimming="CharacterEllipsis"
+               Foreground="#ffffff" VerticalAlignment="Center" Margin="0,0,0,0" />
+                                    <Button x:Name="statusIndicatorButton" Width="28" Height="28" Margin="80,0,5,0"
+            VerticalAlignment="Center" HorizontalAlignment="Right" IsHitTestVisible="False">
                                         <Button.Style>
                                             <Style TargetType="Button" BasedOn="{StaticResource MaterialDesignFlatMidBgButton}">
                                                 <Setter Property="Background" Value="Gray" />
@@ -215,13 +209,13 @@
                                                         <Setter Property="Background" Value="Red" />
                                                     </DataTrigger>
                                                     <DataTrigger Binding="{Binding DoorStatus}" Value="Closed">
-                                                        <Setter Property="Background" Value="DarkGoldenrod" />
+                                                        <Setter Property="Background" Value="DarkGoldenrod"/>
                                                     </DataTrigger>
                                                 </Style.Triggers>
                                             </Style>
                                         </Button.Style>
                                     </Button>
-                                </Grid>
+                                </StackPanel>
 
                                 <StackPanel Grid.Row="1" Orientation="Vertical" VerticalAlignment="Center">
                                     <StackPanel Orientation="Horizontal" Margin="0,0,0,4">

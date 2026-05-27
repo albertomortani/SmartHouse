@@ -21,20 +21,18 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
     public partial class DoorView : UserControl
     {
         private readonly IMediator _mediator;
-        private bool _isRefreshing = false; // Flag di sicurezza per evitare conflitti durante il caricamento dei dati
 
         public DoorView(IMediator mediator)
         {
             InitializeComponent();
             _mediator = mediator;
-            Loaded += async (s, e) => await RefreshDoorsList();
+            RefreshDoorsList();
         }
 
         private DoorDto? SelectedDoor => doorsList?.SelectedItem as DoorDto;
 
-        private async Task RefreshDoorsList()
+        private async void RefreshDoorsList()
         {
-            _isRefreshing = true; // Blocca momentaneamente le validazioni sugli eventi TextChanged
             var selectedId = SelectedDoor?.Id;
 
             var result = await _mediator.Send(new GetAllDoorsQuery());
@@ -43,9 +41,9 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             {
                 var doors = result.Value;
 
-                doorsList.SelectionChanged -= doorsList_SelectionChanged;
-                doorsList.ItemsSource = doors;
                 doorsList.SelectedItem = null;
+                doorsList.ItemsSource = doors;
+                
 
                 if (selectedId != null && doors != null)
                 {
@@ -58,14 +56,12 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
                         }
                     }
                 }
-                doorsList.SelectionChanged += doorsList_SelectionChanged;
             }
             else
             {
                 MessageBox.Show($"Error: {result.Error.Description}", "Query Error", MessageBoxButton.OK, MessageBoxImage.Error);
             }
 
-            _isRefreshing = false; // Sblocca le validazioni
             EnableButtons();
         }
 
@@ -145,25 +141,25 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
         private async void openDoorButton_Click(object sender, RoutedEventArgs e)
         {
             if (SelectedDoor == null) return;
-            var result = await _mediator.Send(new OpenDoorCommand(SelectedDoor.Id));
-            if (result.IsSuccess) await RefreshDoorsList();
-            else MessageBox.Show(result.Error.Description, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            var result =await _mediator.Send(new OpenDoorCommand(SelectedDoor.Id));
+            if (result.IsSuccess) RefreshDoorsList();
+            else MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
         }
 
         private async void closeDoorButton_Click(object sender, RoutedEventArgs e)
         {
             if (SelectedDoor == null) return;
             var result = await _mediator.Send(new CloseDoorCommand(SelectedDoor.Id));
-            if (result.IsSuccess) await RefreshDoorsList();
-            else MessageBox.Show(result.Error.Description, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            if (result.IsSuccess)   RefreshDoorsList();
+            else MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
         }
 
         private async void lockDoorButton_Click(object sender, RoutedEventArgs e)
         {
             if (SelectedDoor == null) return;
             var result = await _mediator.Send(new LockDoorCommand(SelectedDoor.Id));
-            if (result.IsSuccess) await RefreshDoorsList();
-            else MessageBox.Show(result.Error.Description, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            if (result.IsSuccess) RefreshDoorsList();
+            else MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
         }
 
         private async void unlockButton_Click(object sender, RoutedEventArgs e)
@@ -174,11 +170,11 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             if (result.IsSuccess)
             {
                 unlockPasswordTextBox.Text = string.Empty;
-                await RefreshDoorsList();
+                RefreshDoorsList();
             }
             else
             {
-                throw new InvalidOperationException($"Unlock failed: {result.Error.Description}");
+                MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
 
@@ -186,7 +182,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
         {
             if (SelectedDoor == null) return;
 
-            Result result = await _mediator.Send(new RenameDoorCommand(SelectedDoor.Id, renameTextBox.Text));
+            var result = await _mediator.Send(new RenameDoorCommand(SelectedDoor.Id, renameTextBox.Text));
 
             if (result.IsSuccess)
             {
@@ -208,9 +204,14 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             {
                 oldPasswordTextBox.Text = string.Empty;
                 newPasswordTextBox.Text = string.Empty;
-                await RefreshDoorsList();
+                RefreshDoorsList();
             }
-            else MessageBox.Show(result.Error.Description, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            else
+            {
+                newPasswordTextBox.Text = "";
+                oldPasswordTextBox.Text = "";
+                MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
+            }
         }
 
         private async void addDoorButton_Click(object sender, RoutedEventArgs e)
@@ -220,24 +221,24 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
             {
                 inputNameTextBox.Text = string.Empty;
                 inputPasswordTextBox.Text = string.Empty;
-                await RefreshDoorsList();
+                RefreshDoorsList();
             }
-            else MessageBox.Show(result.Error.Description, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            else MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
         }
 
         private async void addDefaultDoorButton_Click(object sender, RoutedEventArgs e)
         {
             var result = await _mediator.Send(new AddDoorCommand("Default Door", "1234"));
-            if (result.IsSuccess) await RefreshDoorsList();
-            else MessageBox.Show(result.Error.Description, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            if (result.IsSuccess) RefreshDoorsList();
+            else MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
         }
 
         private async void removeDoorButton_Click(object sender, RoutedEventArgs e)
         {
             if (SelectedDoor == null) return;
             var result = await _mediator.Send(new RemoveDoorCommand(SelectedDoor.Id));
-            if (result.IsSuccess) await RefreshDoorsList();
-            else MessageBox.Show(result.Error.Description, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            if (result.IsSuccess) RefreshDoorsList();
+            else MessageBox.Show(result.Error.Description, result.Error.Code, MessageBoxButton.OK, MessageBoxImage.Error);
         }
 
         private void doorsList_SelectionChanged(object sender, SelectionChangedEventArgs e)
@@ -247,8 +248,7 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void renameTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            // Se l'applicazione sta aggiornando la lista o la casella di testo ha perso il DataContext, non validare
-            if (_isRefreshing || SelectedDoor == null || renameTextBox.DataContext == null)
+            if (SelectedDoor == null || renameTextBox.DataContext == null)
             {
                 renameButton.IsEnabled = false;
                 return;

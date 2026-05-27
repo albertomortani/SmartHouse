@@ -38,7 +38,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result SetRotationDegrees()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             RotationDegrees = DefaultRotationDegrees;
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -46,7 +48,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result SetRotationDegrees(Rotation rotationDegrees)
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             RotationDegrees = rotationDegrees;
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -54,31 +58,45 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result IncreaseRotationDegrees()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             RotationDegrees = Rotation.CreateNew(RotationDegrees + RotationDefaultStep);
             LastModified = DateTime.Now;
             return Result.Success();
         }
+
         public Result IncreaseRotationDegrees(float value)
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
-            CCTVValidator.CheckIsPositive(value);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = CCTVValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             RotationDegrees = Rotation.CreateNew(RotationDegrees + value);
             LastModified = DateTime.Now;
             return Result.Success();
-        } 
+        }
 
         public Result DecreaseRotationDegrees()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             RotationDegrees = Rotation.CreateNew(RotationDegrees - RotationDefaultStep);
             LastModified = DateTime.Now;
             return Result.Success();
         }
+
         public Result DecreaseRotationDegrees(float value)
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
-            CCTVValidator.CheckIsPositive(value);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = CCTVValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             RotationDegrees = Rotation.CreateNew(RotationDegrees - value);
             LastModified = DateTime.Now;
             return Result.Success();
@@ -86,7 +104,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result SetZoom()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             ZoomValue = DefaultZoomValue;
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -94,7 +114,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result SetZoom(Zoom zoom)
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             ZoomValue = zoom;
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -102,15 +124,22 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result IncreaseZoom()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             ZoomValue = Zoom.CreateNew(ZoomValue + ZoomDefaultStep);
             LastModified = DateTime.Now;
             return Result.Success();
         }
+
         public Result IncreaseZoom(float value)
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
-            CCTVValidator.CheckIsPositive(value);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = CCTVValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             ZoomValue = Zoom.CreateNew(ZoomValue + value);
             LastModified = DateTime.Now;
             return Result.Success();
@@ -118,7 +147,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result DecreaseZoom()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             ZoomValue = Zoom.CreateNew(ZoomValue - ZoomDefaultStep);
             LastModified = DateTime.Now;
             return Result.Success();
@@ -126,24 +157,38 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.CCTV
 
         public Result DecreaseZoom(float value)
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
-            CCTVValidator.CheckIsPositive(value);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = CCTVValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             ZoomValue = Zoom.CreateNew(ZoomValue - value);
             LastModified = DateTime.Now;
             return Result.Success();
         }
+
         public Result StartRecording()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
-            CCTVValidator.CheckIsRecording(IsRecording);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isRecording = CCTVValidator.CheckIsRecording(IsRecording);
+            if (isRecording.IsFailure) return isRecording;
+
             IsRecording = true;
             LastModified = DateTime.UtcNow;
             return Result.Success();
         }
+
         public Result StopRecording()
         {
-            CCTVValidator.CheckIsOn(DeviceStatus);
-            CCTVValidator.CheckIsNotRecording(IsRecording);
+            var check = CCTVValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isNotRecording = CCTVValidator.CheckIsNotRecording(IsRecording);
+            if (isNotRecording.IsFailure) return isNotRecording;
+
             IsRecording = false;
             LastModified = DateTime.UtcNow;
             return Result.Success();

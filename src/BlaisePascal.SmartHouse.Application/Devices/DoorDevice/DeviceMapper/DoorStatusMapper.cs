@@ -13,9 +13,9 @@ namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.DeviceMapper
         {
             return status switch
             {
-                DoorStatus.Open => "OPEN",
-                DoorStatus.Closed => "CLOSED",
-                DoorStatus.Locked => "LOCKED",
+                DoorStatus.Open => "Open",
+                DoorStatus.Closed => "Closed",
+                DoorStatus.Locked => "Locked",
                 _ => throw new ArgumentException("Invalid status value")
             };
         }
@@ -24,9 +24,9 @@ namespace BlaisePascal.SmartHouse.Application.Devices.DoorDevice.DeviceMapper
         {
             return status switch
             {
-                "OPEN" => DoorStatus.Open,
-                "CLOSED" => DoorStatus.Closed,
-                "LOCKED" => DoorStatus.Locked,
+                "Open" => DoorStatus.Open,
+                "Closed" => DoorStatus.Closed,
+                "Locked" => DoorStatus.Locked,
                 _ => throw new ArgumentException("Invalid status value")
             };
         }

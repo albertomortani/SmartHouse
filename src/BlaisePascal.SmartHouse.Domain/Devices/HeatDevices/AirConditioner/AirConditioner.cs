@@ -31,7 +31,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner
 
         public Result SetTemperature(Temperature temperature)
         {
-            AirConditionerValidator.CheckIsOn(DeviceStatus);   
+            var check = AirConditionerValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = Temperature.AirConditionerCreateNew(temperature.Value);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -39,7 +41,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner
 
         public Result SetTemperature()
         {
-            AirConditionerValidator.CheckIsOn(DeviceStatus);
+            var check = AirConditionerValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = DefaultTemperature;
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -47,7 +51,9 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner
 
         public Result IncreaseTemperature()
         {
-            AirConditionerValidator.CheckIsOn(DeviceStatus);
+            var check = AirConditionerValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = Temperature.AirConditionerCreateNew(Temperature + DefaultStep);
             LastModified = DateTime.UtcNow;
             return Result.Success();
@@ -55,23 +61,35 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner
 
         public Result IncreaseTemperature(int value)
         {
-            AirConditionerValidator.CheckIsOn(DeviceStatus);
-            AirConditionerValidator.CheckIsPositive(value);
+            var check = AirConditionerValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = AirConditionerValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             Temperature = Temperature.AirConditionerCreateNew(Temperature + value);
             LastModified = DateTime.UtcNow;
             return Result.Success();
         }
+
         public Result DecreaseTemperature()
         {
-            AirConditionerValidator.CheckIsOn(DeviceStatus);
+            var check = AirConditionerValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
             Temperature = Temperature.AirConditionerCreateNew(Temperature - DefaultStep);
             LastModified = DateTime.UtcNow;
             return Result.Success();
         }
+
         public Result DecreaseTemperature(int value)
         {
-            AirConditionerValidator.CheckIsOn(DeviceStatus);
-            AirConditionerValidator.CheckIsPositive(value);
+            var check = AirConditionerValidator.CheckIsOn(DeviceStatus);
+            if (check.IsFailure) return check;
+
+            var isPositive = AirConditionerValidator.CheckIsPositive(value);
+            if (isPositive.IsFailure) return isPositive;
+
             Temperature = Temperature.AirConditionerCreateNew(Temperature - value);
             LastModified = DateTime.UtcNow;
             return Result.Success();
