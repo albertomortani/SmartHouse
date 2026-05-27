@@ -8,7 +8,7 @@ namespace BlaisePascal.SmartHouse.Domain.Devices.HeatDevices.AirConditioner.Valu
         private const int MinAirConditionerTemperature = 10;
         private const int MaxAirConditionerTemperature = 50;
         private const int MinThermostatTemperature = 10;
-        private const int MaxThermostatTemperature = 30;
+        private const int MaxThermostatTemperature = 50;
         private const int DefaultAirConditionerTemperature = 18;
         private const int DefaultThermostatTemperature = 18;
 

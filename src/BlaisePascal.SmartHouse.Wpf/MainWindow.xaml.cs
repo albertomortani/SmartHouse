@@ -49,7 +49,7 @@ namespace BlaisePascal.SmartHouse.Wpf
 
         private void ThermostatButton_Click(object sender, RoutedEventArgs e)
         {
-            //MainArea.Content = _services.GetRequiredService<ThermostatView>();
+            MainArea.Content = _services.GetRequiredService<ThermostatView>();
         }
     }
 }

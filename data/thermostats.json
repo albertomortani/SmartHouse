@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "Id": "f6f1a761-85c0-4e0a-b7e7-f7926c1e6258",
+    "Name": "thermostat",
+    "DeviceStatus": "On",
+    "Temperature": 20,
+    "CreationHour": "2026-05-27T10:47:56.7247251+02:00",
+    "LastModified": "2026-05-27T10:47:56.7247299+02:00"
+  }
+]

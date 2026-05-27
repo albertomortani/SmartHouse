@@ -300,7 +300,14 @@ namespace BlaisePascal.SmartHouse.Wpf.Views
 
         private void renameTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            renameButton.IsEnabled = !string.IsNullOrWhiteSpace(renameTextBox.Text);
+            if (SelectedLamp == null || renameTextBox.DataContext == null)
+            {
+                renameButton.IsEnabled = false;
+                return;
+            }
+
+            renameButton.IsEnabled = !string.IsNullOrWhiteSpace(renameTextBox.Text) &&
+                                     renameTextBox.Text != SelectedLamp.Name;
         }
 
         private async void renameButton_Click(object sender, RoutedEventArgs e)
